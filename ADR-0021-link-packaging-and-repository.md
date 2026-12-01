@@ -26,4 +26,4 @@ DSA described a link with `dslink.json` next to its code and listed links in a r
 
 ---
 
-*Generated from [`docs/adr/0021-link-packaging-and-repository.md`](https://github.com/gencto/wyrm/blob/43bbe87b773a038383fbdb49a2242417ce757e76/docs/adr/0021-link-packaging-and-repository.md) at commit [`43bbe87`](https://github.com/gencto/wyrm/commit/43bbe87b773a038383fbdb49a2242417ce757e76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0021-link-packaging-and-repository.md`](https://github.com/gencto/wyrm/blob/fe7b2804e14312995cc61630d0a10b75dcb516ca/docs/adr/0021-link-packaging-and-repository.md) at commit [`fe7b280`](https://github.com/gencto/wyrm/commit/fe7b2804e14312995cc61630d0a10b75dcb516ca). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

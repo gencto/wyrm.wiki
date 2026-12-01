@@ -100,10 +100,13 @@ number from 0 (`limit: expected a whole number (a negative number)`) and a recor
 that is none (`id: required` for `null`, `id: a record id`); these are
 `invalid_parameter`. A record's `id` is a number or its decimal text.
 
-An `edit` keeps what it does not give. A `null` is no value of a typed argument (the SDK
-refuses it), so an `edit` cannot take a limit of `out_of_range` away (`min` or `max` back
-to none): remove the watch and add it again. (Decided: a `null` in an `edit` will clear an
-optional field; the change it needs in the SDK is in `docs/backlog.md` §16.)
+An `edit` keeps what it does not give. A watch's `edit` takes a limit of `out_of_range`
+away with `null` (`{"max": null}`: no upper limit any more); one limit at least stays, so
+the `null` of the last one is refused (`min: min or max is required`). Every other field
+reads `null` as not given and keeps its value (the rule of every link: `docs/links.md`,
+"An action's arguments are one struct", spec 05 0.2.38). In `add_watch` a `null` limit is
+no limit. The two limits say `"clears": true` in their param-meta, and Studio shows *Clear*
+beside them, which sends the `null`.
 
 Common fields: `type` (`alert`, `warning`, `fault`), `message` (a template:
 `{name}` is the key's last segment, `{source}`, `{value}`, `{quality}`, `{class}`, `{watch}`,
@@ -243,4 +246,4 @@ must be able to read the source point, and a watch reads with its author's right
 
 ---
 
-*Generated from [`docs/alarm.md`](https://github.com/gencto/wyrm/blob/43bbe87b773a038383fbdb49a2242417ce757e76/docs/alarm.md) at commit [`43bbe87`](https://github.com/gencto/wyrm/commit/43bbe87b773a038383fbdb49a2242417ce757e76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/alarm.md`](https://github.com/gencto/wyrm/blob/fe7b2804e14312995cc61630d0a10b75dcb516ca/docs/alarm.md) at commit [`fe7b280`](https://github.com/gencto/wyrm/commit/fe7b2804e14312995cc61630d0a10b75dcb516ca). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -13,6 +13,9 @@
 | `close(path, action, rid)` | `get path/~act/<a>?close=<rid>` | — | `status=closed` | так |
 | `check(path, action, args)` | `get path/~act/<a>?check` | map args, як `invoke` | `status=ok` без тіла, або відмова, як дала б дія | так |
 
+## Аргументи `invoke` (0.2.38)
+Responder перевіряє аргументи за `~meta` дії (`actions.<a>.params`) до того, як їх бачить драйвер: імені, якого дія не оголошує, немає (`unknown param <name>`); кожен `required` є (`missing <name>`); кожне значення — оголошеного типу. `null` необов'язкового параметра проходить без перевірки типу, і що він значить, каже дія: параметр із `"clears": true` (spec 02: поле `edit`, яке можна прибрати, або поле, чий `null` значить «немає») він очищає (відсутнє поле лишається як є); для кожного іншого параметра `null` — «не задано», як відсутнє. `null` обов'язкового параметра перевіряється як його тип (`dynamic` бере його як значення).
+
 ## `check` (0.2.33)
 Responder перевіряє виклик так, як його взяла б дія: `ptok` і рівень, аргументи за `~meta` дії, а потім власний розбір аргументів драйвером (форма, права автора, отримувачі). Нічого не робить: ні запису, ні команди, ні зміни стану; усе, що драйвер попросив у host під час перевірки, відкидається. Відмова така сама, як дала б дія (той самий статус і текст); успіх — `status=ok` без тіла. В аудиті — окремий запис `check`.
 
@@ -41,4 +44,4 @@ Default `get` — 10 с; `initializing` продовжує; `invoke` з `actions
 
 ---
 
-*Generated from [`spec/05-methods.md`](https://github.com/gencto/wyrm/blob/43bbe87b773a038383fbdb49a2242417ce757e76/spec/05-methods.md) at commit [`43bbe87`](https://github.com/gencto/wyrm/commit/43bbe87b773a038383fbdb49a2242417ce757e76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/05-methods.md`](https://github.com/gencto/wyrm/blob/fe7b2804e14312995cc61630d0a10b75dcb516ca/spec/05-methods.md) at commit [`fe7b280`](https://github.com/gencto/wyrm/commit/fe7b2804e14312995cc61630d0a10b75dcb516ca). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

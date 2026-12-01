@@ -78,6 +78,37 @@ fraction for a whole number, a number out of its bounds, a name that is not
 in the set and an unknown argument are refused with `invalid_parameter` and
 the argument's name.
 
+**`null` in the arguments (spec 05 0.2.38, ADR 0029).** The SDK checks the
+arguments against `~meta` before the link sees them, and lets a `null` of an
+optional parameter through without a type check. A required parameter's
+`null` is checked as its type (a `dynamic` one takes it as a value). What the
+`null` means is the field's own, by its type in the struct:
+
+- `Option<T>`: "not given", the same as an absent name.
+- `Patch<T>` (`wyrm_link_sdk::Patch`, `wyrm_link_api::Patch`), for an `edit`
+  that can take a value away: absent is `Patch::Keep` (the stored value
+  stays), `null` is `Patch::Clear` (it is taken away), a value is
+  `Patch::Set` (`#[param(nonempty)]`: `""` is `Keep`). `Patch::over(stored)`
+  gives the value after the edit. Its param-meta is an `Option<T>`'s (not
+  required) plus `"clears": true` (spec 02 0.2.38), which says so on the
+  wire; `min`/`max` are checked on a value only; `absent`, `default` and
+  `secret` do not compile on it. It may stand in an `add_*` too, where a
+  `null` means none (the alarm `add_watch` limits share their struct with
+  the watch's `edit`).
+- The driver framework's `#[derive(Params)]`: "not given", the default (its
+  `edit` replaces the whole config); `display` keeps its own rule below
+  (`null` or `""` clears the name).
+- A hand-written reader (the messenger, uplink and scheduler links): "not
+  given", as absent. In their `edit`s an empty text `""` still takes a field
+  away where it did before; a `null` keeps it.
+
+So only a parameter with `clears` is cleared by `null`; every other one
+keeps its value. Studio shows *Clear* beside a field only when its meta has
+`clears` (not on a switch, a secret or a required field) and sends `null` for a
+cleared field; a requester that is no form (a plan, the MCP tools, which show
+`clears` in an action's JSON) sends `null` itself. The alarm link's
+`out_of_range` limits are the first `Patch` fields (`docs/alarm.md`).
+
 **SDK API change (2026-11-17, typing audit).** A link built on the Rust
 SDK changes three things when it moves to this version; nothing changes on
 the wire:
@@ -1184,4 +1215,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/43bbe87b773a038383fbdb49a2242417ce757e76/docs/links.md) at commit [`43bbe87`](https://github.com/gencto/wyrm/commit/43bbe87b773a038383fbdb49a2242417ce757e76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/fe7b2804e14312995cc61630d0a10b75dcb516ca/docs/links.md) at commit [`fe7b280`](https://github.com/gencto/wyrm/commit/fe7b2804e14312995cc61630d0a10b75dcb516ca). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
