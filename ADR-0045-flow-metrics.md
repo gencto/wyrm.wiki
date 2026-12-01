@@ -129,4 +129,4 @@ and change it on every sample of any node. They stay out; `~act/watch` and
 
 ---
 
-*Generated from [`docs/adr/0045-flow-metrics.md`](https://github.com/gencto/wyrm/blob/e06985b8106d5edc02fdfaf2dd22a9353f83806b/docs/adr/0045-flow-metrics.md) at commit [`e06985b`](https://github.com/gencto/wyrm/commit/e06985b8106d5edc02fdfaf2dd22a9353f83806b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0045-flow-metrics.md`](https://github.com/gencto/wyrm/blob/b33c68ba480b53693f8b708051f8fc4e45b3517e/docs/adr/0045-flow-metrics.md) at commit [`b33c68b`](https://github.com/gencto/wyrm/commit/b33c68ba480b53693f8b708051f8fc4e45b3517e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
