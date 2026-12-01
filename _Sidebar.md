@@ -1,0 +1,66 @@
+**[Home](Home)**
+
+**01 Overview**
+
+- [Overview](Overview)
+- [Documentation map](Documentation-map)
+
+**02 Architecture**
+
+- [Broker reference](Broker-reference)
+- [Data storage and history](Data-storage-and-history)
+- [Scheduler](Scheduler)
+- [Alarms](Alarms)
+- [DQL — queries over the tree](DQL)
+- [Uplink: platform upstreams](Uplink)
+
+**03 Links**
+
+- [Links: install, run and package them](Links)
+- [Modbus](Modbus)
+- [BACnet link](BACnet-link)
+- [KNX link](KNX-link)
+- [OPC UA link](OPC-UA-link)
+- [S7 link (`s7`)](S7-link)
+- [SNMP link](SNMP-link)
+- [HTTP link](HTTP-link)
+- [Prometheus link](Prometheus-link)
+- [File store links: S3, Google Drive, WebDAV, local directories](File-store-links)
+- [Messenger links: bots, recipients, templates](Messenger-links)
+- [Telegram link](Telegram-link)
+- [Slack link](Slack-link)
+
+**04 Dataflow**
+
+- [Logic blocks in dataflows](Logic-blocks-in-dataflows)
+
+**05 Studio and assistants**
+
+- [WYRM Studio](WYRM-Studio)
+- [Claude connector — WYRM in Claude Desktop (ADR 0041)](Claude-connector)
+- [wyrm-mcp — the WYRM tree as MCP tools (ADR 0005)](wyrm-mcp)
+- [AI agent link (`links/agent`)](AI-agent-link)
+
+**06 Security**
+
+- [Security](Security)
+
+**07 Operations**
+
+- [Operations: run, restart, back up and restore a broker](Operations)
+- [Backups (ADR 0048 §3)](Backups)
+
+**08 Specification**
+
+- [Specification overview](Specification)
+- [01 — Key-space](Spec-01-keyspace)
+- [02 — `~meta`](Spec-02-meta)
+- [03 — `~val`](Spec-03-val)
+- [04 — Attachment](Spec-04-attachment)
+- [05 — Методи](Spec-05-methods)
+- [06 — `dataflows/<id>/~def`](Spec-06-flow-def)
+- [Changelog](Spec-changelog)
+
+**09 Decisions**
+
+- [All decisions](Decisions)

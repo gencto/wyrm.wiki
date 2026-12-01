@@ -1,0 +1,1 @@
+WYRM documentation: [https://wyrm.gencto.uk/docs/](https://wyrm.gencto.uk/docs/) · Source: [github.com/gencto/wyrm](https://github.com/gencto/wyrm) · This wiki is generated from the repository; an edit made here is replaced by the next sync.

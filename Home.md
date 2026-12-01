@@ -1,1 +1,102 @@
-Welcome to the wyrm wiki!
+# WYRM documentation
+
+WYRM is an industrial IoT broker. Devices, services and logic live in one tree of
+nodes. Every client reads it the same way: `list` a node's children, `subscribe`
+to values, `set` a value, `invoke` an action. Under the tree runs
+[Eclipse Zenoh](https://zenoh.io) 1.x as the transport. WYRM adds the semantics
+on top: key-space conventions, canonical CBOR, tokens and static plugins.
+Zenoh itself is not patched or forked.
+
+> **Status: before 1.0 (version 0.2.0).** The protocol (`spec/` 0.2.37) and the
+> broker are tested on every commit (unit, fixture and end-to-end tests). Every
+> protocol link is tested against its own simulator. No link has been checked
+> against a real device yet ([ADR 0029](ADR-0029-delegated-decisions),
+> decision 5). Expect changes.
+
+This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm.gencto.uk/docs/), built from the same files of the repository after every change on `main`.
+
+## Sections
+
+| | Section | Pages |
+|---|---|---|
+| 01 | [Overview](Overview) | [Overview](Overview) · [Documentation map](Documentation-map) |
+| 02 | [Architecture](Broker-reference) | [Broker reference](Broker-reference) · [Data storage and history](Data-storage-and-history) · [Scheduler](Scheduler) · [Alarms](Alarms) · [DQL — queries over the tree](DQL) · [Uplink: platform upstreams](Uplink) |
+| 03 | [Links](Links) | [Links: install, run and package them](Links) · [Modbus](Modbus) · [BACnet link](BACnet-link) · [KNX link](KNX-link) · [OPC UA link](OPC-UA-link) · [S7 link (`s7`)](S7-link) · [SNMP link](SNMP-link) · [HTTP link](HTTP-link) · [Prometheus link](Prometheus-link) · [File store links: S3, Google Drive, WebDAV, local directories](File-store-links) · [Messenger links: bots, recipients, templates](Messenger-links) · [Telegram link](Telegram-link) · [Slack link](Slack-link) |
+| 04 | [Dataflow](Logic-blocks-in-dataflows) | [Logic blocks in dataflows](Logic-blocks-in-dataflows) |
+| 05 | [Studio and assistants](WYRM-Studio) | [WYRM Studio](WYRM-Studio) · [Claude connector — WYRM in Claude Desktop (ADR 0041)](Claude-connector) · [wyrm-mcp — the WYRM tree as MCP tools (ADR 0005)](wyrm-mcp) · [AI agent link (`links/agent`)](AI-agent-link) |
+| 06 | [Security](Security) | [Security](Security) |
+| 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
+| 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 52 decisions |
+
+## Official links
+
+Links connect devices and services to the broker. This table comes from [`links/official.json`](https://github.com/gencto/wyrm/blob/main/links/official.json).
+
+| Link | Category | Summary | Forms |
+|---|---|---|---|
+| [Modbus](Modbus) | Equipment | Modbus TCP, RTU over TCP and serial RTU devices, as a master or as a slave | builtin, process |
+| [OPC UA client](OPC-UA-link) | Equipment | Nodes of OPC UA servers as points: batched reads, typed writes, browse | builtin, process |
+| [BACnet/IP](BACnet-link) | Equipment | BACnet/IP devices: Who-Is discovery, batched reads, writes with priorities, BBMD | builtin, process |
+| [KNX](KNX-link) | Equipment | KNX installations over KNXnet/IP: tunnelling and routing, group addresses with datapoint types, ETS import | builtin, process |
+| [Siemens S7](S7-link) | Equipment | S7-300/400/1200/1500 PLCs over S7comm (ISO-on-TCP) | builtin, process |
+| [SNMP](SNMP-link) | Equipment | SNMP v2c and v3 agents: batched GET, table columns, SET, walk | builtin, process |
+| MQTT | Equipment | MQTT topics as points (JSON, raw, Sparkplug B) | builtin, process |
+| [HTTP / REST](HTTP-link) | Equipment | JSON APIs polled on a schedule, JSONPath selectors as points, JSON writes | builtin, process |
+| [Prometheus](Prometheus-link) | Equipment | Prometheus and OpenMetrics endpoints scraped into points | builtin, process |
+| [S3 and compatibles](File-store-links) | File stores | A bucket of AWS S3, MinIO, R2, Wasabi, B2 or GCS as a tree of folders and files | builtin, process |
+| [Google Drive](File-store-links) | File stores | A Google Drive folder or shared drive as a tree of folders and files | builtin, process |
+| [WebDAV](File-store-links) | File stores | A folder of Nextcloud, ownCloud or another WebDAV server as a tree | builtin, process |
+| [Local folder](File-store-links) | File stores | A directory of the host (disk, USB/SD card, network mount) as a tree | builtin, process |
+| [PostgreSQL / TimescaleDB](ADR-0026-history-sync-to-external-databases) | History sync | Sends the historian's journal to PostgreSQL or TimescaleDB | process, wasm |
+| [MySQL / MariaDB](ADR-0026-history-sync-to-external-databases) | History sync | Sends the historian's journal to MySQL or MariaDB | process, wasm |
+| [MongoDB](ADR-0026-history-sync-to-external-databases) | History sync | Sends the historian's journal to MongoDB | process, wasm |
+| [InfluxDB 2.x / 3.x](ADR-0026-history-sync-to-external-databases) | History sync | Sends the historian's journal to InfluxDB | process, wasm |
+| [DynamoDB](ADR-0026-history-sync-to-external-databases) | History sync | Sends the historian's journal to Amazon DynamoDB | process, wasm |
+| [Scheduler](Scheduler) | Apps | Weekly schedules and special days that write values to points | process, wasm |
+| [Alarms](Alarms) | Apps | Alarm classes on points, records, acknowledgement and export | process, wasm |
+| [DQL queries](DQL) | Apps | Standing and ad-hoc queries over the tree, as tables | process, wasm |
+| [Platform upstreams](Uplink) | Apps | Live values to MQTT/UNS, Sparkplug B, ThingsBoard, Azure IoT Hub, AWS IoT Core | process, wasm |
+| [Telegram](Telegram-link) | Messaging | Telegram bots: templates, recipients, paired chat users | process, wasm |
+| [Slack](Slack-link) | Messaging | Slack bots: templates and recipients, send only | process, wasm |
+| [Assistant agent](AI-agent-link) | Apps | An AI agent that plans changes for a person to approve | builtin |
+| Mock device | Test | Simulated devices on the driver framework, for trials and tests | builtin, process |
+
+## Latest architecture decisions
+
+| ADR | Title | Status |
+|---|---|---|
+| 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
+| 0052 | [Node tags: `attr.tag`, tags held by the broker, tags in `view=list`](ADR-0052-node-tags) | proposed · 2026-11-11 |
+| 0051 | [Broker images for boards, and a web image builder](ADR-0051-broker-images-and-image-builder) | proposed · 2026-11-25 |
+| 0050 | [Biometric unlock with device keys, and finding a gateway on the local network](ADR-0050-device-unlock-and-gateway-discovery) | accepted · 2026-11-14 |
+| 0049 | [What the agent link and the gateway need for the Studio Assistant](ADR-0049-assistant-chat-gaps) | proposed · 2026-11-14 |
+| 0048 | [Updates, restore points and backups from Studio](ADR-0048-updates-restore-points-backups) | proposed · 2026-11-13 |
+| 0047 | [Checking an action without running it (`~act/<a>?check`)](ADR-0047-action-check) | accepted · 2026-11-13 |
+| 0046 | [Link grants on the site's storage](ADR-0046-link-grants-on-storage) | accepted · 2026-11-13 |
+| 0045 | [Flow metrics in `~val`](ADR-0045-flow-metrics) | accepted · 2026-11-12 |
+| 0044 | [Flow blocks, third set: computation on the server](ADR-0044-flow-blocks-third-set) | accepted · 2026-11-11 |
+
+All decisions: [architecture decisions](Decisions).
+
+## Latest specification changes
+
+- 0.2.37 (2026-11-30): 03 — the bound of one history read counts what the historian reads, not stored rows: a decoded sample or a block header is one unit (a block folded from its header without decoding counts 1), and a range that needs more than 5 000 000 units is refused (ADR 0053: the store keeps column blocks with aggregates). A year of 1 Hz at an interval of 1 h is then about 35 000 units, not 31.5 M rows. No fixture change.
+- 0.2.36 (2026-11-20): 04 — a `ptok` is at most 65 536 bytes; a responder refuses a longer one (`permission_denied`) before it checks the signature, and a minter makes none (security audit of PR #150: the cost of a refused token grows with its length times the number of trusted keys). The wire format does not change. No fixture change.
+- 0.2.35 (2026-11-15): 01 — a `~val` selector with `history` or `since` names each of `history` | `since` (not both), `agg`, `window`, `limit` at most once and no other parameter; names that start with `_` are Zenoh's and are not read; a duplicate or another parameter is `invalid_parameter` (typing audit 2026-11-15: a `from` text could add its own `limit` to the gateway's selector, and the historian took the first). A requester makes the selector from parsed values only. No fixture change.
+- 0.2.34 (2026-11-14): 06 — the 100 ms of a table's per-row scripts are CPU time of the thread that runs them; time the host keeps that thread off a core does not count, and the wall clock counts only where the platform has no thread CPU clock. No fixture change.
+- 0.2.33 (2026-11-13): 01, 05 — `~act/<a>?check`: the responder checks a call as the action would take it (token, level, arguments against the meta, its driver's own parsing) and does nothing; the answer is `ok` or the refusal the action would give; the audit records `check`. A responder that answers it has `attr.check = true` on its root `~meta`; a requester sends `?check` only there (an older responder would run the action). A WASM component of world 0.3.0 checks against the meta only (ADR 0047). No fixture change.
+- 0.2.32 (2026-11-13): 04 — the "no details in `err`" rule covers the token check and the level check of the request; a refusal the responder gives after them by its own rule (a key outside a link's grants or its author's rights, an action that writes outside the node granted) says why in `err`. The responder logs the reason of every refusal. No fixture change. 06 — `permissions.maxperm` is a code or a name (`"write"`), as the engine already read it; its refusal names both (`2 (read) < 3 (write)`). No fixture change.
+
+All changes: [specification changelog](Spec-changelog).
+
+## Where things are
+
+- Documentation site: [https://wyrm.gencto.uk/docs/](https://wyrm.gencto.uk/docs/)
+- Source code: [github.com/gencto/wyrm](https://github.com/gencto/wyrm)
+- Releases: [github.com/gencto/wyrm/releases](https://github.com/gencto/wyrm/releases)
+
+
+---
+
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/e06985b8106d5edc02fdfaf2dd22a9353f83806b/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/e06985b8106d5edc02fdfaf2dd22a9353f83806b/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/e06985b8106d5edc02fdfaf2dd22a9353f83806b/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/e06985b8106d5edc02fdfaf2dd22a9353f83806b/links/official.json) at commit [`e06985b`](https://github.com/gencto/wyrm/commit/e06985b8106d5edc02fdfaf2dd22a9353f83806b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

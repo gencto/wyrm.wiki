@@ -1,0 +1,32 @@
+# 03 — `~val`
+
+```
+{ 0: v, 1: q, 2: t }
+```
+| Ключ | Тип CBOR | Опис |
+|---|---|---|
+| 0 `v` | за `~meta.type`: float64/int → number; tstr → string; bool; uint → enum index; map; array; bstr → binary; any → dynamic; null | значення |
+| 1 `q` | uint | 0 good, 1 uncertain, 2 bad |
+| 2 `t` | uint | uhlc timestamp джерела, мікросекунди Unix |
+
+Розширений код quality (`bad/disconnected`, `uncertain/stale`, …) — **не тут**, а в attachment ключ 1 (`qual`), бо потрібен рідко.
+
+## Правила
+- `t` — час **вимірювання**, не публікації. Якщо джерело не має часу — час на боці конектора.
+- Числа: encoder пише найкоротшу форму (int, якщо ціле; float32, якщо точно представиме — опція `cfg.precision`; інакше float64). Decoder приймає будь-яку.
+- Пустий `~val` (вузол без значення) не публікується.
+- Контейнери `~val` не мають.
+
+## Історія
+`get ~val?history=...` (параметри — 01) → CBOR array рядків `[t, v, q]` у порядку часу (масив, не map — компактніше для тисяч точок); з `agg` або `window` → `[t_start, value]` (без `q`; rollup пропускає `bad`).
+- Відповідає історик брокера (`sys/history`, ADR 0014), лише для точок, які він записує. Storage на той самий запит віддає останнє значення (map): клієнт бере лише масиви (`ConsolidationMode::None`).
+- Відповідь — один або кілька reply, кожен масив (≤ 5000 рядків); клієнт з'єднує їх за часом першого рядка. Точка записується, а в діапазоні рядків нема → один порожній масив. Точку ніхто не записує → жодного масиву.
+- Помилка (діапазон, `agg`, `window`, wildcard у ключі, діапазон, для якого історик мав би прочитати понад 5 000 000 одиниць (декодований семпл або заголовок блоку — по одній; блок, зведений із заголовка, без декодування, — одна), зайнятий історик) → reply без payload з attachment `status` (04).
+- Права — як у `subscribe`: ACL сесії на `~val` точки; `ptok` не потрібен (05).
+
+Фікстури: `val_*`, `hist_raw`, `hist_agg`.
+
+
+---
+
+*Generated from [`spec/03-val.md`](https://github.com/gencto/wyrm/blob/e06985b8106d5edc02fdfaf2dd22a9353f83806b/spec/03-val.md) at commit [`e06985b`](https://github.com/gencto/wyrm/commit/e06985b8106d5edc02fdfaf2dd22a9353f83806b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
