@@ -21,4 +21,4 @@ WYRM Studio is the app for the tree, the dataflows and the system of a site, wri
 
 ---
 
-*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/fe7b2804e14312995cc61630d0a10b75dcb516ca/tool/site/build.py) at commit [`fe7b280`](https://github.com/gencto/wyrm/commit/fe7b2804e14312995cc61630d0a10b75dcb516ca). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/ac835f9d9bd75ab47119175563cafefad8a8f767/tool/site/build.py) at commit [`ac835f9`](https://github.com/gencto/wyrm/commit/ac835f9d9bd75ab47119175563cafefad8a8f767). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

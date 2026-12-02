@@ -45,4 +45,4 @@ make it `failed` until Set Token.
 
 ---
 
-*Generated from [`docs/slack.md`](https://github.com/gencto/wyrm/blob/fe7b2804e14312995cc61630d0a10b75dcb516ca/docs/slack.md) at commit [`fe7b280`](https://github.com/gencto/wyrm/commit/fe7b2804e14312995cc61630d0a10b75dcb516ca). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/slack.md`](https://github.com/gencto/wyrm/blob/ac835f9d9bd75ab47119175563cafefad8a8f767/docs/slack.md) at commit [`ac835f9`](https://github.com/gencto/wyrm/commit/ac835f9d9bd75ab47119175563cafefad8a8f767). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
