@@ -13,6 +13,7 @@
 - [Alarms](Alarms)
 - [DQL — queries over the tree](DQL)
 - [Uplink: platform upstreams](Uplink)
+- [MikroTik link](MikroTik-link)
 
 **03 Links**
 

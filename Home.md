@@ -20,7 +20,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | | Section | Pages |
 |---|---|---|
 | 01 | [Overview](Overview) | [Overview](Overview) · [Documentation map](Documentation-map) |
-| 02 | [Architecture](Broker-reference) | [Broker reference](Broker-reference) · [Data storage and history](Data-storage-and-history) · [Scheduler](Scheduler) · [Alarms](Alarms) · [DQL — queries over the tree](DQL) · [Uplink: platform upstreams](Uplink) |
+| 02 | [Architecture](Broker-reference) | [Broker reference](Broker-reference) · [Data storage and history](Data-storage-and-history) · [Scheduler](Scheduler) · [Alarms](Alarms) · [DQL — queries over the tree](DQL) · [Uplink: platform upstreams](Uplink) · [MikroTik link](MikroTik-link) |
 | 03 | [Links](Links) | [Links: install, run and package them](Links) · [Modbus](Modbus) · [BACnet link](BACnet-link) · [KNX link](KNX-link) · [OPC UA link](OPC-UA-link) · [S7 link (`s7`)](S7-link) · [SNMP link](SNMP-link) · [HTTP link](HTTP-link) · [Prometheus link](Prometheus-link) · [File store links: S3, Google Drive, WebDAV, local directories](File-store-links) · [Messenger links: bots, recipients, templates](Messenger-links) · [Telegram link](Telegram-link) · [Slack link](Slack-link) |
 | 04 | [Dataflow](Logic-blocks-in-dataflows) | [Logic blocks in dataflows](Logic-blocks-in-dataflows) |
 | 05 | [Studio and assistants](WYRM-Studio) | [WYRM Studio](WYRM-Studio) · [Claude connector — WYRM in Claude Desktop (ADR 0041)](Claude-connector) · [wyrm-mcp — the WYRM tree as MCP tools (ADR 0005)](wyrm-mcp) · [AI agent link (`links/agent`)](AI-agent-link) |
@@ -41,6 +41,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 | [KNX](KNX-link) | Equipment | KNX installations over KNXnet/IP: tunnelling and routing, group addresses with datapoint types, ETS import | builtin, process |
 | [Siemens S7](S7-link) | Equipment | S7-300/400/1200/1500 PLCs over S7comm (ISO-on-TCP) | builtin, process |
 | [SNMP](SNMP-link) | Equipment | SNMP v2c and v3 agents: batched GET, table columns, SET, walk | builtin, process |
+| [MikroTik RouterOS](MikroTik-link) | Equipment | MikroTik routers over the RouterOS API (API-SSL): menus, properties, rates, writes, commands | builtin, process |
 | MQTT | Equipment | MQTT topics as points (JSON, raw, Sparkplug B) | builtin, process |
 | [HTTP / REST](HTTP-link) | Equipment | JSON APIs polled on a schedule, JSONPath selectors as points, JSON writes | builtin, process |
 | [Prometheus](Prometheus-link) | Equipment | Prometheus and OpenMetrics endpoints scraped into points | builtin, process |
@@ -99,4 +100,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/181e76fa5bd08fb48008355666f3fe705805402e/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/181e76fa5bd08fb48008355666f3fe705805402e/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/181e76fa5bd08fb48008355666f3fe705805402e/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/181e76fa5bd08fb48008355666f3fe705805402e/links/official.json) at commit [`181e76f`](https://github.com/gencto/wyrm/commit/181e76fa5bd08fb48008355666f3fe705805402e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/825f432e238bf5c33e9d192c125ef4bdeb7543fb/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/825f432e238bf5c33e9d192c125ef4bdeb7543fb/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/825f432e238bf5c33e9d192c125ef4bdeb7543fb/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/825f432e238bf5c33e9d192c125ef4bdeb7543fb/links/official.json) at commit [`825f432`](https://github.com/gencto/wyrm/commit/825f432e238bf5c33e9d192c125ef4bdeb7543fb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

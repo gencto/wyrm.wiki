@@ -163,6 +163,7 @@ messenger and history sync apps check the same.
   WASM component, section 9) and `portable-echo` (the example portable link,
   native). Install them with *from Driver*.
 - **`snmp`** (built in, from Driver): SNMP v2c/v3 poller; guide [snmp.md](SNMP-link).
+- **`mikrotik`** (built in, from Driver): MikroTik routers over the RouterOS API (API-SSL); guide [mikrotik.md](MikroTik-link).
 - **`s7`** (built in): Siemens S7-300/400/1200/1500 PLCs over S7comm (ISO-on-TCP); guide: [`docs/s7.md`](S7-link).
 - **Link SDK** (`crates/wyrm-link-sdk`): the raw link layer, the driver
   framework (Connection → Device → Point with `Add`/`Edit`/`Remove` actions)
@@ -1216,4 +1217,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/181e76fa5bd08fb48008355666f3fe705805402e/docs/links.md) at commit [`181e76f`](https://github.com/gencto/wyrm/commit/181e76fa5bd08fb48008355666f3fe705805402e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/825f432e238bf5c33e9d192c125ef4bdeb7543fb/docs/links.md) at commit [`825f432`](https://github.com/gencto/wyrm/commit/825f432e238bf5c33e9d192c125ef4bdeb7543fb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

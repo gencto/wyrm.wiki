@@ -34,4 +34,4 @@ The owner asked for a store in the broker where people create nodes of any struc
 
 ---
 
-*Generated from [`docs/adr/0017-broker-storage.md`](https://github.com/gencto/wyrm/blob/181e76fa5bd08fb48008355666f3fe705805402e/docs/adr/0017-broker-storage.md) at commit [`181e76f`](https://github.com/gencto/wyrm/commit/181e76fa5bd08fb48008355666f3fe705805402e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0017-broker-storage.md`](https://github.com/gencto/wyrm/blob/825f432e238bf5c33e9d192c125ef4bdeb7543fb/docs/adr/0017-broker-storage.md) at commit [`825f432`](https://github.com/gencto/wyrm/commit/825f432e238bf5c33e9d192c125ef4bdeb7543fb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
