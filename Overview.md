@@ -195,4 +195,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/45489f2fe969e3f0f5300bd9f39bbf00beed59fd/README.md) at commit [`45489f2`](https://github.com/gencto/wyrm/commit/45489f2fe969e3f0f5300bd9f39bbf00beed59fd). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/c142abe8d786a93a66e4daa9de9dd4951501cfcc/README.md) at commit [`c142abe`](https://github.com/gencto/wyrm/commit/c142abe8d786a93a66e4daa9de9dd4951501cfcc). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
