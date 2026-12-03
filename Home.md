@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 53 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 54 decisions |
 
 ## Official links
 
@@ -66,6 +66,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
 | 0052 | [Node tags: `attr.tag`, tags held by the broker, tags in `view=list`](ADR-0052-node-tags) | proposed · 2026-11-11 |
@@ -75,7 +76,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0048 | [Updates, restore points and backups from Studio](ADR-0048-updates-restore-points-backups) | proposed · 2026-11-13 |
 | 0047 | [Checking an action without running it (`~act/<a>?check`)](ADR-0047-action-check) | accepted · 2026-11-13 |
 | 0046 | [Link grants on the site's storage](ADR-0046-link-grants-on-storage) | accepted · 2026-11-13 |
-| 0045 | [Flow metrics in `~val`](ADR-0045-flow-metrics) | accepted · 2026-11-12 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -99,4 +99,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/b69e98f5eb344cac1672b7b0be996d9c4b640b63/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/links/official.json) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/b9bb0ca0ab5d00dd7cf00f4e4a6810245d7b6063/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/b9bb0ca0ab5d00dd7cf00f4e4a6810245d7b6063/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/b9bb0ca0ab5d00dd7cf00f4e4a6810245d7b6063/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/b9bb0ca0ab5d00dd7cf00f4e4a6810245d7b6063/links/official.json) at commit [`b9bb0ca`](https://github.com/gencto/wyrm/commit/b9bb0ca0ab5d00dd7cf00f4e4a6810245d7b6063). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

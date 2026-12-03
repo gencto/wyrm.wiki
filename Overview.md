@@ -130,7 +130,7 @@ The `wyrmd` release workflow ([`packaging/wyrmd`](https://github.com/gencto/wyrm
 
 ### Containers
 
-[`deploy/docker`](https://github.com/gencto/wyrm/blob/main/deploy/docker/README.md) builds minimal `scratch` images for linux/amd64, linux/arm64, linux/arm/v7 and linux/arm/v6: static musl binaries, no shell, a non-root user. A `docker-v<version>` tag publishes them on Docker Hub as `genctouk/wyrmd`, `genctouk/wyrm-link-<name>`, `genctouk/wyrm-sim-<name>` and `genctouk/wyrm-tools`. No release is published yet: build them here until then.
+[`deploy/docker`](https://github.com/gencto/wyrm/blob/main/deploy/docker/README.md) builds minimal `scratch` images for linux/amd64, linux/arm64, linux/arm/v7 and linux/arm/v6: static binaries (glibc linked in, ADR 0055), no shell, a non-root user. A `docker-v<version>` tag publishes them on Docker Hub as `genctouk/wyrmd`, `genctouk/wyrm-link-<name>`, `genctouk/wyrm-sim-<name>` and `genctouk/wyrm-tools`. No release is published yet: build them here until then.
 
 ```sh
 docker compose -f deploy/docker/compose.yaml up -d --build
@@ -195,4 +195,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/README.md) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/b9bb0ca0ab5d00dd7cf00f4e4a6810245d7b6063/README.md) at commit [`b9bb0ca`](https://github.com/gencto/wyrm/commit/b9bb0ca0ab5d00dd7cf00f4e4a6810245d7b6063). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
