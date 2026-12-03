@@ -30,4 +30,4 @@
 
 ---
 
-*Generated from [`spec/README.md`](https://github.com/gencto/wyrm/blob/642f9dd25c05455ee15b5674c00d747420a35bdb/spec/README.md) at commit [`642f9dd`](https://github.com/gencto/wyrm/commit/642f9dd25c05455ee15b5674c00d747420a35bdb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/README.md`](https://github.com/gencto/wyrm/blob/cb49c0b9cde528f26c6a28844815f8d98d3d4f23/spec/README.md) at commit [`cb49c0b`](https://github.com/gencto/wyrm/commit/cb49c0b9cde528f26c6a28844815f8d98d3d4f23). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
