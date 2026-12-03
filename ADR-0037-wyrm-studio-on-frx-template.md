@@ -31,4 +31,4 @@ The plan, phase by phase with the commands, is `docs/studio.md`.
 
 ---
 
-*Generated from [`docs/adr/0037-wyrm-studio-on-frx-template.md`](https://github.com/gencto/wyrm/blob/825f432e238bf5c33e9d192c125ef4bdeb7543fb/docs/adr/0037-wyrm-studio-on-frx-template.md) at commit [`825f432`](https://github.com/gencto/wyrm/commit/825f432e238bf5c33e9d192c125ef4bdeb7543fb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0037-wyrm-studio-on-frx-template.md`](https://github.com/gencto/wyrm/blob/40ad6ab9704aabc985649c337605ec53adb12bc6/docs/adr/0037-wyrm-studio-on-frx-template.md) at commit [`40ad6ab`](https://github.com/gencto/wyrm/commit/40ad6ab9704aabc985649c337605ec53adb12bc6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

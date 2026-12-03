@@ -104,4 +104,4 @@ Exposure: the gateway is reachable from the internet. Put it behind a reverse pr
 
 ---
 
-*Generated from [`docs/claude.md`](https://github.com/gencto/wyrm/blob/825f432e238bf5c33e9d192c125ef4bdeb7543fb/docs/claude.md) at commit [`825f432`](https://github.com/gencto/wyrm/commit/825f432e238bf5c33e9d192c125ef4bdeb7543fb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/claude.md`](https://github.com/gencto/wyrm/blob/40ad6ab9704aabc985649c337605ec53adb12bc6/docs/claude.md) at commit [`40ad6ab`](https://github.com/gencto/wyrm/commit/40ad6ab9704aabc985649c337605ec53adb12bc6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
