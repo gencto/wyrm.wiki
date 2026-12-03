@@ -56,4 +56,4 @@ Off by default (`gateway.mcp` in `wyrmd.json5`, `GatewayConfig::mcp`; feature `m
 
 ---
 
-*Generated from [`docs/adr/0041-claude-connector.md`](https://github.com/gencto/wyrm/blob/02f8ebef83d34dfca4a55ecb4bd2f4e1dbd28bb1/docs/adr/0041-claude-connector.md) at commit [`02f8ebe`](https://github.com/gencto/wyrm/commit/02f8ebef83d34dfca4a55ecb4bd2f4e1dbd28bb1). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0041-claude-connector.md`](https://github.com/gencto/wyrm/blob/45489f2fe969e3f0f5300bd9f39bbf00beed59fd/docs/adr/0041-claude-connector.md) at commit [`45489f2`](https://github.com/gencto/wyrm/commit/45489f2fe969e3f0f5300bd9f39bbf00beed59fd). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
