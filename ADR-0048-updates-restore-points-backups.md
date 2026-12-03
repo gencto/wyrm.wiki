@@ -191,4 +191,4 @@ An earlier draft for the broker's own update (numbered 0034, never merged; the n
 
 ---
 
-*Generated from [`docs/adr/0048-updates-restore-points-backups.md`](https://github.com/gencto/wyrm/blob/40ad6ab9704aabc985649c337605ec53adb12bc6/docs/adr/0048-updates-restore-points-backups.md) at commit [`40ad6ab`](https://github.com/gencto/wyrm/commit/40ad6ab9704aabc985649c337605ec53adb12bc6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0048-updates-restore-points-backups.md`](https://github.com/gencto/wyrm/blob/f6b3409323f743713ce9213c2c59c4205d7cc029/docs/adr/0048-updates-restore-points-backups.md) at commit [`f6b3409`](https://github.com/gencto/wyrm/commit/f6b3409323f743713ce9213c2c59c4205d7cc029). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
