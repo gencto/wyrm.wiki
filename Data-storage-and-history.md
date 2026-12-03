@@ -7,7 +7,7 @@ the broker, how to read it back, and what the limits are. Decision: ADR 0014.
 
 | What | Where | How long | Who reads it |
 |---|---|---|---|
-| The **last value** of every point (`wy/**/~val`) | Zenoh storage, `memory` volume, in RAM | until the broker stops | every `subscribe` (the stored value first, then live), `get ~val` |
+| The **last value** of every point (`~val`) | the point's owner (its link, the flow engine, broker storage) in RAM; a Zenoh `memory` storage only for `sys`, each flow's state and external links (ADR 0054) | while the owner runs | every `subscribe` (the last value first, then live), `get ~val` |
 | **History** of the points you watch | `data_dir/history/v2`, one file per UTC day (section 4a) | until `retention_days` or `auto_purge` deletes the day | `sys/history/<group>/<watch>` ▸ Get History |
 | Control-plane state (links, ACL, flows, settings) | `data_dir/state` (WAL + snapshot) | always | the admin |
 
@@ -305,4 +305,4 @@ it a `read` grant on the points (`requester` in its package, or `sys/links/<id>`
 
 ---
 
-*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/docs/history.md) at commit [`43b9101`](https://github.com/gencto/wyrm/commit/43b91017f5f2fe4d2c559a0a6af49f81e058de09). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/docs/history.md) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

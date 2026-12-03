@@ -56,8 +56,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0051 | [Broker images for boards, and a web image builder](ADR-0051-broker-images-and-image-builder) | proposed · 2026-11-25 |
 | 0052 | [Node tags: `attr.tag`, tags held by the broker, tags in `view=list`](ADR-0052-node-tags) | proposed · 2026-11-11 |
 | 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
+| 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/43b91017f5f2fe4d2c559a0a6af49f81e058de09/docs/adr) at commit [`43b9101`](https://github.com/gencto/wyrm/commit/43b91017f5f2fe4d2c559a0a6af49f81e058de09). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/b69e98f5eb344cac1672b7b0be996d9c4b640b63/docs/adr) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

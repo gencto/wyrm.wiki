@@ -7,7 +7,7 @@ to values, `set` a value, `invoke` an action. Under the tree runs
 on top: key-space conventions, canonical CBOR, tokens and static plugins.
 Zenoh itself is not patched or forked.
 
-> **Status: before 1.0 (version 0.2.0).** The protocol (`spec/` 0.2.38) and the
+> **Status: before 1.0 (version 0.2.0).** The protocol (`spec/` 0.2.40) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Every
 > protocol link is tested against its own simulator. No link has been checked
 > against a real device yet ([ADR 0029](ADR-0029-delegated-decisions),
@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 52 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 53 decisions |
 
 ## Official links
 
@@ -66,6 +66,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
 | 0052 | [Node tags: `attr.tag`, tags held by the broker, tags in `view=list`](ADR-0052-node-tags) | proposed · 2026-11-11 |
 | 0051 | [Broker images for boards, and a web image builder](ADR-0051-broker-images-and-image-builder) | proposed · 2026-11-25 |
@@ -75,18 +76,17 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0047 | [Checking an action without running it (`~act/<a>?check`)](ADR-0047-action-check) | accepted · 2026-11-13 |
 | 0046 | [Link grants on the site's storage](ADR-0046-link-grants-on-storage) | accepted · 2026-11-13 |
 | 0045 | [Flow metrics in `~val`](ADR-0045-flow-metrics) | accepted · 2026-11-12 |
-| 0044 | [Flow blocks, third set: computation on the server](ADR-0044-flow-blocks-third-set) | accepted · 2026-11-11 |
 
 All decisions: [architecture decisions](Decisions).
 
 ## Latest specification changes
 
+- 0.2.40 (2026-12-03): 03, 05 — the stored part of `subscribe` (a plain `get pattern/~val`) is answered by the value's owner (a responder built on the SDK answers from the last value it put) or by the broker's storage, which keeps only what raw puts make: `sys`, each flow's own state, external links (ADR 0054, issue #254). A stopped owner's values are not answered any more. A responder of this spec still need not answer `~val`. No fixture change.
+- 0.2.39 (2026-12-03): 06 — a node's queue holds at most `policy.queue` samples and at most 16 MiB of their values (an estimate of what each value holds in memory); a queue full by either bound acts by `policy.overflow` (`drop_oldest` drops the oldest samples until the new one fits, `drop_newest` drops the new one, `block` waits for room); one sample always fits into an empty queue; each dropped sample counts in `dropped`. Before, only the count bounded a queue, and a backlog of 10 000-row tables grew a flow to 739 MiB on a Raspberry Pi 4 (issue #254). No fixture change.
 - 0.2.38 (2026-12-01): 02, 05 — a `null` of an optional parameter passes the responder's check of the arguments against `~meta` untyped; the action reads it: a parameter whose param-meta has the new key `"clears": true` (02; a parameter that `null` clears: an `edit`'s field that can be taken away, or a field whose `null` means none, as the alarm `add_watch` limits; sent only as `true`) is cleared (an absent field stays), every other parameter reads it as "not given", as absent. A UI offers "Clear" only where `clears` is true. A `null` of a required parameter is checked as its type (a `dynamic` one takes it as a value). Before, a `null` of a typed parameter was refused (`expected number`), so an `edit` could not take a value away (ADR 0029, issue #244). Fixture `meta_action_ui` (an `edit` action whose `max` has `"clears": true`).
 - 0.2.37 (2026-11-30): 03 — the bound of one history read counts what the historian reads, not stored rows: a decoded sample or a block header is one unit (a block folded from its header without decoding counts 1), and a range that needs more than 5 000 000 units is refused (ADR 0053: the store keeps column blocks with aggregates). A year of 1 Hz at an interval of 1 h is then about 35 000 units, not 31.5 M rows. No fixture change.
 - 0.2.36 (2026-11-20): 04 — a `ptok` is at most 65 536 bytes; a responder refuses a longer one (`permission_denied`) before it checks the signature, and a minter makes none (security audit of PR #150: the cost of a refused token grows with its length times the number of trusted keys). The wire format does not change. No fixture change.
 - 0.2.35 (2026-11-15): 01 — a `~val` selector with `history` or `since` names each of `history` | `since` (not both), `agg`, `window`, `limit` at most once and no other parameter; names that start with `_` are Zenoh's and are not read; a duplicate or another parameter is `invalid_parameter` (typing audit 2026-11-15: a `from` text could add its own `limit` to the gateway's selector, and the historian took the first). A requester makes the selector from parsed values only. No fixture change.
-- 0.2.34 (2026-11-14): 06 — the 100 ms of a table's per-row scripts are CPU time of the thread that runs them; time the host keeps that thread off a core does not count, and the wall clock counts only where the platform has no thread CPU clock. No fixture change.
-- 0.2.33 (2026-11-13): 01, 05 — `~act/<a>?check`: the responder checks a call as the action would take it (token, level, arguments against the meta, its driver's own parsing) and does nothing; the answer is `ok` or the refusal the action would give; the audit records `check`. A responder that answers it has `attr.check = true` on its root `~meta`; a requester sends `?check` only there (an older responder would run the action). A WASM component of world 0.3.0 checks against the meta only (ADR 0047). No fixture change.
 
 All changes: [specification changelog](Spec-changelog).
 
@@ -99,4 +99,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/43b91017f5f2fe4d2c559a0a6af49f81e058de09/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/links/official.json) at commit [`43b9101`](https://github.com/gencto/wyrm/commit/43b91017f5f2fe4d2c559a0a6af49f81e058de09). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/b69e98f5eb344cac1672b7b0be996d9c4b640b63/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/links/official.json) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

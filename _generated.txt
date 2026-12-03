@@ -50,6 +50,7 @@ ADR-0050-device-unlock-and-gateway-discovery.md
 ADR-0051-broker-images-and-image-builder.md
 ADR-0052-node-tags.md
 ADR-0053-history-column-blocks.md
+ADR-0054-owners-answer-their-values.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md

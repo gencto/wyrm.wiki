@@ -541,4 +541,4 @@ WASM package, 200 schedules × 10 events × 1 target: `start` answered in
 
 ---
 
-*Generated from [`docs/scheduler.md`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/docs/scheduler.md) at commit [`43b9101`](https://github.com/gencto/wyrm/commit/43b91017f5f2fe4d2c559a0a6af49f81e058de09). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/scheduler.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/docs/scheduler.md) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

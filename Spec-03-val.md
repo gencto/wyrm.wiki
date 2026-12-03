@@ -19,7 +19,7 @@
 
 ## Історія
 `get ~val?history=...` (параметри — 01) → CBOR array рядків `[t, v, q]` у порядку часу (масив, не map — компактніше для тисяч точок); з `agg` або `window` → `[t_start, value]` (без `q`; rollup пропускає `bad`).
-- Відповідає історик брокера (`sys/history`, ADR 0014), лише для точок, які він записує. Storage на той самий запит віддає останнє значення (map): клієнт бере лише масиви (`ConsolidationMode::None`).
+- Відповідає історик брокера (`sys/history`, ADR 0014), лише для точок, які він записує. Власник значення (з 0.2.40, ADR 0054) або storage брокера на той самий запит віддає останнє значення (map): клієнт бере лише масиви (`ConsolidationMode::None`).
 - Відповідь — один або кілька reply, кожен масив (≤ 5000 рядків); клієнт з'єднує їх за часом першого рядка. Точка записується, а в діапазоні рядків нема → один порожній масив. Точку ніхто не записує → жодного масиву.
 - Помилка (діапазон, `agg`, `window`, wildcard у ключі, діапазон, для якого історик мав би прочитати понад 5 000 000 одиниць (декодований семпл або заголовок блоку — по одній; блок, зведений із заголовка, без декодування, — одна), зайнятий історик) → reply без payload з attachment `status` (04).
 - Права — як у `subscribe`: ACL сесії на `~val` точки; `ptok` не потрібен (05).
@@ -29,4 +29,4 @@
 
 ---
 
-*Generated from [`spec/03-val.md`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/spec/03-val.md) at commit [`43b9101`](https://github.com/gencto/wyrm/commit/43b91017f5f2fe4d2c559a0a6af49f81e058de09). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/03-val.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/spec/03-val.md) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

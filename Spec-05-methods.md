@@ -5,7 +5,7 @@
 | `list(path, from, limit)` | `get path/~meta?view=list` + `subscribe path/*/~meta` + liveliness-subscribe `path/*` | — | array (02-meta) + далі події | лише `cfg.restricted` |
 | `meta(path)` | `get path/~meta[?rev=]` | — | map або `status=ok,rev` без тіла | лише `cfg.restricted` |
 | `resolve(path, match, depth)` | `get path/~meta?view=keys&match=&depth=` | — | array of tstr (стиснуті) | лише `cfg.restricted` |
-| `subscribe(pattern, qos)` | `get pattern/~val` (storage) + `subscribe pattern/~val` | — | `Stream<Sample{key, v, q, t}>` | ні (ACL сесії) |
+| `subscribe(pattern, qos)` | `get pattern/~val` (власник значення або storage брокера, 0.2.40) + `subscribe pattern/~val` | — | `Stream<Sample{key, v, q, t}>` | ні (ACL сесії) |
 | `history(path, from, to, agg?)` | `get path/~val?history=` | — | array (один або кілька reply, 03) | ні (ACL сесії на `~val`, як `subscribe`) |
 | `set(path, v)` | `get path/~set` | `{0: v}` | attachment `status` | так |
 | `set_meta(path, field, v)` | `get path/~set?field=` | `{0: v}` | `status` | так (config) |
@@ -44,4 +44,4 @@ Default `get` — 10 с; `initializing` продовжує; `invoke` з `actions
 
 ---
 
-*Generated from [`spec/05-methods.md`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/spec/05-methods.md) at commit [`43b9101`](https://github.com/gencto/wyrm/commit/43b91017f5f2fe4d2c559a0a6af49f81e058de09). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/05-methods.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/spec/05-methods.md) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

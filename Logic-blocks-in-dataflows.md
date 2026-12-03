@@ -887,7 +887,10 @@ How to read them:
 - `samples_in` stands still while the flow runs: no source sends. Check the
   source keys and the links behind them.
 - `dropped` grows: a node is slower than its input. Make `policy.queue`
-  bigger, or reduce the input with `throttle`, `deadband` or `window`.
+  bigger, or reduce the input with `throttle`, `deadband` or `window`. A
+  queue also holds at most 16 MiB of values (spec 06 0.2.39): with large
+  tables (10 000 rows take a few MiB each), a bigger `policy.queue` does not
+  help. Send fewer tables, or smaller ones.
 - `commands.error` grows: open a watch on the command block. Its `error`
   output has the code and the message.
 
@@ -1144,4 +1147,4 @@ a scope (`key_scope`, `path_scope`); the command targets (`set.path`,
 
 ---
 
-*Generated from [`docs/flow-blocks.md`](https://github.com/gencto/wyrm/blob/43b91017f5f2fe4d2c559a0a6af49f81e058de09/docs/flow-blocks.md) at commit [`43b9101`](https://github.com/gencto/wyrm/commit/43b91017f5f2fe4d2c559a0a6af49f81e058de09). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/flow-blocks.md`](https://github.com/gencto/wyrm/blob/b69e98f5eb344cac1672b7b0be996d9c4b640b63/docs/flow-blocks.md) at commit [`b69e98f`](https://github.com/gencto/wyrm/commit/b69e98f5eb344cac1672b7b0be996d9c4b640b63). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
