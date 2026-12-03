@@ -53,4 +53,4 @@ Plan: move to the newest redb together with a history SCHEMA bump that the updat
 
 ---
 
-*Generated from [`docs/adr/0014-embedded-historian.md`](https://github.com/gencto/wyrm/blob/3046a3c5b4786dd88c91256af6dee2b9219e61af/docs/adr/0014-embedded-historian.md) at commit [`3046a3c`](https://github.com/gencto/wyrm/commit/3046a3c5b4786dd88c91256af6dee2b9219e61af). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0014-embedded-historian.md`](https://github.com/gencto/wyrm/blob/642f9dd25c05455ee15b5674c00d747420a35bdb/docs/adr/0014-embedded-historian.md) at commit [`642f9dd`](https://github.com/gencto/wyrm/commit/642f9dd25c05455ee15b5674c00d747420a35bdb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

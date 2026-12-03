@@ -124,4 +124,4 @@ wyr --key admin.key flow stop|start|reload|remove local peak
 
 ---
 
-*Generated from [`docs/broker.md`](https://github.com/gencto/wyrm/blob/3046a3c5b4786dd88c91256af6dee2b9219e61af/docs/broker.md) at commit [`3046a3c`](https://github.com/gencto/wyrm/commit/3046a3c5b4786dd88c91256af6dee2b9219e61af). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/broker.md`](https://github.com/gencto/wyrm/blob/642f9dd25c05455ee15b5674c00d747420a35bdb/docs/broker.md) at commit [`642f9dd`](https://github.com/gencto/wyrm/commit/642f9dd25c05455ee15b5674c00d747420a35bdb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
