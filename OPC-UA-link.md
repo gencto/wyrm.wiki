@@ -371,4 +371,4 @@ while the server still enforces it.
 
 ---
 
-*Generated from [`docs/opcua.md`](https://github.com/gencto/wyrm/blob/c142abe8d786a93a66e4daa9de9dd4951501cfcc/docs/opcua.md) at commit [`c142abe`](https://github.com/gencto/wyrm/commit/c142abe8d786a93a66e4daa9de9dd4951501cfcc). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/opcua.md`](https://github.com/gencto/wyrm/blob/3046a3c5b4786dd88c91256af6dee2b9219e61af/docs/opcua.md) at commit [`3046a3c`](https://github.com/gencto/wyrm/commit/3046a3c5b4786dd88c91256af6dee2b9219e61af). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
