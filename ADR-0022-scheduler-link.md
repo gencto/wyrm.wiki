@@ -137,4 +137,4 @@ One source, three hosts (ADR 0023):
 
 ---
 
-*Generated from [`docs/adr/0022-scheduler-link.md`](https://github.com/gencto/wyrm/blob/f6b3409323f743713ce9213c2c59c4205d7cc029/docs/adr/0022-scheduler-link.md) at commit [`f6b3409`](https://github.com/gencto/wyrm/commit/f6b3409323f743713ce9213c2c59c4205d7cc029). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0022-scheduler-link.md`](https://github.com/gencto/wyrm/blob/4548e2e714c9db31314ab4a9336f846a37646be5/docs/adr/0022-scheduler-link.md) at commit [`4548e2e`](https://github.com/gencto/wyrm/commit/4548e2e714c9db31314ab4a9336f846a37646be5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
