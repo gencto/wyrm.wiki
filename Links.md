@@ -1217,4 +1217,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/docs/links.md) at commit [`37bce0a`](https://github.com/gencto/wyrm/commit/37bce0af1fb4064c9f278c9eda4f16864ff3bb76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/docs/links.md) at commit [`66b5672`](https://github.com/gencto/wyrm/commit/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

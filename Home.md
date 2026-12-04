@@ -67,7 +67,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
-| 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | proposed · 2026-12-04 |
+| 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | accepted · 2026-12-04 |
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
@@ -100,4 +100,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/links/official.json) at commit [`37bce0a`](https://github.com/gencto/wyrm/commit/37bce0af1fb4064c9f278c9eda4f16864ff3bb76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/links/official.json) at commit [`66b5672`](https://github.com/gencto/wyrm/commit/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
