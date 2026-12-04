@@ -175,4 +175,4 @@ Before, whoever had `write` on the DQL link defined a query over everything the 
 
 ---
 
-*Generated from [`docs/adr/0025-dql-link.md`](https://github.com/gencto/wyrm/blob/d87e301f012ff69d066f615b980202fd93da4af5/docs/adr/0025-dql-link.md) at commit [`d87e301`](https://github.com/gencto/wyrm/commit/d87e301f012ff69d066f615b980202fd93da4af5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0025-dql-link.md`](https://github.com/gencto/wyrm/blob/a7065619da04703d9480b8a48f051e7ac5e9d53d/docs/adr/0025-dql-link.md) at commit [`a706561`](https://github.com/gencto/wyrm/commit/a7065619da04703d9480b8a48f051e7ac5e9d53d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -223,7 +223,9 @@ historian stays the store on the site; only it deletes.
    a requester key and, if it runs as a process, starts again; the broker
    rebuilds once.
 3. The link asks ▸ **Next Batch** {After, Max} on its sink and gets
-   `{rows: [{seq, key, t, v, q}], next}`; it stores the rows, then asks again
+   `{rows: [{seq, key, t, v, q}], next, last}` (`last`: the journal's last
+   entry when read, so `last − next` bounds what still waits; the sync links
+   show it as `backlog`, ADR 0056); it stores the rows, then asks again
    with `after` = `next`. That `after` confirms every row up to it (at least
    once: a lost reply sends the batch again, so the database must replace on
    `(key, t)`). At most 5 000 rows and 1 MiB per batch.
@@ -305,4 +307,4 @@ it a `read` grant on the points (`requester` in its package, or `sys/links/<id>`
 
 ---
 
-*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/d87e301f012ff69d066f615b980202fd93da4af5/docs/history.md) at commit [`d87e301`](https://github.com/gencto/wyrm/commit/d87e301f012ff69d066f615b980202fd93da4af5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/a7065619da04703d9480b8a48f051e7ac5e9d53d/docs/history.md) at commit [`a706561`](https://github.com/gencto/wyrm/commit/a7065619da04703d9480b8a48f051e7ac5e9d53d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
