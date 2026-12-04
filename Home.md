@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 54 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 55 decisions |
 
 ## Official links
 
@@ -67,6 +67,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | proposed · 2026-12-04 |
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
@@ -76,7 +77,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0049 | [What the agent link and the gateway need for the Studio Assistant](ADR-0049-assistant-chat-gaps) | proposed · 2026-11-14 |
 | 0048 | [Updates, restore points and backups from Studio](ADR-0048-updates-restore-points-backups) | proposed · 2026-11-13 |
 | 0047 | [Checking an action without running it (`~act/<a>?check`)](ADR-0047-action-check) | accepted · 2026-11-13 |
-| 0046 | [Link grants on the site's storage](ADR-0046-link-grants-on-storage) | accepted · 2026-11-13 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -100,4 +100,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/4548e2e714c9db31314ab4a9336f846a37646be5/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/4548e2e714c9db31314ab4a9336f846a37646be5/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/4548e2e714c9db31314ab4a9336f846a37646be5/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/4548e2e714c9db31314ab4a9336f846a37646be5/links/official.json) at commit [`4548e2e`](https://github.com/gencto/wyrm/commit/4548e2e714c9db31314ab4a9336f846a37646be5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/links/official.json) at commit [`37bce0a`](https://github.com/gencto/wyrm/commit/37bce0af1fb4064c9f278c9eda4f16864ff3bb76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

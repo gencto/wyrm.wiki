@@ -52,6 +52,7 @@ ADR-0052-node-tags.md
 ADR-0053-history-column-blocks.md
 ADR-0054-owners-answer-their-values.md
 ADR-0055-static-glibc-builds.md
+ADR-0056-link-data-direction-and-sys-upstream.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md

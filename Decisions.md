@@ -58,8 +58,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
+| 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | proposed · 2026-12-04 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/4548e2e714c9db31314ab4a9336f846a37646be5/docs/adr) at commit [`4548e2e`](https://github.com/gencto/wyrm/commit/4548e2e714c9db31314ab4a9336f846a37646be5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/37bce0af1fb4064c9f278c9eda4f16864ff3bb76/docs/adr) at commit [`37bce0a`](https://github.com/gencto/wyrm/commit/37bce0af1fb4064c9f278c9eda4f16864ff3bb76). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
