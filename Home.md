@@ -57,7 +57,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 | [Scheduler](Scheduler) | Apps | Weekly schedules and special days that write values to points | process, wasm |
 | [Alarms](Alarms) | Apps | Alarm classes on points, records, acknowledgement and export | process, wasm |
 | [DQL queries](DQL) | Apps | Standing and ad-hoc queries over the tree, as tables | process, wasm |
-| [Platform upstreams](Uplink) | Apps | Live values to MQTT/UNS, Sparkplug B, ThingsBoard, Azure IoT Hub, AWS IoT Core | process, wasm |
+| [Platform upstreams](Uplink) | Platforms | Live values to MQTT/UNS, Sparkplug B, ThingsBoard, Azure IoT Hub, AWS IoT Core | process, wasm |
 | [Telegram](Telegram-link) | Messaging | Telegram bots: templates, recipients, paired chat users | process, wasm |
 | [Slack](Slack-link) | Messaging | Slack bots: templates and recipients, send only | process, wasm |
 | [Assistant agent](AI-agent-link) | Apps | An AI agent that plans changes for a person to approve | builtin |
@@ -100,4 +100,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/links/official.json) at commit [`66b5672`](https://github.com/gencto/wyrm/commit/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/61ecabc7530f7f0d4888ca414b503afc08a6871c/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/61ecabc7530f7f0d4888ca414b503afc08a6871c/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/61ecabc7530f7f0d4888ca414b503afc08a6871c/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/61ecabc7530f7f0d4888ca414b503afc08a6871c/links/official.json) at commit [`61ecabc`](https://github.com/gencto/wyrm/commit/61ecabc7530f7f0d4888ca414b503afc08a6871c). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -1051,7 +1051,10 @@ internet access uses a mirror (docs/operations.md, *Official links offline*).
 `attr.catalog`: one map per built-in driver of this broker and per
 repository package for this host, with `id` (`driver:<code>` or
 `package:<code>`), `code`, `link`, `title`, `summary`, `category`,
-`version`, `form` (`builtin`, `wasm`, `process`) and `official`. A driver's
+`direction` (of the category, ADR 0056: `in` Equipment and Test, `out`
+Platforms and History sync, `both` File stores and Messaging, `site` Apps;
+`in` for no category or one this broker does not know), `version`, `form`
+(`builtin`, `wasm`, `process`) and `official`. A driver's
 version is the broker's, a package's is the index's. A driver's title comes
 from the broker's own copy of the manifest, so built-in drivers have one
 without the network. A package's title, summary and category come only from
@@ -1217,4 +1220,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/docs/links.md) at commit [`66b5672`](https://github.com/gencto/wyrm/commit/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/61ecabc7530f7f0d4888ca414b503afc08a6871c/docs/links.md) at commit [`61ecabc`](https://github.com/gencto/wyrm/commit/61ecabc7530f7f0d4888ca414b503afc08a6871c). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -34,4 +34,4 @@ Modbus rules (the driver's, in `links/modbus/src/slave.rs`): points are views on
 
 ---
 
-*Generated from [`docs/adr/0024-driver-server-kinds.md`](https://github.com/gencto/wyrm/blob/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79/docs/adr/0024-driver-server-kinds.md) at commit [`66b5672`](https://github.com/gencto/wyrm/commit/66b5672c74a4a3e0573bf6fd52923cf06ed2ce79). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0024-driver-server-kinds.md`](https://github.com/gencto/wyrm/blob/61ecabc7530f7f0d4888ca414b503afc08a6871c/docs/adr/0024-driver-server-kinds.md) at commit [`61ecabc`](https://github.com/gencto/wyrm/commit/61ecabc7530f7f0d4888ca414b503afc08a6871c). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
