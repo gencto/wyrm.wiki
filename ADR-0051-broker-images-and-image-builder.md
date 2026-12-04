@@ -201,4 +201,4 @@ The owner accepted the maintainer's proposals ("в цілому пропозиц
 
 ---
 
-*Generated from [`docs/adr/0051-broker-images-and-image-builder.md`](https://github.com/gencto/wyrm/blob/61ecabc7530f7f0d4888ca414b503afc08a6871c/docs/adr/0051-broker-images-and-image-builder.md) at commit [`61ecabc`](https://github.com/gencto/wyrm/commit/61ecabc7530f7f0d4888ca414b503afc08a6871c). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0051-broker-images-and-image-builder.md`](https://github.com/gencto/wyrm/blob/d87e301f012ff69d066f615b980202fd93da4af5/docs/adr/0051-broker-images-and-image-builder.md) at commit [`d87e301`](https://github.com/gencto/wyrm/commit/d87e301f012ff69d066f615b980202fd93da4af5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
