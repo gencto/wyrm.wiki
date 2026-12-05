@@ -152,4 +152,4 @@ MQTT 3.1.1, QoS 0 and 1. Counters reset when the link starts.
 
 ---
 
-*Generated from [`docs/uplink.md`](https://github.com/gencto/wyrm/blob/79eae36970861fe852fb73e57084ae684c1f8b1d/docs/uplink.md) at commit [`79eae36`](https://github.com/gencto/wyrm/commit/79eae36970861fe852fb73e57084ae684c1f8b1d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/uplink.md`](https://github.com/gencto/wyrm/blob/9ebfc1b4859d07ccae696ebbd0d4b167c42ca9dd/docs/uplink.md) at commit [`9ebfc1b`](https://github.com/gencto/wyrm/commit/9ebfc1b4859d07ccae696ebbd0d4b167c42ca9dd). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
