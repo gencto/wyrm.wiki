@@ -111,4 +111,4 @@ Tests: `links/agent/tests/agent.rs` `findings_are_bounded_inside_the_askers_righ
 
 ---
 
-*Generated from [`docs/adr/0049-assistant-chat-gaps.md`](https://github.com/gencto/wyrm/blob/8232e4b59647927bc9e86fd22fbbc91cecf74ce2/docs/adr/0049-assistant-chat-gaps.md) at commit [`8232e4b`](https://github.com/gencto/wyrm/commit/8232e4b59647927bc9e86fd22fbbc91cecf74ce2). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0049-assistant-chat-gaps.md`](https://github.com/gencto/wyrm/blob/79eae36970861fe852fb73e57084ae684c1f8b1d/docs/adr/0049-assistant-chat-gaps.md) at commit [`79eae36`](https://github.com/gencto/wyrm/commit/79eae36970861fe852fb73e57084ae684c1f8b1d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
