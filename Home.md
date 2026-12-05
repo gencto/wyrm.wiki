@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 55 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 57 decisions |
 
 ## Official links
 
@@ -67,6 +67,8 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
+| 0057 | [Published views: a project copied to the broker, opened at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-05 |
 | 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | accepted · 2026-12-04 |
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
@@ -75,8 +77,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0051 | [Broker images for boards, and a web image builder](ADR-0051-broker-images-and-image-builder) | proposed · 2026-11-25 |
 | 0050 | [Biometric unlock with device keys, and finding a gateway on the local network](ADR-0050-device-unlock-and-gateway-discovery) | accepted · 2026-11-14 |
 | 0049 | [What the agent link and the gateway need for the Studio Assistant](ADR-0049-assistant-chat-gaps) | proposed · 2026-11-14 |
-| 0048 | [Updates, restore points and backups from Studio](ADR-0048-updates-restore-points-backups) | proposed · 2026-11-13 |
-| 0047 | [Checking an action without running it (`~act/<a>?check`)](ADR-0047-action-check) | accepted · 2026-11-13 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -100,4 +100,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/114525310fabf15c91dd7d55b0f6eb172a9d128c/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/114525310fabf15c91dd7d55b0f6eb172a9d128c/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/114525310fabf15c91dd7d55b0f6eb172a9d128c/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/114525310fabf15c91dd7d55b0f6eb172a9d128c/links/official.json) at commit [`1145253`](https://github.com/gencto/wyrm/commit/114525310fabf15c91dd7d55b0f6eb172a9d128c). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed/links/official.json) at commit [`d4b0fa0`](https://github.com/gencto/wyrm/commit/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

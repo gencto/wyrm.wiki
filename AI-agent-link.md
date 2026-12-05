@@ -281,4 +281,4 @@ own (security review, ADR 0031).
 
 ---
 
-*Generated from [`docs/agent.md`](https://github.com/gencto/wyrm/blob/114525310fabf15c91dd7d55b0f6eb172a9d128c/docs/agent.md) at commit [`1145253`](https://github.com/gencto/wyrm/commit/114525310fabf15c91dd7d55b0f6eb172a9d128c). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/agent.md`](https://github.com/gencto/wyrm/blob/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed/docs/agent.md) at commit [`d4b0fa0`](https://github.com/gencto/wyrm/commit/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

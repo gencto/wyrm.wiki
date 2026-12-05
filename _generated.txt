@@ -53,6 +53,8 @@ ADR-0053-history-column-blocks.md
 ADR-0054-owners-answer-their-values.md
 ADR-0055-static-glibc-builds.md
 ADR-0056-link-data-direction-and-sys-upstream.md
+ADR-0057-published-views-viewer.md
+ADR-0058-html-pages-from-claude.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md

@@ -59,8 +59,10 @@ One file per decision, in the order they were made. The status says whether a de
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | accepted · 2026-12-04 |
+| 0057 | [Published views: a project copied to the broker, opened at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-05 |
+| 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/114525310fabf15c91dd7d55b0f6eb172a9d128c/docs/adr) at commit [`1145253`](https://github.com/gencto/wyrm/commit/114525310fabf15c91dd7d55b0f6eb172a9d128c). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed/docs/adr) at commit [`d4b0fa0`](https://github.com/gencto/wyrm/commit/d4b0fa01afb0d0ba79db4a7a38123ad7beed76ed). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
