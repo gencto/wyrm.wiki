@@ -61,8 +61,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | accepted · 2026-12-04 |
 | 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-05 |
 | 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
+| 0059 | [Metering and SCADA links: DNP3, DLMS/COSEM, M-Bus; devices that dial in; register books](ADR-0059-meter-and-scada-links-dial-in-and-register-books) | proposed · 2026-12-05 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/9ebfc1b4859d07ccae696ebbd0d4b167c42ca9dd/docs/adr) at commit [`9ebfc1b`](https://github.com/gencto/wyrm/commit/9ebfc1b4859d07ccae696ebbd0d4b167c42ca9dd). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/547287b13bc4464a6a004f9a00ded52d229a3de4/docs/adr) at commit [`547287b`](https://github.com/gencto/wyrm/commit/547287b13bc4464a6a004f9a00ded52d229a3de4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

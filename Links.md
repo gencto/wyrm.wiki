@@ -212,6 +212,9 @@ messenger and history sync apps check the same.
   driver framework. Guide: [`docs/http.md`](HTTP-link).
 - **BACnet** (`links/bacnet`): BACnet/IP devices (driver `bacnet`, package `bacnet`). Guide: [`docs/bacnet.md`](BACnet-link).
 - **KNX** (`links/knx`, driver and package `knx`): group addresses of a KNX installation over KNXnet/IP tunnelling or routing, with datapoint types and an ETS import. Guide: [`docs/knx.md`](KNX-link).
+- **DNP3** (`links/dnp3`, driver `dnp3`): outstations as an IEEE 1815 master over TCP or serial, or outstations that dial in to a listener and appear as devices by themselves; the register book (an integrity poll) becomes points with `create_from_book` (ADR 0059). Guide: [`docs/dnp3.md`](DNP3-link).
+- **DLMS/COSEM** (`links/dlms`, driver `dlms`): energy meters over the IEC 62056-47 wrapper, HDLC or an optical probe, or meters that dial in; the meter's object list is its register book, its OBIS codes the point ids (ADR 0059). Guide: [`docs/dlms.md`](DLMS-COSEM-link).
+- **M-Bus** (`links/mbus`, driver `mbus`): wired M-Bus meters on a serial line or a TCP gateway, primary and secondary addresses, bus scans that add the meters found; a `REQ_UD2` read is the register book (ADR 0059). Guide: [`docs/mbus.md`](M-Bus-link).
 - **OPC UA client** (`links/opcua`, driver `opcua`, package `opcua`): nodes of OPC UA servers as points, with security and certificates. Guide: [`docs/opcua.md`](OPC-UA-link).
 - **Prometheus** (`links/prometheus`, driver and package `prometheus`): scrapes Prometheus / OpenMetrics endpoints and turns series selectors into points. Guide: [`docs/prometheus.md`](Prometheus-link).
 - **File stores** (`links/s3`, `links/gdrive`, `links/webdav`, `links/localfs`; drivers and packages `s3`, `gdrive`, `webdav`, `localfs`): a bucket, a Google Drive folder, a WebDAV collection or a directory of the host (disk, USB/SD, NFS/SMB mount) as a tree of folders and files, with Create Folder, Upload File, Download and Delete. Guide: [`docs/filestores.md`](File-store-links).
@@ -1220,4 +1223,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/9ebfc1b4859d07ccae696ebbd0d4b167c42ca9dd/docs/links.md) at commit [`9ebfc1b`](https://github.com/gencto/wyrm/commit/9ebfc1b4859d07ccae696ebbd0d4b167c42ca9dd). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/547287b13bc4464a6a004f9a00ded52d229a3de4/docs/links.md) at commit [`547287b`](https://github.com/gencto/wyrm/commit/547287b13bc4464a6a004f9a00ded52d229a3de4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

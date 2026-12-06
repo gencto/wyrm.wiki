@@ -13,6 +13,9 @@
 - [Alarms](Alarms)
 - [DQL — queries over the tree](DQL)
 - [Uplink: platform upstreams](Uplink)
+- [DLMS/COSEM link](DLMS-COSEM-link)
+- [DNP3 link](DNP3-link)
+- [M-Bus link](M-Bus-link)
 - [MikroTik link](MikroTik-link)
 
 **03 Links**

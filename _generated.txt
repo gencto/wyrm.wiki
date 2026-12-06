@@ -55,12 +55,15 @@ ADR-0055-static-glibc-builds.md
 ADR-0056-link-data-direction-and-sys-upstream.md
 ADR-0057-published-views-viewer.md
 ADR-0058-html-pages-from-claude.md
+ADR-0059-meter-and-scada-links-dial-in-and-register-books.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md
 Backups.md
 Broker-reference.md
 Claude-connector.md
+DLMS-COSEM-link.md
+DNP3-link.md
 DQL.md
 Data-storage-and-history.md
 Decisions.md
@@ -71,6 +74,7 @@ Home.md
 KNX-link.md
 Links.md
 Logic-blocks-in-dataflows.md
+M-Bus-link.md
 Messenger-links.md
 MikroTik-link.md
 Modbus.md
