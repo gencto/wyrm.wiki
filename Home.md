@@ -7,7 +7,7 @@ to values, `set` a value, `invoke` an action. Under the tree runs
 on top: key-space conventions, canonical CBOR, tokens and static plugins.
 Zenoh itself is not patched or forked.
 
-> **Status: before 1.0 (version 0.2.0).** The protocol (`spec/` 0.2.40) and the
+> **Status: before 1.0 (version 0.3.0).** The protocol (`spec/` 0.2.40) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Every
 > protocol link is tested against its own simulator. No link has been checked
 > against a real device yet ([ADR 0029](ADR-0029-delegated-decisions),
@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 58 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 61 decisions |
 
 ## Official links
 
@@ -70,6 +70,9 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
+| 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) |  |
+| 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
 | 0059 | [Metering and SCADA links: DNP3, DLMS/COSEM, M-Bus; devices that dial in; register books](ADR-0059-meter-and-scada-links-dial-in-and-register-books) | proposed · 2026-12-05 |
 | 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
 | 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-05 |
@@ -77,9 +80,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
-| 0052 | [Node tags: `attr.tag`, tags held by the broker, tags in `view=list`](ADR-0052-node-tags) | proposed · 2026-11-11 |
-| 0051 | [Broker images for boards, and a web image builder](ADR-0051-broker-images-and-image-builder) | proposed · 2026-11-25 |
-| 0050 | [Biometric unlock with device keys, and finding a gateway on the local network](ADR-0050-device-unlock-and-gateway-discovery) | accepted · 2026-11-14 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -103,4 +103,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/3cf8fefab3baf716d518594b1bb4bc0376a7bc24/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/3cf8fefab3baf716d518594b1bb4bc0376a7bc24/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/3cf8fefab3baf716d518594b1bb4bc0376a7bc24/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/3cf8fefab3baf716d518594b1bb4bc0376a7bc24/links/official.json) at commit [`3cf8fef`](https://github.com/gencto/wyrm/commit/3cf8fefab3baf716d518594b1bb4bc0376a7bc24). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0/links/official.json) at commit [`7bcfe87`](https://github.com/gencto/wyrm/commit/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -62,8 +62,11 @@ One file per decision, in the order they were made. The status says whether a de
 | 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-05 |
 | 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
 | 0059 | [Metering and SCADA links: DNP3, DLMS/COSEM, M-Bus; devices that dial in; register books](ADR-0059-meter-and-scada-links-dial-in-and-register-books) | proposed · 2026-12-05 |
+| 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
+| 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) |  |
+| 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/3cf8fefab3baf716d518594b1bb4bc0376a7bc24/docs/adr) at commit [`3cf8fef`](https://github.com/gencto/wyrm/commit/3cf8fefab3baf716d518594b1bb4bc0376a7bc24). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0/docs/adr) at commit [`7bcfe87`](https://github.com/gencto/wyrm/commit/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

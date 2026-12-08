@@ -14,7 +14,7 @@ Flutter app, is the desktop window onto one broker or a chain of them.
 *Wyrm*: a wingless serpent-dragon. Its long body of segments is like a tree of
 nodes, and it is kin to the dragon on Zenoh's logo.
 
-> **Status: before 1.0 (version 0.2.0).** The protocol (`spec/` 0.2.40) and the
+> **Status: before 1.0 (version 0.3.0).** The protocol (`spec/` 0.2.40) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Every
 > protocol link is tested against its own simulator. No link has been checked
 > against a real device yet ([ADR 0029](ADR-0029-delegated-decisions),
@@ -87,7 +87,7 @@ examples/demo/run.sh          # build, then start plant → edge → central; Ct
 
 ### WYRM Studio
 
-Studio needs Flutter 3.50.0 (pinned in `studio/pubspec.yaml`) and `frx`.
+Studio needs Flutter 3.50.2 (pinned in `studio/pubspec.yaml`) and `frx`.
 
 ```sh
 cd studio && flutter pub get
@@ -195,4 +195,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/3cf8fefab3baf716d518594b1bb4bc0376a7bc24/README.md) at commit [`3cf8fef`](https://github.com/gencto/wyrm/commit/3cf8fefab3baf716d518594b1bb4bc0376a7bc24). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0/README.md) at commit [`7bcfe87`](https://github.com/gencto/wyrm/commit/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

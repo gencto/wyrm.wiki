@@ -56,6 +56,9 @@ ADR-0056-link-data-direction-and-sys-upstream.md
 ADR-0057-published-views-viewer.md
 ADR-0058-html-pages-from-claude.md
 ADR-0059-meter-and-scada-links-dial-in-and-register-books.md
+ADR-0060-company-sign-in-oidc-ldap.md
+ADR-0061-identity-attributes.md
+ADR-0062-access-aware-studio.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md
