@@ -29,4 +29,4 @@
 
 ---
 
-*Generated from [`spec/03-val.md`](https://github.com/gencto/wyrm/blob/547287b13bc4464a6a004f9a00ded52d229a3de4/spec/03-val.md) at commit [`547287b`](https://github.com/gencto/wyrm/commit/547287b13bc4464a6a004f9a00ded52d229a3de4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/03-val.md`](https://github.com/gencto/wyrm/blob/3cf8fefab3baf716d518594b1bb4bc0376a7bc24/spec/03-val.md) at commit [`3cf8fef`](https://github.com/gencto/wyrm/commit/3cf8fefab3baf716d518594b1bb4bc0376a7bc24). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
