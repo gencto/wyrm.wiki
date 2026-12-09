@@ -339,7 +339,9 @@ while the server still enforces it.
   library (a pin or trust on first use trusts one certificate).
 - The application certificate is not renewed before it expires (10 years).
 - **RUSTSEC-2023-0071 ("Marvin", `rsa` 0.9 under `async-opcua`)**: a
-  timing side channel in RSA decryption; no 0.9 release fixes it. Where
+  timing side channel in RSA decryption; no 0.9 release fixes it. `rsa`
+  0.10 (2026-11-08) fixes it, but `async-opcua` 0.19 has no release on
+  it yet. Where
   the link uses its private key:
   - Decryption (the exposed operation): the response to every
     OpenSecureChannel, on the first open and on every token renewal, in
@@ -371,4 +373,4 @@ while the server still enforces it.
 
 ---
 
-*Generated from [`docs/opcua.md`](https://github.com/gencto/wyrm/blob/674c6d9a8fd89cbc5c95919ad3fb336d6f770129/docs/opcua.md) at commit [`674c6d9`](https://github.com/gencto/wyrm/commit/674c6d9a8fd89cbc5c95919ad3fb336d6f770129). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/opcua.md`](https://github.com/gencto/wyrm/blob/f87f6acdfea1c9d15d6bf79a0d968ddb54b34514/docs/opcua.md) at commit [`f87f6ac`](https://github.com/gencto/wyrm/commit/f87f6acdfea1c9d15d6bf79a0d968ddb54b34514). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
