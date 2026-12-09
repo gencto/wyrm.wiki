@@ -59,4 +59,4 @@ Downstream — те, що підключається до брокера: лін
 
 ---
 
-*Generated from [`spec/01-keyspace.md`](https://github.com/gencto/wyrm/blob/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0/spec/01-keyspace.md) at commit [`7bcfe87`](https://github.com/gencto/wyrm/commit/7bcfe8758c17ac4a43a61026e8162c0e062ff8a0). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/01-keyspace.md`](https://github.com/gencto/wyrm/blob/674c6d9a8fd89cbc5c95919ad3fb336d6f770129/spec/01-keyspace.md) at commit [`674c6d9`](https://github.com/gencto/wyrm/commit/674c6d9a8fd89cbc5c95919ad3fb336d6f770129). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
