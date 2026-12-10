@@ -45,4 +45,4 @@ Three advisories of 2026-11-16 made `cargo audit` fail on 36.0.20 (RUSTSEC-2026-
 
 ---
 
-*Generated from [`docs/adr/0010-wasm-host.md`](https://github.com/gencto/wyrm/blob/f87f6acdfea1c9d15d6bf79a0d968ddb54b34514/docs/adr/0010-wasm-host.md) at commit [`f87f6ac`](https://github.com/gencto/wyrm/commit/f87f6acdfea1c9d15d6bf79a0d968ddb54b34514). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0010-wasm-host.md`](https://github.com/gencto/wyrm/blob/faf2b40f375cf5a4b26776849c4f11a8599857c0/docs/adr/0010-wasm-host.md) at commit [`faf2b40`](https://github.com/gencto/wyrm/commit/faf2b40f375cf5a4b26776849c4f11a8599857c0). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
