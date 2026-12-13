@@ -246,4 +246,4 @@ must be able to read the source point, and a watch reads with its author's right
 
 ---
 
-*Generated from [`docs/alarm.md`](https://github.com/gencto/wyrm/blob/faf2b40f375cf5a4b26776849c4f11a8599857c0/docs/alarm.md) at commit [`faf2b40`](https://github.com/gencto/wyrm/commit/faf2b40f375cf5a4b26776849c4f11a8599857c0). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/alarm.md`](https://github.com/gencto/wyrm/blob/b554ce5a68e1c1bbdd05396cb43b047a440256bb/docs/alarm.md) at commit [`b554ce5`](https://github.com/gencto/wyrm/commit/b554ce5a68e1c1bbdd05396cb43b047a440256bb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
