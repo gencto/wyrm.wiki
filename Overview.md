@@ -182,7 +182,7 @@ cargo test --workspace --all-features
 - `spec/` is normative. A change there needs four more steps: update `spec/fixtures/gen.py`, regenerate the 28 fixtures, make every SDK's fixture test pass, and add a line to `spec/CHANGELOG.md`.
 - A decision goes into `docs/adr/`.
 - [CONTRIBUTING.md](https://github.com/gencto/wyrm/blob/main/CONTRIBUTING.md) has the code rules (wire enums, QoS, logging, drivers).
-- Zenoh is pinned to an exact version, now 1.10.1. The MSRV is Rust 1.97 (wasmtime 51).
+- Zenoh is pinned to an exact version, now 1.10.2. The MSRV is Rust 1.97 (wasmtime 51).
 
 ## Community
 
@@ -195,4 +195,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/f96382a6b7f3cb9859f036a5ae3a0467b13e8f33/README.md) at commit [`f96382a`](https://github.com/gencto/wyrm/commit/f96382a6b7f3cb9859f036a5ae3a0467b13e8f33). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/5eeaede0a2f409698168e0615f384690fcbf6725/README.md) at commit [`5eeaede`](https://github.com/gencto/wyrm/commit/5eeaede0a2f409698168e0615f384690fcbf6725). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
