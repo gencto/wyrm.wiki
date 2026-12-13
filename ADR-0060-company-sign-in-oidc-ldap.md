@@ -200,4 +200,4 @@ The live run of 2026-12-07 (Keycloak and OpenLDAP) found five gaps; the owner as
 
 ---
 
-*Generated from [`docs/adr/0060-company-sign-in-oidc-ldap.md`](https://github.com/gencto/wyrm/blob/b554ce5a68e1c1bbdd05396cb43b047a440256bb/docs/adr/0060-company-sign-in-oidc-ldap.md) at commit [`b554ce5`](https://github.com/gencto/wyrm/commit/b554ce5a68e1c1bbdd05396cb43b047a440256bb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0060-company-sign-in-oidc-ldap.md`](https://github.com/gencto/wyrm/blob/f96382a6b7f3cb9859f036a5ae3a0467b13e8f33/docs/adr/0060-company-sign-in-oidc-ldap.md) at commit [`f96382a`](https://github.com/gencto/wyrm/commit/f96382a6b7f3cb9859f036a5ae3a0467b13e8f33). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
