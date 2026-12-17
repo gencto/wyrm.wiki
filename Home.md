@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 61 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 62 decisions |
 
 ## Official links
 
@@ -70,6 +70,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
 | 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
 | 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) |  |
 | 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
@@ -79,7 +80,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | accepted · 2026-12-04 |
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
-| 0053 | [History store in column blocks](ADR-0053-history-column-blocks) | accepted · 2026-11-29 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -103,4 +103,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/5eeaede0a2f409698168e0615f384690fcbf6725/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/5eeaede0a2f409698168e0615f384690fcbf6725/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/5eeaede0a2f409698168e0615f384690fcbf6725/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/5eeaede0a2f409698168e0615f384690fcbf6725/links/official.json) at commit [`5eeaede`](https://github.com/gencto/wyrm/commit/5eeaede0a2f409698168e0615f384690fcbf6725). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290/links/official.json) at commit [`83a5a43`](https://github.com/gencto/wyrm/commit/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
