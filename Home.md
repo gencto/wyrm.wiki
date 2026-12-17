@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 70 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 71 decisions |
 
 ## Official links
 
@@ -43,7 +43,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 | [IEC 60870-5-104](IEC-60870-5-104-link) | Equipment | IEC 60870-5-104 and IEC 60870-5-101 stations (interrogation, spontaneous data, commands, register book) and WYRM as an IEC 104 controlled station, with IEC 62351-3 TLS and redundancy | builtin, process |
 | [DLMS/COSEM](DLMS-COSEM-link) | Equipment | DLMS/COSEM (IEC 62056) electricity, gas, water and heat meters: TCP wrapper or HDLC, RS-485 and optical probe, meters that dial in, register books | builtin, process |
 | [M-Bus](M-Bus-link) | Equipment | Wired M-Bus meters (EN 13757) on a serial line or a TCP gateway: primary and secondary addressing, scans, register books | builtin, process |
-| [CAN](CAN-link) | Equipment | CAN buses over SocketCAN (CAN FD) or a cannelloni UDP bridge: frames, DBC signals, J1939 with DM1 | builtin, process |
+| [CAN](CAN-link) | Equipment | CAN buses over SocketCAN (CAN FD) or a cannelloni UDP bridge: frames, DBC signals, J1939 with DM1, CANopen nodes | builtin, process |
 | [Wireless M-Bus](Wireless-M-Bus-link) | Equipment | Wireless M-Bus meters (EN 13757-4, OMS) through an iM871A or AMB8465 stick or hex telegrams over TCP: T1/C1/S1, AES modes 5 and 7, meters heard and added | builtin, process |
 | [Siemens S7](S7-link) | Equipment | S7-300/400/1200/1500 PLCs over S7comm (ISO-on-TCP) | builtin, process |
 | [EtherNet/IP](EtherNet-IP-link) | Equipment | Allen-Bradley Logix, SLC 500, MicroLogix and PLC-5 over EtherNet/IP: tags by name, PCCC data table addresses, tag lists with UDTs | builtin, process |
@@ -78,6 +78,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
 | 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
@@ -87,7 +88,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0065 | [SunSpec on the Modbus link](ADR-0065-sunspec-on-modbus) | proposed · 2026-12-16 |
 | 0064 | [IEC 60870-5-104 link](ADR-0064-iec104-link) | proposed · 2026-12-16 |
 | 0063 | [CAN link: SocketCAN with CAN FD, frames and DBC signals](ADR-0063-can-link) |  |
-| 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -111,4 +111,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/1d5bc01812f36a294774dcde59fa06a3e0c71d29/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/1d5bc01812f36a294774dcde59fa06a3e0c71d29/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/1d5bc01812f36a294774dcde59fa06a3e0c71d29/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/1d5bc01812f36a294774dcde59fa06a3e0c71d29/links/official.json) at commit [`1d5bc01`](https://github.com/gencto/wyrm/commit/1d5bc01812f36a294774dcde59fa06a3e0c71d29). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/d2eaeb5046d86392589ac2b55587874dd3e8baff/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/d2eaeb5046d86392589ac2b55587874dd3e8baff/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/d2eaeb5046d86392589ac2b55587874dd3e8baff/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/d2eaeb5046d86392589ac2b55587874dd3e8baff/links/official.json) at commit [`d2eaeb5`](https://github.com/gencto/wyrm/commit/d2eaeb5046d86392589ac2b55587874dd3e8baff). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

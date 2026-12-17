@@ -59,4 +59,4 @@ Renumbered 0025 → 0027 (0025 is the DQL link on another branch, 0026 history s
 
 ---
 
-*Generated from [`docs/adr/0027-file-store-links.md`](https://github.com/gencto/wyrm/blob/1d5bc01812f36a294774dcde59fa06a3e0c71d29/docs/adr/0027-file-store-links.md) at commit [`1d5bc01`](https://github.com/gencto/wyrm/commit/1d5bc01812f36a294774dcde59fa06a3e0c71d29). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0027-file-store-links.md`](https://github.com/gencto/wyrm/blob/d2eaeb5046d86392589ac2b55587874dd3e8baff/docs/adr/0027-file-store-links.md) at commit [`d2eaeb5`](https://github.com/gencto/wyrm/commit/d2eaeb5046d86392589ac2b55587874dd3e8baff). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

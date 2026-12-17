@@ -74,8 +74,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
+| 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/1d5bc01812f36a294774dcde59fa06a3e0c71d29/docs/adr) at commit [`1d5bc01`](https://github.com/gencto/wyrm/commit/1d5bc01812f36a294774dcde59fa06a3e0c71d29). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/d2eaeb5046d86392589ac2b55587874dd3e8baff/docs/adr) at commit [`d2eaeb5`](https://github.com/gencto/wyrm/commit/d2eaeb5046d86392589ac2b55587874dd3e8baff). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

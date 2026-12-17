@@ -34,7 +34,7 @@ Start with the root [README](Overview): what WYRM is, a quick start with one bro
 | [iec104.md](IEC-60870-5-104-link) | IEC 60870-5-104 as a controlling or a controlled station, and IEC 60870-5-101 lines (serial or TCP) as a controlling station: interrogation, spontaneous data, commands, register book |
 | [dlms.md](DLMS-COSEM-link) | DLMS/COSEM (IEC 62056) meters: wrapper, HDLC, optical probe, dial-in, object list as register book |
 | [mbus.md](M-Bus-link) | Wired M-Bus meters (EN 13757): serial or TCP gateway, scans, register book |
-| [can.md](CAN-link) | CAN / CAN FD over SocketCAN or a cannelloni bridge: DBC signals, J1939, DM1 |
+| [can.md](CAN-link) | CAN / CAN FD over SocketCAN or a cannelloni bridge: DBC signals, J1939, DM1, CANopen |
 | [opcua.md](OPC-UA-link) | OPC UA servers |
 | [s7.md](S7-link) | Siemens S7 PLCs |
 | [snmp.md](SNMP-link) | SNMP v2c and v3 agents |
@@ -55,4 +55,4 @@ Every protocol link has a simulator. The guides show how to run it. No link has 
 
 ---
 
-*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/1d5bc01812f36a294774dcde59fa06a3e0c71d29/docs/README.md) at commit [`1d5bc01`](https://github.com/gencto/wyrm/commit/1d5bc01812f36a294774dcde59fa06a3e0c71d29). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/d2eaeb5046d86392589ac2b55587874dd3e8baff/docs/README.md) at commit [`d2eaeb5`](https://github.com/gencto/wyrm/commit/d2eaeb5046d86392589ac2b55587874dd3e8baff). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

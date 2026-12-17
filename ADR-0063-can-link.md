@@ -97,7 +97,7 @@ J1939 is done **in the crate, on raw frames**, not on the kernel's `CAN_J1939` s
 - **DBC for J1939**: a message with `VFrameFormat` `J1939PG` (or a database with `ProtocolType "J1939"`) is imported as a `pgn` device (PGN and source from its id, `any_source` in the import makes source 255), signal attribute `SPN` kept as the point's `spn` (display, and the fault table's names).
 
 ## Later (each its own ADR, same transport)
-- **CANopen** (`links/canopen`): NMT, heartbeat/boot-up as devices that dial in (ADR 0059 `arrivals`), SDO read/write, PDO mapping, the EDS/XDD as the register book (`read_register_book`/`create_from_book`).
+- **CANopen**: built in this link, not a crate of its own — ADR 0072 (2026-12-16).
 - ISO-TP / UDS (`ReadDataByIdentifier`, DTCs) for diagnostics.
 
 ## Consequences
@@ -117,7 +117,7 @@ What the first build changed against the text above:
 - **Point param** names: `view` (not `kind`), `values` for the value table, `lamp`; DM lamps are one point per lamp.
 - **`import_dbc`** makes a connection that starts stopped (as every framework import). J1939 DBC ids with source 254 are read as any source.
 - **Filters** are set only on SocketCAN connections without J1939 (a PGN device takes any source).
-- **Point range** (2026-12-16): the params are `minimum`/`maximum`, not `min`/`max`: the framework copies a point's params into its meta's `cfg`, and the SDK takes `cfg.min`/`cfg.max` as the range of every write, so a point with the default 0/0 (no range) refused every value above 0.
+- **Point range** (2026-12-16, with ADR 0072): the params are `minimum`/`maximum`, not `min`/`max`: the framework copies a point's params into its meta's `cfg`, and the SDK takes `cfg.min`/`cfg.max` as the range of every write, so a point with the default 0/0 (no range) refused every value above 0.
 - **Remote frames** (2026-12-17) show in `recent_frames` only: they carry no data, so they are not a message's last frame and do not count as one.
 - **A write that is not sent** (2026-12-17) leaves the message's payload as it was: no later cycle or write sends its value.
 - **BAMs** (2026-12-17) of a connection go one after the other (J1939-21: one per node at a time); a message that waited sends its newest payload.
@@ -126,4 +126,4 @@ What the first build changed against the text above:
 
 ---
 
-*Generated from [`docs/adr/0063-can-link.md`](https://github.com/gencto/wyrm/blob/1d5bc01812f36a294774dcde59fa06a3e0c71d29/docs/adr/0063-can-link.md) at commit [`1d5bc01`](https://github.com/gencto/wyrm/commit/1d5bc01812f36a294774dcde59fa06a3e0c71d29). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0063-can-link.md`](https://github.com/gencto/wyrm/blob/d2eaeb5046d86392589ac2b55587874dd3e8baff/docs/adr/0063-can-link.md) at commit [`d2eaeb5`](https://github.com/gencto/wyrm/commit/d2eaeb5046d86392589ac2b55587874dd3e8baff). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
