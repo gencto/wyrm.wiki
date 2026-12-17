@@ -61,6 +61,7 @@ ADR-0061-identity-attributes.md
 ADR-0062-access-aware-studio.md
 ADR-0064-iec104-link.md
 ADR-0065-sunspec-on-modbus.md
+ADR-0066-opcua-server-and-subscriptions.md
 ADR-0067-ethernet-ip-link.md
 ADR-0068-lorawan-link.md
 ADR-0069-email-webhook-teams-messengers.md

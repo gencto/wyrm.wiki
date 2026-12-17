@@ -196,4 +196,4 @@ Added: what a flow on a broker needs and the engine could not do with its blocks
 
 ---
 
-*Generated from [`docs/adr/0040-flow-behaviours.md`](https://github.com/gencto/wyrm/blob/71b95a6fdb4456a4d2efde6d21017d521746dbac/docs/adr/0040-flow-behaviours.md) at commit [`71b95a6`](https://github.com/gencto/wyrm/commit/71b95a6fdb4456a4d2efde6d21017d521746dbac). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0040-flow-behaviours.md`](https://github.com/gencto/wyrm/blob/23c66c1c32560cb2af38aa88fd984d48ed40889d/docs/adr/0040-flow-behaviours.md) at commit [`23c66c1`](https://github.com/gencto/wyrm/commit/23c66c1c32560cb2af38aa88fd984d48ed40889d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

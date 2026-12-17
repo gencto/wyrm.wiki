@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 68 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 69 decisions |
 
 ## Official links
 
@@ -36,7 +36,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 | Link | Category | Summary | Forms |
 |---|---|---|---|
 | [Modbus](Modbus) | Equipment | Modbus TCP, RTU over TCP and serial RTU devices, as a master or as a slave | builtin, process |
-| [OPC UA client](OPC-UA-link) | Equipment | Nodes of OPC UA servers as points: batched reads, typed writes, browse | builtin, process |
+| [OPC UA client and server](OPC-UA-link) | Equipment | Nodes of OPC UA servers as points (reads or subscriptions, typed writes, browse), and an OPC UA server for SCADA of its points or mirrored subtrees | builtin, process |
 | [BACnet/IP](BACnet-link) | Equipment | BACnet/IP devices: Who-Is discovery, batched reads, writes with priorities, BBMD | builtin, process |
 | [KNX](KNX-link) | Equipment | KNX installations over KNXnet/IP: tunnelling and routing, group addresses with datapoint types, ETS import | builtin, process |
 | [DNP3](DNP3-link) | Equipment | DNP3 (IEEE 1815) master and outstation: TCP, serial, dial-in, TLS, SAv5, event times, unsolicited, CROB and analog commands, counter freezes, register book; serves the tree to SCADA | builtin, process |
@@ -82,11 +82,11 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
 | 0068 | [LoRaWAN link through the network server's MQTT integration](ADR-0068-lorawan-link) | proposed · 2026-12-16 |
 | 0067 | [EtherNet/IP link: CIP explicit messaging, Logix tags](ADR-0067-ethernet-ip-link) | proposed · 2026-12-16 |
+| 0066 | [OPC UA server of the tree, and subscriptions in the OPC UA client](ADR-0066-opcua-server-and-subscriptions) | proposed · 2026-12-16 |
 | 0065 | [SunSpec on the Modbus link](ADR-0065-sunspec-on-modbus) | proposed · 2026-12-16 |
 | 0064 | [IEC 60870-5-104 link](ADR-0064-iec104-link) | proposed · 2026-12-16 |
 | 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
 | 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) |  |
-| 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -110,4 +110,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/71b95a6fdb4456a4d2efde6d21017d521746dbac/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/71b95a6fdb4456a4d2efde6d21017d521746dbac/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/71b95a6fdb4456a4d2efde6d21017d521746dbac/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/71b95a6fdb4456a4d2efde6d21017d521746dbac/links/official.json) at commit [`71b95a6`](https://github.com/gencto/wyrm/commit/71b95a6fdb4456a4d2efde6d21017d521746dbac). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/23c66c1c32560cb2af38aa88fd984d48ed40889d/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/23c66c1c32560cb2af38aa88fd984d48ed40889d/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/23c66c1c32560cb2af38aa88fd984d48ed40889d/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/23c66c1c32560cb2af38aa88fd984d48ed40889d/links/official.json) at commit [`23c66c1`](https://github.com/gencto/wyrm/commit/23c66c1c32560cb2af38aa88fd984d48ed40889d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
