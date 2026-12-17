@@ -59,4 +59,4 @@ claims = { "sub": tstr, "roles": [tstr], "grants": [ {"k": key_expr, "p": perm} 
 
 ---
 
-*Generated from [`spec/04-attachment.md`](https://github.com/gencto/wyrm/blob/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/spec/04-attachment.md) at commit [`47205b7`](https://github.com/gencto/wyrm/commit/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/04-attachment.md`](https://github.com/gencto/wyrm/blob/706ff71e5edc202898106cee9ce7a7c4bd45def9/spec/04-attachment.md) at commit [`706ff71`](https://github.com/gencto/wyrm/commit/706ff71e5edc202898106cee9ce7a7c4bd45def9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

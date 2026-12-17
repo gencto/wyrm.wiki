@@ -47,7 +47,8 @@ impl Driver for ModbusDriver {
     fn plan(dev: &Device, points: &[(PointId, Point)]) -> Plan;
     async fn poll(t: &mut Transport, dev: &Device, plan: &Plan) -> Vec<(PointId, Result<Value, DriverError>)>;
     async fn write(t: &mut Transport, dev: &Device, id: &str, p: &Point, v: &Value) -> Result<(), DriverError>;
-    // optional hooks with defaults: io_timeout, poll_timeout, write_timeout, read_back_on_error, republish,
+    // optional hooks with defaults: poll_readings (values with the device's own times, several per point;
+    // ADR 0059 amendment 2026-12-16), io_timeout, poll_timeout, write_timeout, read_back_on_error, republish,
     // stale_misses, choices, RESCAN, actions, invoke, root_imports, convert, DIAGNOSTICS, DIAG_EXTRA,
     // take_outcomes, FOLDERS, and the server hooks of ADR 0024
 }
@@ -62,4 +63,4 @@ Everything else — tree, actions, edit, states, scheduling, subscription gating
 
 ---
 
-*Generated from [`docs/adr/0004-driver-framework.md`](https://github.com/gencto/wyrm/blob/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/docs/adr/0004-driver-framework.md) at commit [`47205b7`](https://github.com/gencto/wyrm/commit/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0004-driver-framework.md`](https://github.com/gencto/wyrm/blob/706ff71e5edc202898106cee9ce7a7c4bd45def9/docs/adr/0004-driver-framework.md) at commit [`706ff71`](https://github.com/gencto/wyrm/commit/706ff71e5edc202898106cee9ce7a7c4bd45def9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -387,4 +387,4 @@ Behaviour to know:
 
 ---
 
-*Generated from [`docs/knx.md`](https://github.com/gencto/wyrm/blob/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/docs/knx.md) at commit [`47205b7`](https://github.com/gencto/wyrm/commit/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/knx.md`](https://github.com/gencto/wyrm/blob/706ff71e5edc202898106cee9ce7a7c4bd45def9/docs/knx.md) at commit [`706ff71`](https://github.com/gencto/wyrm/commit/706ff71e5edc202898106cee9ce7a7c4bd45def9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
