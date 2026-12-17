@@ -52,4 +52,4 @@ several flows, users and links keep values there side by side.
 
 ---
 
-*Generated from [`docs/adr/0046-link-grants-on-storage.md`](https://github.com/gencto/wyrm/blob/3a7fc870be780efb0cd7e12692ae11c328461e06/docs/adr/0046-link-grants-on-storage.md) at commit [`3a7fc87`](https://github.com/gencto/wyrm/commit/3a7fc870be780efb0cd7e12692ae11c328461e06). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0046-link-grants-on-storage.md`](https://github.com/gencto/wyrm/blob/af19e877ef416d304c91bfdd4a0da19a259797b4/docs/adr/0046-link-grants-on-storage.md) at commit [`af19e87`](https://github.com/gencto/wyrm/commit/af19e877ef416d304c91bfdd4a0da19a259797b4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
