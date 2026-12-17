@@ -59,6 +59,7 @@ ADR-0059-meter-and-scada-links-dial-in-and-register-books.md
 ADR-0060-company-sign-in-oidc-ldap.md
 ADR-0061-identity-attributes.md
 ADR-0062-access-aware-studio.md
+ADR-0063-can-link.md
 ADR-0064-iec104-link.md
 ADR-0065-sunspec-on-modbus.md
 ADR-0066-opcua-server-and-subscriptions.md
@@ -72,6 +73,7 @@ Alarms.md
 BACnet-link.md
 Backups.md
 Broker-reference.md
+CAN-link.md
 Claude-connector.md
 DLMS-COSEM-link.md
 DNP3-link.md

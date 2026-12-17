@@ -26,6 +26,7 @@
 - [Modbus](Modbus)
 - [BACnet link](BACnet-link)
 - [KNX link](KNX-link)
+- [CAN link](CAN-link)
 - [OPC UA link](OPC-UA-link)
 - [S7 link (`s7`)](S7-link)
 - [EtherNet/IP link (`enip`)](EtherNet-IP-link)

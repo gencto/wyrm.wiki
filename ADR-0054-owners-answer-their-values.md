@@ -33,4 +33,4 @@ Every high-rate value already has an owner that holds its last sample. The link 
 
 ---
 
-*Generated from [`docs/adr/0054-owners-answer-their-values.md`](https://github.com/gencto/wyrm/blob/23c66c1c32560cb2af38aa88fd984d48ed40889d/docs/adr/0054-owners-answer-their-values.md) at commit [`23c66c1`](https://github.com/gencto/wyrm/commit/23c66c1c32560cb2af38aa88fd984d48ed40889d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0054-owners-answer-their-values.md`](https://github.com/gencto/wyrm/blob/1d5bc01812f36a294774dcde59fa06a3e0c71d29/docs/adr/0054-owners-answer-their-values.md) at commit [`1d5bc01`](https://github.com/gencto/wyrm/commit/1d5bc01812f36a294774dcde59fa06a3e0c71d29). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
