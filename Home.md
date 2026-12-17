@@ -20,14 +20,14 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | | Section | Pages |
 |---|---|---|
 | 01 | [Overview](Overview) | [Overview](Overview) · [Documentation map](Documentation-map) |
-| 02 | [Architecture](Broker-reference) | [Broker reference](Broker-reference) · [Data storage and history](Data-storage-and-history) · [Scheduler](Scheduler) · [Alarms](Alarms) · [DQL — queries over the tree](DQL) · [Uplink: platform upstreams](Uplink) · [DLMS/COSEM link](DLMS-COSEM-link) · [DNP3 link](DNP3-link) · [M-Bus link](M-Bus-link) · [MikroTik link](MikroTik-link) |
+| 02 | [Architecture](Broker-reference) | [Broker reference](Broker-reference) · [Data storage and history](Data-storage-and-history) · [Scheduler](Scheduler) · [Alarms](Alarms) · [DQL — queries over the tree](DQL) · [Uplink: platform upstreams](Uplink) · [DLMS/COSEM link](DLMS-COSEM-link) · [DNP3 link](DNP3-link) · [IEC 60870-5-104 link](IEC-60870-5-104-link) · [M-Bus link](M-Bus-link) · [MikroTik link](MikroTik-link) |
 | 03 | [Links](Links) | [Links: install, run and package them](Links) · [Modbus](Modbus) · [BACnet link](BACnet-link) · [KNX link](KNX-link) · [OPC UA link](OPC-UA-link) · [S7 link (`s7`)](S7-link) · [LoRaWAN link](LoRaWAN-link) · [SNMP link](SNMP-link) · [HTTP link](HTTP-link) · [Prometheus link](Prometheus-link) · [File store links: S3, Google Drive, WebDAV, local directories](File-store-links) · [Messenger links: bots, recipients, templates](Messenger-links) · [Telegram link](Telegram-link) · [Slack link](Slack-link) · [Email link](Email-link) · [Webhook link](Webhook-link) · [Microsoft Teams link](Microsoft-Teams-link) |
 | 04 | [Dataflow](Logic-blocks-in-dataflows) | [Logic blocks in dataflows](Logic-blocks-in-dataflows) |
 | 05 | [Studio and assistants](WYRM-Studio) | [WYRM Studio](WYRM-Studio) · [Claude connector — WYRM in Claude Desktop (ADR 0041)](Claude-connector) · [wyrm-mcp — the WYRM tree as MCP tools (ADR 0005)](wyrm-mcp) · [AI agent link (`links/agent`)](AI-agent-link) |
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 65 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 66 decisions |
 
 ## Official links
 
@@ -40,6 +40,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 | [BACnet/IP](BACnet-link) | Equipment | BACnet/IP devices: Who-Is discovery, batched reads, writes with priorities, BBMD | builtin, process |
 | [KNX](KNX-link) | Equipment | KNX installations over KNXnet/IP: tunnelling and routing, group addresses with datapoint types, ETS import | builtin, process |
 | [DNP3](DNP3-link) | Equipment | DNP3 outstations (IEEE 1815 master): TCP, serial and dial-in, integrity and event polls, unsolicited responses, CROB and analog output commands, register book | builtin, process |
+| [IEC 60870-5-104](IEC-60870-5-104-link) | Equipment | IEC 60870-5-104 and IEC 60870-5-101 stations (interrogation, spontaneous data, commands, register book) and WYRM as an IEC 104 controlled station, with IEC 62351-3 TLS and redundancy | builtin, process |
 | [DLMS/COSEM](DLMS-COSEM-link) | Equipment | DLMS/COSEM (IEC 62056) electricity, gas, water and heat meters: TCP wrapper or HDLC, RS-485 and optical probe, meters that dial in, register books | builtin, process |
 | [M-Bus](M-Bus-link) | Equipment | Wired M-Bus meters (EN 13757) on a serial line or a TCP gateway: primary and secondary addressing, scans, register books | builtin, process |
 | [Siemens S7](S7-link) | Equipment | S7-300/400/1200/1500 PLCs over S7comm (ISO-on-TCP) | builtin, process |
@@ -78,12 +79,12 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
 | 0068 | [LoRaWAN link through the network server's MQTT integration](ADR-0068-lorawan-link) | proposed · 2026-12-16 |
 | 0065 | [SunSpec on the Modbus link](ADR-0065-sunspec-on-modbus) | proposed · 2026-12-16 |
+| 0064 | [IEC 60870-5-104 link](ADR-0064-iec104-link) | proposed · 2026-12-16 |
 | 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
 | 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) |  |
 | 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
 | 0059 | [Metering and SCADA links: DNP3, DLMS/COSEM, M-Bus; devices that dial in; register books](ADR-0059-meter-and-scada-links-dial-in-and-register-books) | proposed · 2026-12-05 |
 | 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
-| 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-05 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -107,4 +108,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/2467b33f5dbd3c9bb06352c2eb8eee5de5cd7339/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/2467b33f5dbd3c9bb06352c2eb8eee5de5cd7339/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/2467b33f5dbd3c9bb06352c2eb8eee5de5cd7339/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/2467b33f5dbd3c9bb06352c2eb8eee5de5cd7339/links/official.json) at commit [`2467b33`](https://github.com/gencto/wyrm/commit/2467b33f5dbd3c9bb06352c2eb8eee5de5cd7339). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/links/official.json) at commit [`47205b7`](https://github.com/gencto/wyrm/commit/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

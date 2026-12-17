@@ -15,6 +15,7 @@
 - [Uplink: platform upstreams](Uplink)
 - [DLMS/COSEM link](DLMS-COSEM-link)
 - [DNP3 link](DNP3-link)
+- [IEC 60870-5-104 link](IEC-60870-5-104-link)
 - [M-Bus link](M-Bus-link)
 - [MikroTik link](MikroTik-link)
 

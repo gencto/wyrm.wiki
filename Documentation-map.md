@@ -31,6 +31,7 @@ Start with the root [README](Overview): what WYRM is, a quick start with one bro
 | [bacnet.md](BACnet-link) | BACnet/IP devices |
 | [knx.md](KNX-link) | KNX installations over KNXnet/IP (tunnelling and routing) |
 | [dnp3.md](DNP3-link) | DNP3 outstations as a master: TCP, serial, outstations that dial in, register book |
+| [iec104.md](IEC-60870-5-104-link) | IEC 60870-5-104 as a controlling or a controlled station, and IEC 60870-5-101 lines (serial or TCP) as a controlling station: interrogation, spontaneous data, commands, register book |
 | [dlms.md](DLMS-COSEM-link) | DLMS/COSEM (IEC 62056) meters: wrapper, HDLC, optical probe, dial-in, object list as register book |
 | [mbus.md](M-Bus-link) | Wired M-Bus meters (EN 13757): serial or TCP gateway, scans, register book |
 | [opcua.md](OPC-UA-link) | OPC UA servers |
@@ -53,4 +54,4 @@ Every protocol link has a simulator. The guides show how to run it. No link has 
 
 ---
 
-*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/2467b33f5dbd3c9bb06352c2eb8eee5de5cd7339/docs/README.md) at commit [`2467b33`](https://github.com/gencto/wyrm/commit/2467b33f5dbd3c9bb06352c2eb8eee5de5cd7339). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e/docs/README.md) at commit [`47205b7`](https://github.com/gencto/wyrm/commit/47205b7e62b6fbab8fb2b7f642f403bbeb3b4b7e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
