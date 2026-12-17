@@ -65,9 +65,10 @@ One file per decision, in the order they were made. The status says whether a de
 | 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
 | 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) |  |
 | 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
+| 0068 | [LoRaWAN link through the network server's MQTT integration](ADR-0068-lorawan-link) | proposed · 2026-12-16 |
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290/docs/adr) at commit [`83a5a43`](https://github.com/gencto/wyrm/commit/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/0fde486be446652350bfb52c9bab56a087f91fa4/docs/adr) at commit [`0fde486`](https://github.com/gencto/wyrm/commit/0fde486be446652350bfb52c9bab56a087f91fa4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -26,6 +26,7 @@
 - [KNX link](KNX-link)
 - [OPC UA link](OPC-UA-link)
 - [S7 link (`s7`)](S7-link)
+- [LoRaWAN link](LoRaWAN-link)
 - [SNMP link](SNMP-link)
 - [HTTP link](HTTP-link)
 - [Prometheus link](Prometheus-link)

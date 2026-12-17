@@ -59,6 +59,7 @@ ADR-0059-meter-and-scada-links-dial-in-and-register-books.md
 ADR-0060-company-sign-in-oidc-ldap.md
 ADR-0061-identity-attributes.md
 ADR-0062-access-aware-studio.md
+ADR-0068-lorawan-link.md
 ADR-0070-home-assistant-discovery.md
 AI-agent-link.md
 Alarms.md
@@ -77,6 +78,7 @@ HTTP-link.md
 Home.md
 KNX-link.md
 Links.md
+LoRaWAN-link.md
 Logic-blocks-in-dataflows.md
 M-Bus-link.md
 Messenger-links.md

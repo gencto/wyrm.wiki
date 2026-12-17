@@ -165,6 +165,7 @@ messenger and history sync apps check the same.
 - **`snmp`** (built in, from Driver): SNMP v2c/v3 poller; guide [snmp.md](SNMP-link).
 - **`mikrotik`** (built in, from Driver): MikroTik routers over the RouterOS API (API-SSL); guide [mikrotik.md](MikroTik-link).
 - **`s7`** (built in): Siemens S7-300/400/1200/1500 PLCs over S7comm (ISO-on-TCP); guide: [`docs/s7.md`](S7-link).
+- **`lorawan`** (built in): LoRaWAN sensors through the MQTT integration of ChirpStack v4 or The Things Stack v3: uplinks as points, downlinks as writes; guide: [`docs/lorawan.md`](LoRaWAN-link).
 - **Link SDK** (`crates/wyrm-link-sdk`): the raw link layer, the driver
   framework (Connection → Device → Point with `Add`/`Edit`/`Remove` actions)
   and `process::run` for a link that runs as its own binary.
@@ -540,7 +541,7 @@ The broker starts it with a cleared environment (only `RUST_LOG`,
 | Variable | Value |
 |---|---|
 | `WYRM_SITE`, `WYRM_LINK_ID` | Site and link id. |
-| `WYRM_ENDPOINT` | The broker's `tls/` listener on loopback. A link started by hand (an external link, a package on another host) may list several endpoints, comma-separated, in the order to try: `tls/10.0.0.1:7448,tls/10.0.0.2:7448` (a site with a standby broker, ADR 0036). One session per endpoint: the link connects to the first that answers, and serves it only when the site's broker is there (the liveliness token `wy/<site>/sys/broker`); a router without it, or whose broker has been gone for `WYRM_BROKER_WAIT_S`, is left for the next endpoint. |
+| `WYRM_ENDPOINT` | The broker's `tls/` listener on loopback. A link started by hand (an external link, a package on another host) may list several endpoints, comma-separated, in the order to try: `tls/10.0.0.1:7448,tls/10.0.0.2:7448` (a site with a standby broker, ADR 0036). One session per endpoint: the link connects to the first that answers, and serves it only when the site's broker is there (the liveliness token `wy/<site>/sys/broker`); a router without it, or whose broker has been gone for `WYRM_BROKER_WAIT_S`, is left for the next endpoint. A broker whose term (`hello`, ADR 0036) is lower than one the link served is passed over too, at most once per endpoint in a row. |
 | `WYRM_BROKER_WAIT_S` | With several endpoints: seconds a router without the site's broker is kept before the next endpoint (15 by default). |
 | `WYRM_CA`, `WYRM_CERT`, `WYRM_KEY` | mTLS files: broker CA, the link's certificate (CN = link id) and key. |
 | `WYRM_TOKEN_FILE` | The link token for `hello`. |
@@ -1223,4 +1224,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290/docs/links.md) at commit [`83a5a43`](https://github.com/gencto/wyrm/commit/83a5a43bfc52a68c71bfc46f901b6e6bf39d3290). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/0fde486be446652350bfb52c9bab56a087f91fa4/docs/links.md) at commit [`0fde486`](https://github.com/gencto/wyrm/commit/0fde486be446652350bfb52c9bab56a087f91fa4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
