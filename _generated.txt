@@ -60,6 +60,7 @@ ADR-0060-company-sign-in-oidc-ldap.md
 ADR-0061-identity-attributes.md
 ADR-0062-access-aware-studio.md
 ADR-0068-lorawan-link.md
+ADR-0069-email-webhook-teams-messengers.md
 ADR-0070-home-assistant-discovery.md
 AI-agent-link.md
 Alarms.md
@@ -73,6 +74,7 @@ DQL.md
 Data-storage-and-history.md
 Decisions.md
 Documentation-map.md
+Email-link.md
 File-store-links.md
 HTTP-link.md
 Home.md
@@ -82,6 +84,7 @@ LoRaWAN-link.md
 Logic-blocks-in-dataflows.md
 M-Bus-link.md
 Messenger-links.md
+Microsoft-Teams-link.md
 MikroTik-link.md
 Modbus.md
 OPC-UA-link.md
@@ -104,6 +107,7 @@ Specification.md
 Telegram-link.md
 Uplink.md
 WYRM-Studio.md
+Webhook-link.md
 _Footer.md
 _Sidebar.md
 img/agent-steps.svg

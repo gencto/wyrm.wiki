@@ -34,6 +34,9 @@
 - [Messenger links: bots, recipients, templates](Messenger-links)
 - [Telegram link](Telegram-link)
 - [Slack link](Slack-link)
+- [Email link](Email-link)
+- [Webhook link](Webhook-link)
+- [Microsoft Teams link](Microsoft-Teams-link)
 
 **04 Dataflow**
 

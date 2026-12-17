@@ -203,6 +203,12 @@ messenger and history sync apps check the same.
   their inviter's rights and the link's grants. Not embedded: packages `telegram`,
   `telegram-process`, `slack`, `slack-process`. Guides: [`docs/messenger.md`](Messenger-links),
   [`docs/telegram.md`](Telegram-link), [`docs/slack.md`](Slack-link).
+- **Email** (`links/email`), **Webhook** (`links/webhook`) and **Microsoft Teams**
+  (`links/teams`), ADR 0069: the same core, send only. Email over SMTP (TLS or STARTTLS, AUTH,
+  subject from the template's `title`); JSON `wyrm-message/1` to a webhook whose whole URL is the
+  sealed token; Adaptive Cards to a Teams channel through a workflow. Packages `email`,
+  `webhook`, `teams` and their `-process` forms. Guides: [`docs/email.md`](Email-link),
+  [`docs/webhook.md`](Webhook-link), [`docs/teams.md`](Microsoft-Teams-link).
 - **Modbus** (`links/modbus`, built-in driver `modbus`, package `modbus`):
   a master of Modbus TCP, RTU over TCP and serial RTU devices, and a slave
   that serves the tree's values to masters (ADR 0024); `import_dsa` takes
@@ -1224,4 +1230,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/edc2c744484d696dd456eeb576b7f51fdcccb053/docs/links.md) at commit [`edc2c74`](https://github.com/gencto/wyrm/commit/edc2c744484d696dd456eeb576b7f51fdcccb053). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/e1f58c06d6428466984c4cd46c78d1156061c8cc/docs/links.md) at commit [`e1f58c0`](https://github.com/gencto/wyrm/commit/e1f58c06d6428466984c4cd46c78d1156061c8cc). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
