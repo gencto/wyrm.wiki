@@ -46,4 +46,4 @@ Today Studio builds for the web (`flutter build web --wasm`, 50–66 s, `main.da
 
 ---
 
-*Generated from [`docs/adr/0057-published-views-viewer.md`](https://github.com/gencto/wyrm/blob/af19e877ef416d304c91bfdd4a0da19a259797b4/docs/adr/0057-published-views-viewer.md) at commit [`af19e87`](https://github.com/gencto/wyrm/commit/af19e877ef416d304c91bfdd4a0da19a259797b4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0057-published-views-viewer.md`](https://github.com/gencto/wyrm/blob/71b95a6fdb4456a4d2efde6d21017d521746dbac/docs/adr/0057-published-views-viewer.md) at commit [`71b95a6`](https://github.com/gencto/wyrm/commit/71b95a6fdb4456a4d2efde6d21017d521746dbac). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
