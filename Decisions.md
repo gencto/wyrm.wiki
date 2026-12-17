@@ -67,6 +67,7 @@ One file per decision, in the order they were made. The status says whether a de
 | 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
 | 0064 | [IEC 60870-5-104 link](ADR-0064-iec104-link) | proposed · 2026-12-16 |
 | 0065 | [SunSpec on the Modbus link](ADR-0065-sunspec-on-modbus) | proposed · 2026-12-16 |
+| 0067 | [EtherNet/IP link: CIP explicit messaging, Logix tags](ADR-0067-ethernet-ip-link) | proposed · 2026-12-16 |
 | 0068 | [LoRaWAN link through the network server's MQTT integration](ADR-0068-lorawan-link) | proposed · 2026-12-16 |
 | 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
@@ -74,4 +75,4 @@ One file per decision, in the order they were made. The status says whether a de
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/706ff71e5edc202898106cee9ce7a7c4bd45def9/docs/adr) at commit [`706ff71`](https://github.com/gencto/wyrm/commit/706ff71e5edc202898106cee9ce7a7c4bd45def9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/3a7fc870be780efb0cd7e12692ae11c328461e06/docs/adr) at commit [`3a7fc87`](https://github.com/gencto/wyrm/commit/3a7fc870be780efb0cd7e12692ae11c328461e06). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

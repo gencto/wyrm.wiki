@@ -165,6 +165,7 @@ messenger and history sync apps check the same.
 - **`snmp`** (built in, from Driver): SNMP v2c/v3 poller; guide [snmp.md](SNMP-link).
 - **`mikrotik`** (built in, from Driver): MikroTik routers over the RouterOS API (API-SSL); guide [mikrotik.md](MikroTik-link).
 - **`s7`** (built in): Siemens S7-300/400/1200/1500 PLCs over S7comm (ISO-on-TCP); guide: [`docs/s7.md`](S7-link).
+- **`enip`** (built in): Allen-Bradley Logix and other CIP devices over EtherNet/IP: tags by name, tag lists with UDTs; guide: [`docs/enip.md`](EtherNet-IP-link).
 - **`lorawan`** (built in): LoRaWAN sensors through the MQTT integration of ChirpStack v4 or The Things Stack v3: uplinks as points, downlinks as writes; guide: [`docs/lorawan.md`](LoRaWAN-link).
 - **Link SDK** (`crates/wyrm-link-sdk`): the raw link layer, the driver
   framework (Connection → Device → Point with `Add`/`Edit`/`Remove` actions)
@@ -1231,4 +1232,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/706ff71e5edc202898106cee9ce7a7c4bd45def9/docs/links.md) at commit [`706ff71`](https://github.com/gencto/wyrm/commit/706ff71e5edc202898106cee9ce7a7c4bd45def9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/3a7fc870be780efb0cd7e12692ae11c328461e06/docs/links.md) at commit [`3a7fc87`](https://github.com/gencto/wyrm/commit/3a7fc870be780efb0cd7e12692ae11c328461e06). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

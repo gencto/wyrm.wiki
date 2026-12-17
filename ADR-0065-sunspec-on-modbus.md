@@ -34,4 +34,4 @@ Typing these maps in by hand means hundreds of registers per device, each with a
 
 ---
 
-*Generated from [`docs/adr/0065-sunspec-on-modbus.md`](https://github.com/gencto/wyrm/blob/706ff71e5edc202898106cee9ce7a7c4bd45def9/docs/adr/0065-sunspec-on-modbus.md) at commit [`706ff71`](https://github.com/gencto/wyrm/commit/706ff71e5edc202898106cee9ce7a7c4bd45def9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0065-sunspec-on-modbus.md`](https://github.com/gencto/wyrm/blob/3a7fc870be780efb0cd7e12692ae11c328461e06/docs/adr/0065-sunspec-on-modbus.md) at commit [`3a7fc87`](https://github.com/gencto/wyrm/commit/3a7fc870be780efb0cd7e12692ae11c328461e06). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

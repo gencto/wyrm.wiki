@@ -27,6 +27,7 @@
 - [KNX link](KNX-link)
 - [OPC UA link](OPC-UA-link)
 - [S7 link (`s7`)](S7-link)
+- [EtherNet/IP link (`enip`)](EtherNet-IP-link)
 - [LoRaWAN link](LoRaWAN-link)
 - [SNMP link](SNMP-link)
 - [HTTP link](HTTP-link)
