@@ -104,4 +104,4 @@ Relations across the tree (`hs:spaceRef`: this AHU serves these rooms; `feedsRef
 
 ---
 
-*Generated from [`docs/adr/0052-node-tags.md`](https://github.com/gencto/wyrm/blob/0fde486be446652350bfb52c9bab56a087f91fa4/docs/adr/0052-node-tags.md) at commit [`0fde486`](https://github.com/gencto/wyrm/commit/0fde486be446652350bfb52c9bab56a087f91fa4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0052-node-tags.md`](https://github.com/gencto/wyrm/blob/edc2c744484d696dd456eeb576b7f51fdcccb053/docs/adr/0052-node-tags.md) at commit [`edc2c74`](https://github.com/gencto/wyrm/commit/edc2c744484d696dd456eeb576b7f51fdcccb053). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
