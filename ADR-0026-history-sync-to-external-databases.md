@@ -90,4 +90,4 @@ What a link can do today:
 
 ---
 
-*Generated from [`docs/adr/0026-history-sync-to-external-databases.md`](https://github.com/gencto/wyrm/blob/0424b6efee49c4cb8997ffd17eb2a72515850477/docs/adr/0026-history-sync-to-external-databases.md) at commit [`0424b6e`](https://github.com/gencto/wyrm/commit/0424b6efee49c4cb8997ffd17eb2a72515850477). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0026-history-sync-to-external-databases.md`](https://github.com/gencto/wyrm/blob/2289511eff902d218e91757545aad4c8fdd19304/docs/adr/0026-history-sync-to-external-databases.md) at commit [`2289511`](https://github.com/gencto/wyrm/commit/2289511eff902d218e91757545aad4c8fdd19304). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
