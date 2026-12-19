@@ -84,10 +84,10 @@ request. `links/official.json` already names the forms of each link; its
 
 ### 4. Not decided here
 
-- **The framework's generic core.** Making the driver framework's core
-  non-generic (a typed shell over a shared `dyn` core) should cut the cost of
-  each built-in link to its own code. It is the larger gain for `full` and a
-  change of the core alone; measured and decided on its own.
+- **The framework's generic core.** Done 2026-12-19 (ADR 0004 amendment of
+  that day): the driver framework and the link runtime are compiled once for
+  all links. `full` went from 87.2 MiB to 76.1 MiB with no change in the
+  framework's bench and no change in a link.
 - **`uplink` as one link per platform**, as the messengers are (ADR 0039):
   a core crate and a link for MQTT, Sparkplug, ThingsBoard, Azure, AWS and
   Home Assistant. The owner is weighing it. It changes `downstream/uplink`,
@@ -122,4 +122,4 @@ Release, macOS arm64, stripped, this commit:
 
 ---
 
-*Generated from [`docs/adr/0073-what-a-broker-build-carries.md`](https://github.com/gencto/wyrm/blob/2289511eff902d218e91757545aad4c8fdd19304/docs/adr/0073-what-a-broker-build-carries.md) at commit [`2289511`](https://github.com/gencto/wyrm/commit/2289511eff902d218e91757545aad4c8fdd19304). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0073-what-a-broker-build-carries.md`](https://github.com/gencto/wyrm/blob/9e8c2373a41716d2c28d58b6fa3cdba5b2f8f265/docs/adr/0073-what-a-broker-build-carries.md) at commit [`9e8c237`](https://github.com/gencto/wyrm/commit/9e8c2373a41716d2c28d58b6fa3cdba5b2f8f265). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
