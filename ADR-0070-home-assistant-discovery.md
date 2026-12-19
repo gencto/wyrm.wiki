@@ -29,4 +29,4 @@ Home Assistant is the most common front end in small sites, homes and labs next 
 
 ---
 
-*Generated from [`docs/adr/0070-home-assistant-discovery.md`](https://github.com/gencto/wyrm/blob/74562252d839f02d4876fe514749a629e484445d/docs/adr/0070-home-assistant-discovery.md) at commit [`7456225`](https://github.com/gencto/wyrm/commit/74562252d839f02d4876fe514749a629e484445d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0070-home-assistant-discovery.md`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/docs/adr/0070-home-assistant-discovery.md) at commit [`dbc006c`](https://github.com/gencto/wyrm/commit/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

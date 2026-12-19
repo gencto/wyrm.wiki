@@ -340,4 +340,4 @@ What S7 PLCs have that this link does not do:
 
 ---
 
-*Generated from [`docs/s7.md`](https://github.com/gencto/wyrm/blob/74562252d839f02d4876fe514749a629e484445d/docs/s7.md) at commit [`7456225`](https://github.com/gencto/wyrm/commit/74562252d839f02d4876fe514749a629e484445d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/s7.md`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/docs/s7.md) at commit [`dbc006c`](https://github.com/gencto/wyrm/commit/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

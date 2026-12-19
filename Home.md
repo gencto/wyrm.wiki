@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 73 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 75 decisions |
 
 ## Official links
 
@@ -83,6 +83,8 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | proposed · 2026-12-19 |
+| 0075 | [Flows of an upstream broker configure the brokers below it](ADR-0075-flows-configure-brokers-below) | proposed · 2026-12-19 |
 | 0074 | [The uplink is one link per platform](ADR-0074-uplink-one-link-per-platform) |  |
 | 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) |  |
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
@@ -91,8 +93,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
 | 0068 | [LoRaWAN link through the network server's MQTT integration](ADR-0068-lorawan-link) | proposed · 2026-12-16 |
 | 0067 | [EtherNet/IP link: CIP explicit messaging, Logix tags](ADR-0067-ethernet-ip-link) | proposed · 2026-12-16 |
-| 0066 | [OPC UA server of the tree, and subscriptions in the OPC UA client](ADR-0066-opcua-server-and-subscriptions) | proposed · 2026-12-16 |
-| 0065 | [SunSpec on the Modbus link](ADR-0065-sunspec-on-modbus) | proposed · 2026-12-16 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -116,4 +116,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/74562252d839f02d4876fe514749a629e484445d/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/74562252d839f02d4876fe514749a629e484445d/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/74562252d839f02d4876fe514749a629e484445d/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/74562252d839f02d4876fe514749a629e484445d/links/official.json) at commit [`7456225`](https://github.com/gencto/wyrm/commit/74562252d839f02d4876fe514749a629e484445d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/links/official.json) at commit [`dbc006c`](https://github.com/gencto/wyrm/commit/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

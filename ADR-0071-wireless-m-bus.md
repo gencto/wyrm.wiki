@@ -41,4 +41,4 @@ A new framework link **`wmbus`** (`links/wmbus`, crate `wyrm-link-wmbus`), embed
 
 ---
 
-*Generated from [`docs/adr/0071-wireless-m-bus.md`](https://github.com/gencto/wyrm/blob/74562252d839f02d4876fe514749a629e484445d/docs/adr/0071-wireless-m-bus.md) at commit [`7456225`](https://github.com/gencto/wyrm/commit/74562252d839f02d4876fe514749a629e484445d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0071-wireless-m-bus.md`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/docs/adr/0071-wireless-m-bus.md) at commit [`dbc006c`](https://github.com/gencto/wyrm/commit/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

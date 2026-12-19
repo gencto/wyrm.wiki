@@ -77,8 +77,10 @@ One file per decision, in the order they were made. The status says whether a de
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
 | 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) |  |
 | 0074 | [The uplink is one link per platform](ADR-0074-uplink-one-link-per-platform) |  |
+| 0075 | [Flows of an upstream broker configure the brokers below it](ADR-0075-flows-configure-brokers-below) | proposed · 2026-12-19 |
+| 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | proposed · 2026-12-19 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/74562252d839f02d4876fe514749a629e484445d/docs/adr) at commit [`7456225`](https://github.com/gencto/wyrm/commit/74562252d839f02d4876fe514749a629e484445d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/docs/adr) at commit [`dbc006c`](https://github.com/gencto/wyrm/commit/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
