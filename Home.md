@@ -83,8 +83,8 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
-| 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | proposed · 2026-12-19 |
-| 0075 | [Flows of an upstream broker configure the brokers below it](ADR-0075-flows-configure-brokers-below) | proposed · 2026-12-19 |
+| 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | accepted · 2026-12-20 |
+| 0075 | [Flows of an upstream broker configure the brokers below it](ADR-0075-flows-configure-brokers-below) | accepted · 2026-12-20 |
 | 0074 | [The uplink is one link per platform](ADR-0074-uplink-one-link-per-platform) |  |
 | 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) |  |
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
@@ -116,4 +116,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3/links/official.json) at commit [`dbc006c`](https://github.com/gencto/wyrm/commit/dbc006cd3ec5633b5d83fecce699ae7b0795c6f3). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/a098ed6446b1e179a5538c5ec8e5212abdeb4517/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/a098ed6446b1e179a5538c5ec8e5212abdeb4517/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/a098ed6446b1e179a5538c5ec8e5212abdeb4517/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/a098ed6446b1e179a5538c5ec8e5212abdeb4517/links/official.json) at commit [`a098ed6`](https://github.com/gencto/wyrm/commit/a098ed6446b1e179a5538c5ec8e5212abdeb4517). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
