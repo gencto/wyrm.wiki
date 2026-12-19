@@ -75,8 +75,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
+| 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) |  |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/73af09484448d05d4f3e428803ec59e5b874ca7f/docs/adr) at commit [`73af094`](https://github.com/gencto/wyrm/commit/73af09484448d05d4f3e428803ec59e5b874ca7f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/2675d0d57f220505a961e734645bc4caf4f4875e/docs/adr) at commit [`2675d0d`](https://github.com/gencto/wyrm/commit/2675d0d57f220505a961e734645bc4caf4f4875e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Методи](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 71 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 72 decisions |
 
 ## Official links
 
@@ -78,6 +78,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) |  |
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
@@ -87,7 +88,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0066 | [OPC UA server of the tree, and subscriptions in the OPC UA client](ADR-0066-opcua-server-and-subscriptions) | proposed · 2026-12-16 |
 | 0065 | [SunSpec on the Modbus link](ADR-0065-sunspec-on-modbus) | proposed · 2026-12-16 |
 | 0064 | [IEC 60870-5-104 link](ADR-0064-iec104-link) | proposed · 2026-12-16 |
-| 0063 | [CAN link: SocketCAN with CAN FD, frames and DBC signals](ADR-0063-can-link) |  |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -111,4 +111,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/73af09484448d05d4f3e428803ec59e5b874ca7f/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/73af09484448d05d4f3e428803ec59e5b874ca7f/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/73af09484448d05d4f3e428803ec59e5b874ca7f/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/73af09484448d05d4f3e428803ec59e5b874ca7f/links/official.json) at commit [`73af094`](https://github.com/gencto/wyrm/commit/73af09484448d05d4f3e428803ec59e5b874ca7f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/2675d0d57f220505a961e734645bc4caf4f4875e/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/2675d0d57f220505a961e734645bc4caf4f4875e/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/2675d0d57f220505a961e734645bc4caf4f4875e/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/2675d0d57f220505a961e734645bc4caf4f4875e/links/official.json) at commit [`2675d0d`](https://github.com/gencto/wyrm/commit/2675d0d57f220505a961e734645bc4caf4f4875e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
