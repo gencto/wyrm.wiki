@@ -36,4 +36,4 @@ People use WYRM through a browser or app, not with an Ed25519 key or a client ce
 
 ---
 
-*Generated from [`docs/adr/0009-user-gateway-trust.md`](https://github.com/gencto/wyrm/blob/a098ed6446b1e179a5538c5ec8e5212abdeb4517/docs/adr/0009-user-gateway-trust.md) at commit [`a098ed6`](https://github.com/gencto/wyrm/commit/a098ed6446b1e179a5538c5ec8e5212abdeb4517). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0009-user-gateway-trust.md`](https://github.com/gencto/wyrm/blob/25bf75b5462d69903f23222a5ec4f2238ae2e633/docs/adr/0009-user-gateway-trust.md) at commit [`25bf75b`](https://github.com/gencto/wyrm/commit/25bf75b5462d69903f23222a5ec4f2238ae2e633). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
