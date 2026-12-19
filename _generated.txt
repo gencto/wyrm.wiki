@@ -70,6 +70,7 @@ ADR-0070-home-assistant-discovery.md
 ADR-0071-wireless-m-bus.md
 ADR-0072-canopen-in-the-can-link.md
 ADR-0073-what-a-broker-build-carries.md
+ADR-0074-uplink-one-link-per-platform.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md
@@ -101,6 +102,7 @@ Modbus.md
 OPC-UA-link.md
 Operations.md
 Overview.md
+Platform-links.md
 Prometheus-link.md
 S7-link.md
 SNMP-link.md
@@ -116,7 +118,6 @@ Spec-06-flow-def.md
 Spec-changelog.md
 Specification.md
 Telegram-link.md
-Uplink.md
 WYRM-Studio.md
 Webhook-link.md
 Wireless-M-Bus-link.md

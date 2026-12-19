@@ -40,7 +40,8 @@ nodes, and it is kin to the dragon on Zenoh's logo.
 - 14 ready-made flows in [`examples/flows`](https://github.com/gencto/wyrm/blob/main/examples/flows/README.md): a threshold alarm, running hours, daily energy, a schedule setpoint and more. A test compiles and runs each one.
 - Every deployed flow shows its counters in `dataflows/<id>/~val.stats`: samples, drops, restarts and command results ([ADR 0045](ADR-0045-flow-metrics)).
 - An embedded historian with watch groups, rollups and one file per day ([history](Data-storage-and-history)).
-- Built-in links: a scheduler (weekly schedules, special days, overrides; [scheduler](Scheduler)), alarms (classes, acknowledgement, escalation, export; [alarm](Alarms)), DQL (live tables over many points; [dql](DQL)) and uplink (MQTT UNS, Sparkplug B, ThingsBoard, Azure IoT Hub, AWS IoT Core; [uplink](Uplink)).
+- Built-in links: a scheduler (weekly schedules, special days, overrides; [scheduler](Scheduler)), alarms (classes, acknowledgement, escalation, export; [alarm](Alarms)), and DQL (live tables over many points; [dql](DQL)).
+- Platform links, one per platform: MQTT UNS, Sparkplug B, ThingsBoard, Azure IoT Hub, AWS IoT Core, Home Assistant ([uplink](Platform-links)).
 
 **Many sites**
 - Brokers form chains and stars over QUIC with mTLS. A downstream broker enrolls with its upstream, and the upstream reads it and commands it as the downstream allows ([broker reference](Broker-reference#two-brokers)).
@@ -195,4 +196,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/cc77d7812bde8566ac837f4b9b3d0a949ce0d397/README.md) at commit [`cc77d78`](https://github.com/gencto/wyrm/commit/cc77d7812bde8566ac837f4b9b3d0a949ce0d397). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/0973f306620ec73717510373befe225ced44276b/README.md) at commit [`0973f30`](https://github.com/gencto/wyrm/commit/0973f306620ec73717510373befe225ced44276b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

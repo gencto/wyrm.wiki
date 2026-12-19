@@ -34,12 +34,13 @@ link built in.
 |---|---|---|
 | Core | router, admin, gateway, flow engine, historian, storage, the broker's own update, the host of `wasm` packages | always in `wyrmd` |
 | System apps | `scheduler`, `dql`, `alarm` | built in at their reserved ids: they are the broker's own behaviour, work on the tree alone, and Studio's screens expect them |
-| Links to the outside | every protocol, the file stores, `uplink`, `agent` | products of their own; a build chooses which it carries |
+| Links to the outside | every protocol, the file stores, the platform links (`uplink-<platform>`, ADR 0074), `agent` | products of their own; a build chooses which it carries |
 
 The line between the second and the third layer is one question: is it the
 broker's behaviour, or a connection to the world outside it. `uplink` talks
 to MQTT brokers and clouds and grows with every platform, so it is of the
-third layer although it runs as an embedded app today.
+third layer. It ran as an embedded app when this was written; since ADR 0074
+it is six ordinary links.
 
 The process boundary is not the line. The broker is what owns the tree, the
 rights and its own state; a protocol is a load it carries.
@@ -59,7 +60,8 @@ cargo build --release -p wyrmd --no-default-features --features "system modbus m
 | `system` | `scheduler`, `dql`, `alarm` |
 | `protocols` | every protocol link |
 | `filestores` | `s3`, `gdrive`, `webdav`, `localfs` |
-| `uplink`, `agent` | the link of that name |
+| `uplink` | the six platform links `uplink-mqtt`, `uplink-sparkplug`, `uplink-thingsboard`, `uplink-azure`, `uplink-aws`, `uplink-homeassistant` (ADR 0074) |
+| `agent` | the link of that name |
 | `mock`, `portable-echo` | the test drivers and the example app |
 | one per link (`modbus`, `opcua`, …) | that link |
 
@@ -90,8 +92,10 @@ request. `links/official.json` already names the forms of each link; its
   framework's bench and no change in a link.
 - **`uplink` as one link per platform**, as the messengers are (ADR 0039):
   a core crate and a link for MQTT, Sparkplug, ThingsBoard, Azure, AWS and
-  Home Assistant. The owner is weighing it. It changes `downstream/uplink`,
-  its stored upstreams and the outputs of ADR 0056, so it needs a migration.
+  Home Assistant. Decided and built 2026-12-19 as ADR 0074, with no migration
+  (the owner's decision): the embedded `uplink`, its section and its reserved
+  id are gone; `full` has six drivers `uplink-<platform>`, each behind its own
+  feature, and the feature `uplink` is the six together.
 - **One host process for all protocol links** beside the broker (memory paid
   once, a driver's fault does not stop the broker). Not measured.
 
@@ -161,4 +165,4 @@ same host):
 
 ---
 
-*Generated from [`docs/adr/0073-what-a-broker-build-carries.md`](https://github.com/gencto/wyrm/blob/cc77d7812bde8566ac837f4b9b3d0a949ce0d397/docs/adr/0073-what-a-broker-build-carries.md) at commit [`cc77d78`](https://github.com/gencto/wyrm/commit/cc77d7812bde8566ac837f4b9b3d0a949ce0d397). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0073-what-a-broker-build-carries.md`](https://github.com/gencto/wyrm/blob/0973f306620ec73717510373befe225ced44276b/docs/adr/0073-what-a-broker-build-carries.md) at commit [`0973f30`](https://github.com/gencto/wyrm/commit/0973f306620ec73717510373befe225ced44276b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

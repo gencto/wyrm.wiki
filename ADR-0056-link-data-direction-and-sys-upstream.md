@@ -65,7 +65,9 @@ As built in Studio, beside the text above: *Add output* shows only the choices o
 2. File stores and Messaging are `both` ("оба").
 3. `sys/upstream` gets `add_output` ("давай додамо додати вивід до sys/upstream"); the Studio layout of decision 5 is proposed, not yet answered.
 
+Amended 2026-12-19 by ADR 0074: no output is built into the broker outside `sys/links`. The uplink is six platform links (`uplink-<platform>`), each a row of `attr.outputs` as any other output, with `builtin: false` (the field stays for its readers). A platform link's root has `status`, `error`, `last_sent` and `backlog` for all its upstreams, so point 4 is read at `downstream/<link>/…` as for a history sync link; each upstream keeps its own leaves below.
+
 
 ---
 
-*Generated from [`docs/adr/0056-link-data-direction-and-sys-upstream.md`](https://github.com/gencto/wyrm/blob/cc77d7812bde8566ac837f4b9b3d0a949ce0d397/docs/adr/0056-link-data-direction-and-sys-upstream.md) at commit [`cc77d78`](https://github.com/gencto/wyrm/commit/cc77d7812bde8566ac837f4b9b3d0a949ce0d397). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0056-link-data-direction-and-sys-upstream.md`](https://github.com/gencto/wyrm/blob/0973f306620ec73717510373befe225ced44276b/docs/adr/0056-link-data-direction-and-sys-upstream.md) at commit [`0973f30`](https://github.com/gencto/wyrm/commit/0973f306620ec73717510373befe225ced44276b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

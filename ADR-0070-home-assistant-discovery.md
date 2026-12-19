@@ -18,6 +18,8 @@ Home Assistant is the most common front end in small sites, homes and labs next 
 - Each point costs a shared list of its folder (one request per child for the whole meta) and one retained config; a restart of Home Assistant re-sends all configs.
 - Not done: device-based discovery (`homeassistant/device/<id>/config` with `cmps`), `default_entity_id`, Home Assistant device classes from units, buttons for actions (`~act`), units given as interned codes (no unit text is shown), entities of other sites taking commands, the uplink's other kinds announcing meta.
 
+- Amended 2026-12-19 by ADR 0074: Home Assistant is a link of its own (`uplink-homeassistant`) on the uplink core, so the MQTT client, the queue, the rates and the rights are still shared and not copied. The write path changed: no key that every link trusts. The link writes only where an operator grants it `write` (`sys/links/<id> ▸ grant`, ADR 0013), and every command is still within the author's `write`. The Add action is `add_upstream`; the availability topic is under the link's own key (`…/downstream/<link>/<name>/availability`).
+
 ## Alternatives
 - **Meta in the `mqtt` kind as a flag.** One kind with two formats is harder to read in forms and in the code; a kind of its own keeps `add_mqtt` a plain UNS.
 - **A separate Home Assistant link.** It would duplicate the MQTT client, the queue, rates and rights the uplink has; refused.
@@ -27,4 +29,4 @@ Home Assistant is the most common front end in small sites, homes and labs next 
 
 ---
 
-*Generated from [`docs/adr/0070-home-assistant-discovery.md`](https://github.com/gencto/wyrm/blob/cc77d7812bde8566ac837f4b9b3d0a949ce0d397/docs/adr/0070-home-assistant-discovery.md) at commit [`cc77d78`](https://github.com/gencto/wyrm/commit/cc77d7812bde8566ac837f4b9b3d0a949ce0d397). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0070-home-assistant-discovery.md`](https://github.com/gencto/wyrm/blob/0973f306620ec73717510373befe225ced44276b/docs/adr/0070-home-assistant-discovery.md) at commit [`0973f30`](https://github.com/gencto/wyrm/commit/0973f306620ec73717510373befe225ced44276b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -12,7 +12,7 @@ Start with the root [README](Overview): what WYRM is, a quick start with one bro
 | [scheduler.md](Scheduler) | switch equipment on a weekly schedule, with special days and overrides |
 | [dql.md](DQL) | collect values from many points into one table, or write them on to a target |
 | [alarm.md](Alarms) | raise alarms from points (range, boolean, staleness, quality), acknowledge them, send the records to a central database |
-| [uplink.md](Uplink) | send live values to an MQTT broker (UNS), a Sparkplug B host, ThingsBoard, Azure IoT Hub or AWS IoT Core |
+| [uplink.md](Platform-links) | the platform links: send live values to an MQTT broker (UNS), a Sparkplug B host, ThingsBoard, Azure IoT Hub, AWS IoT Core or Home Assistant |
 | [messenger.md](Messenger-links) | send alarms and reports to chat platforms from templates and recipients; [telegram.md](Telegram-link): paired users read and set points; [slack.md](Slack-link): mrkdwn and Block Kit |
 | [../deploy/docker](https://github.com/gencto/wyrm/blob/main/deploy/docker/README.md) | run the broker and links in minimal `scratch` containers; image sizes and memory |
 | [filestores.md](File-store-links) | connect S3, Google Drive, WebDAV or a local directory and move files |
@@ -55,4 +55,4 @@ Every protocol link has a simulator. The guides show how to run it. No link has 
 
 ---
 
-*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/cc77d7812bde8566ac837f4b9b3d0a949ce0d397/docs/README.md) at commit [`cc77d78`](https://github.com/gencto/wyrm/commit/cc77d7812bde8566ac837f4b9b3d0a949ce0d397). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/0973f306620ec73717510373befe225ced44276b/docs/README.md) at commit [`0973f30`](https://github.com/gencto/wyrm/commit/0973f306620ec73717510373befe225ced44276b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

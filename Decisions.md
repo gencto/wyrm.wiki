@@ -76,8 +76,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
 | 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) |  |
+| 0074 | [The uplink is one link per platform](ADR-0074-uplink-one-link-per-platform) |  |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/cc77d7812bde8566ac837f4b9b3d0a949ce0d397/docs/adr) at commit [`cc77d78`](https://github.com/gencto/wyrm/commit/cc77d7812bde8566ac837f4b9b3d0a949ce0d397). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/0973f306620ec73717510373befe225ced44276b/docs/adr) at commit [`0973f30`](https://github.com/gencto/wyrm/commit/0973f306620ec73717510373befe225ced44276b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
