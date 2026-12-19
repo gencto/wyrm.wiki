@@ -80,4 +80,4 @@ One file per decision, in the order they were made. The status says whether a de
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/2675d0d57f220505a961e734645bc4caf4f4875e/docs/adr) at commit [`2675d0d`](https://github.com/gencto/wyrm/commit/2675d0d57f220505a961e734645bc4caf4f4875e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/0424b6efee49c4cb8997ffd17eb2a72515850477/docs/adr) at commit [`0424b6e`](https://github.com/gencto/wyrm/commit/0424b6efee49c4cb8997ffd17eb2a72515850477). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

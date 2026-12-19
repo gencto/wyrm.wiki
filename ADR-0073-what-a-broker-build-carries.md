@@ -114,13 +114,12 @@ Release, macOS arm64, stripped, this commit:
 - The usual build does not change: same drivers, same tree, same tests.
 - A board that needs two protocols can run a broker about 35 MB smaller (56.2 MB against 91.4 MB), and
   a new protocol no longer makes that build larger.
-- Tests run with `full`. The other sets are checked by `clippy` (`core`,
-  `system modbus s3`, `uplink`, `opcua agent mock portable-echo`); CI does not
-  build them yet.
+- Tests run with `full`. CI also runs `clippy` on the core alone and on
+  `system modbus s3 uplink`, so a smaller build keeps compiling.
 - The alarm section's defaults are repeated in `wyrmd` (a build without the
   link still reads the section); a test holds them equal to the link's.
 
 
 ---
 
-*Generated from [`docs/adr/0073-what-a-broker-build-carries.md`](https://github.com/gencto/wyrm/blob/2675d0d57f220505a961e734645bc4caf4f4875e/docs/adr/0073-what-a-broker-build-carries.md) at commit [`2675d0d`](https://github.com/gencto/wyrm/commit/2675d0d57f220505a961e734645bc4caf4f4875e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0073-what-a-broker-build-carries.md`](https://github.com/gencto/wyrm/blob/0424b6efee49c4cb8997ffd17eb2a72515850477/docs/adr/0073-what-a-broker-build-carries.md) at commit [`0424b6e`](https://github.com/gencto/wyrm/commit/0424b6efee49c4cb8997ffd17eb2a72515850477). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
