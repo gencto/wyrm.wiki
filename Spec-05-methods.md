@@ -44,4 +44,4 @@ Default `get` — 10 с; `initializing` продовжує; `invoke` з `actions
 
 ---
 
-*Generated from [`spec/05-methods.md`](https://github.com/gencto/wyrm/blob/a41c5176752f5cda2cf4de19a94df1cfcb0749ba/spec/05-methods.md) at commit [`a41c517`](https://github.com/gencto/wyrm/commit/a41c5176752f5cda2cf4de19a94df1cfcb0749ba). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/05-methods.md`](https://github.com/gencto/wyrm/blob/d37e5e3b69bc999177fa174d43be9869b1e8dfcf/spec/05-methods.md) at commit [`d37e5e3`](https://github.com/gencto/wyrm/commit/d37e5e3b69bc999177fa174d43be9869b1e8dfcf). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

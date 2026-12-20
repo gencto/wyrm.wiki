@@ -14,7 +14,7 @@ Flutter app, is the desktop window onto one broker or a chain of them.
 *Wyrm*: a wingless serpent-dragon. Its long body of segments is like a tree of
 nodes, and it is kin to the dragon on Zenoh's logo.
 
-> **Status: before 1.0 (version 0.3.0).** The protocol (`spec/` 0.2.43) and the
+> **Status: before 1.0 (version 0.3.0).** The protocol (`spec/` 0.2.44) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Every
 > protocol link is tested against its own simulator. No link has been checked
 > against a real device yet ([ADR 0029](ADR-0029-delegated-decisions),
@@ -196,4 +196,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/a41c5176752f5cda2cf4de19a94df1cfcb0749ba/README.md) at commit [`a41c517`](https://github.com/gencto/wyrm/commit/a41c5176752f5cda2cf4de19a94df1cfcb0749ba). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/d37e5e3b69bc999177fa174d43be9869b1e8dfcf/README.md) at commit [`d37e5e3`](https://github.com/gencto/wyrm/commit/d37e5e3b69bc999177fa174d43be9869b1e8dfcf). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
