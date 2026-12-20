@@ -202,4 +202,4 @@ Engine зберігає останній семпл кожного входу і
 
 ---
 
-*Generated from [`spec/06-flow-def.md`](https://github.com/gencto/wyrm/blob/0b41a6fd829094e2fa138092afbd0f458052c1e4/spec/06-flow-def.md) at commit [`0b41a6f`](https://github.com/gencto/wyrm/commit/0b41a6fd829094e2fa138092afbd0f458052c1e4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/06-flow-def.md`](https://github.com/gencto/wyrm/blob/c36b617f5014a0f17b1615ac65590431f576068d/spec/06-flow-def.md) at commit [`c36b617`](https://github.com/gencto/wyrm/commit/c36b617f5014a0f17b1615ac65590431f576068d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
