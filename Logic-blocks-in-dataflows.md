@@ -516,7 +516,7 @@ caller then needs read on the reader's key and all of its scope (for
 УВАГА: a run that a trigger starts flows on along the edges. When a `set` or an
 `invoke` is downstream of the triggered node (directly, through other blocks
 or inside a custom block), the caller also needs that block's level on its
-target: `max(maxperm, write)`. A reader with no command downstream needs read
+target: `write` on the flow's own site, `config` on a site below (ADR 0075). A reader with no command downstream needs read
 alone. The same holds for a command block whose answer runs another command.
 
 ### Tables
@@ -1147,4 +1147,4 @@ a scope (`key_scope`, `path_scope`); the command targets (`set.path`,
 
 ---
 
-*Generated from [`docs/flow-blocks.md`](https://github.com/gencto/wyrm/blob/25bf75b5462d69903f23222a5ec4f2238ae2e633/docs/flow-blocks.md) at commit [`25bf75b`](https://github.com/gencto/wyrm/commit/25bf75b5462d69903f23222a5ec4f2238ae2e633). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/flow-blocks.md`](https://github.com/gencto/wyrm/blob/0b41a6fd829094e2fa138092afbd0f458052c1e4/docs/flow-blocks.md) at commit [`0b41a6f`](https://github.com/gencto/wyrm/commit/0b41a6fd829094e2fa138092afbd0f458052c1e4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

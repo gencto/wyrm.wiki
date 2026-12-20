@@ -24,4 +24,4 @@ Flows (spec 06) could only be deployed as JSON (`wyr flow deploy`, `dataflows/~a
 
 ---
 
-*Generated from [`docs/adr/0019-dataflow-editor.md`](https://github.com/gencto/wyrm/blob/25bf75b5462d69903f23222a5ec4f2238ae2e633/docs/adr/0019-dataflow-editor.md) at commit [`25bf75b`](https://github.com/gencto/wyrm/commit/25bf75b5462d69903f23222a5ec4f2238ae2e633). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0019-dataflow-editor.md`](https://github.com/gencto/wyrm/blob/0b41a6fd829094e2fa138092afbd0f458052c1e4/docs/adr/0019-dataflow-editor.md) at commit [`0b41a6f`](https://github.com/gencto/wyrm/commit/0b41a6fd829094e2fa138092afbd0f458052c1e4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
