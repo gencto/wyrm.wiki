@@ -49,4 +49,4 @@ For ARMv7 the CI job was run in an arm64 container (armhf cross toolchain, `qemu
 
 ---
 
-*Generated from [`docs/adr/0055-static-glibc-builds.md`](https://github.com/gencto/wyrm/blob/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49/docs/adr/0055-static-glibc-builds.md) at commit [`eaddaac`](https://github.com/gencto/wyrm/commit/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0055-static-glibc-builds.md`](https://github.com/gencto/wyrm/blob/62afbfabd519cb099f61b6d6ae3c8f84d6434a25/docs/adr/0055-static-glibc-builds.md) at commit [`62afbfa`](https://github.com/gencto/wyrm/commit/62afbfabd519cb099f61b6d6ae3c8f84d6434a25). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

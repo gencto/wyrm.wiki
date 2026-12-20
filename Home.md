@@ -7,7 +7,7 @@ to values, `set` a value, `invoke` an action. Under the tree runs
 on top: key-space conventions, canonical CBOR, tokens and static plugins.
 Zenoh itself is not patched or forked.
 
-> **Status: before 1.0 (version 0.3.0).** The protocol (`spec/` 0.2.44) and the
+> **Status: before 1.0 (version 0.4.0).** The protocol (`spec/` 0.2.44) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Every
 > protocol link is tested against its own simulator. No link has been checked
 > against a real device yet ([ADR 0029](ADR-0029-delegated-decisions),
@@ -116,4 +116,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49/links/official.json) at commit [`eaddaac`](https://github.com/gencto/wyrm/commit/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/62afbfabd519cb099f61b6d6ae3c8f84d6434a25/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/62afbfabd519cb099f61b6d6ae3c8f84d6434a25/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/62afbfabd519cb099f61b6d6ae3c8f84d6434a25/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/62afbfabd519cb099f61b6d6ae3c8f84d6434a25/links/official.json) at commit [`62afbfa`](https://github.com/gencto/wyrm/commit/62afbfabd519cb099f61b6d6ae3c8f84d6434a25). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
