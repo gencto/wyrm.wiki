@@ -117,4 +117,4 @@ Slack bots send only, for now (receiving needs Socket Mode; ADR 0039).
 
 ---
 
-*Generated from [`docs/telegram.md`](https://github.com/gencto/wyrm/blob/d37e5e3b69bc999177fa174d43be9869b1e8dfcf/docs/telegram.md) at commit [`d37e5e3`](https://github.com/gencto/wyrm/commit/d37e5e3b69bc999177fa174d43be9869b1e8dfcf). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/telegram.md`](https://github.com/gencto/wyrm/blob/fb83a63380954618a56623f601d4b541931977ec/docs/telegram.md) at commit [`fb83a63`](https://github.com/gencto/wyrm/commit/fb83a63380954618a56623f601d4b541931977ec). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
