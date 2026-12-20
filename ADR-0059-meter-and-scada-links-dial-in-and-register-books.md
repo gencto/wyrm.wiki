@@ -228,4 +228,4 @@ Owner, 2026-12-16: the next item of the links roadmap ("рухаємось да�
 
 ---
 
-*Generated from [`docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md`](https://github.com/gencto/wyrm/blob/5f515a1e0f2633f4dcc520b58459515eb5931ddc/docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md) at commit [`5f515a1`](https://github.com/gencto/wyrm/commit/5f515a1e0f2633f4dcc520b58459515eb5931ddc). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md`](https://github.com/gencto/wyrm/blob/38d6bcad5bc88183a0fa01e7bc32f9f7bc474d08/docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md) at commit [`38d6bca`](https://github.com/gencto/wyrm/commit/38d6bcad5bc88183a0fa01e7bc32f9f7bc474d08). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
