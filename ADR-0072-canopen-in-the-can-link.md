@@ -151,4 +151,4 @@ PDO configuration written to a node (`read_pdo_mapping` only reads it).
 
 ---
 
-*Generated from [`docs/adr/0072-canopen-in-the-can-link.md`](https://github.com/gencto/wyrm/blob/62afbfabd519cb099f61b6d6ae3c8f84d6434a25/docs/adr/0072-canopen-in-the-can-link.md) at commit [`62afbfa`](https://github.com/gencto/wyrm/commit/62afbfabd519cb099f61b6d6ae3c8f84d6434a25). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0072-canopen-in-the-can-link.md`](https://github.com/gencto/wyrm/blob/2de005c66e393885eff3a748a3d20e8d87d12da5/docs/adr/0072-canopen-in-the-can-link.md) at commit [`2de005c`](https://github.com/gencto/wyrm/commit/2de005c66e393885eff3a748a3d20e8d87d12da5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

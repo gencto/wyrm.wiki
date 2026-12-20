@@ -25,4 +25,4 @@ Security is not optional in WYRM: TLS or mTLS on every connection except loopbac
 
 ---
 
-*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/62afbfabd519cb099f61b6d6ae3c8f84d6434a25/tool/site/build.py) at commit [`62afbfa`](https://github.com/gencto/wyrm/commit/62afbfabd519cb099f61b6d6ae3c8f84d6434a25). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/2de005c66e393885eff3a748a3d20e8d87d12da5/tool/site/build.py) at commit [`2de005c`](https://github.com/gencto/wyrm/commit/2de005c66e393885eff3a748a3d20e8d87d12da5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
