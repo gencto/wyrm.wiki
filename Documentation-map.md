@@ -19,7 +19,7 @@ Start with the root [README](Overview): what WYRM is, a quick start with one bro
 | [claude.md](Claude-connector) | connect Claude Desktop to the broker network as a gateway user (one-file extension, no API key) |
 | [mcp.md](wyrm-mcp) | let an AI assistant read the tree and propose changes for a person to approve |
 | [agent.md](AI-agent-link) | work on the broker network from the command line (`wyrm-agent`), or run the AI agent link |
-| [flow-blocks.md](Logic-blocks-in-dataflows) | calculate in a dataflow with its 125 blocks; start from a ready-made flow in [`examples/flows`](https://github.com/gencto/wyrm/blob/main/examples/flows/README.md) |
+| [flow-blocks.md](Logic-blocks-in-dataflows) | calculate in a dataflow with its 129 blocks; start from a ready-made flow in [`examples/flows`](https://github.com/gencto/wyrm/blob/main/examples/flows/README.md) |
 | [operations.md](Operations) | run `wyrmd` under systemd or a container, know what a restart recovers and how fast, back up and restore `data_dir` |
 | studio.md | build WYRM Studio, the Flutter app: layout, rules, the `frx` commands of each phase, every screen's broker calls |
 
@@ -55,4 +55,4 @@ Every protocol link has a simulator. The guides show how to run it. No link has 
 
 ---
 
-*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/2de005c66e393885eff3a748a3d20e8d87d12da5/docs/README.md) at commit [`2de005c`](https://github.com/gencto/wyrm/commit/2de005c66e393885eff3a748a3d20e8d87d12da5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/a8fc862e2b85f8ac762675a9115f210216023f01/docs/README.md) at commit [`a8fc862`](https://github.com/gencto/wyrm/commit/a8fc862e2b85f8ac762675a9115f210216023f01). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

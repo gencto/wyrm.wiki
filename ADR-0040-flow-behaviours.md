@@ -163,7 +163,7 @@ Added: what a flow on a broker needs and the engine could not do with its blocks
 
 **Data:** `make_object` (a map of its named inputs: a map argument for an action), `make_array`, `get` (`path` `a.b.0` into maps and lists), `stats` (a list's `min`, `max`, `avg`, `sum`, `count`).
 
-**Events and state:** `changed` (`on_change`), `rising_edge`, `falling_edge` (`on_edge`), `counter` (`step`, `initial`, `reset`), `toggle` (`initial`, `reset`), `sample_and_hold` (`in`, `trigger`), `select` (`index`). These are what feeds `trigger` of §2. They follow the start rule: a sample born at the start gives the block its value and fires nothing, so `variable → rising_edge → trigger` does nothing at deploy while `alarm.out → rising_edge → trigger` fires on the first real alarm (for `rising_edge` nothing before counts as false). `counter` and `toggle` keep their state across a hot swap.
+**Events and state:** `changed` (`on_change`), `rising_edge`, `falling_edge` (`on_edge`), `counter` (`step`, `initial`, `reset`), `toggle` (`initial`, `reset`), `sample_and_hold` (`in`, `trigger`), `select` (`index`). These are what feeds `trigger` of §2. They follow the start rule: a sample born at the start gives the block its value and fires nothing, so `variable → rising_edge → trigger` does nothing at deploy while `if.out → rising_edge → trigger` fires the first time the condition is true (for `rising_edge` nothing before counts as false). `counter` and `toggle` keep their state across a hot swap.
 
 **Time:** `debounce` (the last value after `ms` without another) and `throttle` (the first at once, then the latest at the end of each `ms`). They have a clock only while a value waits (a quarter of `ms`, 5 to 50 ms), so the value goes out at most that much late.
 
@@ -196,4 +196,4 @@ Added: what a flow on a broker needs and the engine could not do with its blocks
 
 ---
 
-*Generated from [`docs/adr/0040-flow-behaviours.md`](https://github.com/gencto/wyrm/blob/2de005c66e393885eff3a748a3d20e8d87d12da5/docs/adr/0040-flow-behaviours.md) at commit [`2de005c`](https://github.com/gencto/wyrm/commit/2de005c66e393885eff3a748a3d20e8d87d12da5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0040-flow-behaviours.md`](https://github.com/gencto/wyrm/blob/a8fc862e2b85f8ac762675a9115f210216023f01/docs/adr/0040-flow-behaviours.md) at commit [`a8fc862`](https://github.com/gencto/wyrm/commit/a8fc862e2b85f8ac762675a9115f210216023f01). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

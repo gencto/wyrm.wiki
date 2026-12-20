@@ -160,4 +160,4 @@ To move a site to a new host: install `wyrmd` with the same `site` and `backups.
 
 ---
 
-*Generated from [`docs/backups.md`](https://github.com/gencto/wyrm/blob/2de005c66e393885eff3a748a3d20e8d87d12da5/docs/backups.md) at commit [`2de005c`](https://github.com/gencto/wyrm/commit/2de005c66e393885eff3a748a3d20e8d87d12da5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/backups.md`](https://github.com/gencto/wyrm/blob/a8fc862e2b85f8ac762675a9115f210216023f01/docs/backups.md) at commit [`a8fc862`](https://github.com/gencto/wyrm/commit/a8fc862e2b85f8ac762675a9115f210216023f01). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

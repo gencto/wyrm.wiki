@@ -14,7 +14,7 @@ Flutter app, is the desktop window onto one broker or a chain of them.
 *Wyrm*: a wingless serpent-dragon. Its long body of segments is like a tree of
 nodes, and it is kin to the dragon on Zenoh's logo.
 
-> **Status: before 1.0 (version 0.4.0).** The protocol (`spec/` 0.2.44) and the
+> **Status: before 1.0 (version 0.4.0).** The protocol (`spec/` 0.2.45) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Every
 > protocol link is tested against its own simulator. No link has been checked
 > against a real device yet ([ADR 0029](ADR-0029-delegated-decisions),
@@ -36,7 +36,7 @@ nodes, and it is kin to the dragon on Zenoh's logo.
 - Three ways to run a link: embedded, as a process, or as a sandboxed WebAssembly component. Links install while the broker runs: from the official list, a zip, a URL, Git or a `.wasm` file ([links](Links)).
 
 **Logic and data**
-- Dataflows: a graph of 125 block types. They cover math, logic, text, date and time, tables, readers, alarms, rhai scripts, WASM nodes and the action block that writes and invokes ([blocks](Logic-blocks-in-dataflows)). Every block has a value test.
+- Dataflows: a graph of 129 block types. They cover math, logic, text, date and time, tables, readers, progress steps, rhai scripts, WASM nodes and the action block that writes and invokes ([blocks](Logic-blocks-in-dataflows)). Every block has a value test.
 - 14 ready-made flows in [`examples/flows`](https://github.com/gencto/wyrm/blob/main/examples/flows/README.md): a threshold alarm, running hours, daily energy, a schedule setpoint and more. A test compiles and runs each one.
 - Every deployed flow shows its counters in `dataflows/<id>/~val.stats`: samples, drops, restarts and command results ([ADR 0045](ADR-0045-flow-metrics)).
 - An embedded historian with watch groups, rollups and one file per day ([history](Data-storage-and-history)).
@@ -196,4 +196,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/2de005c66e393885eff3a748a3d20e8d87d12da5/README.md) at commit [`2de005c`](https://github.com/gencto/wyrm/commit/2de005c66e393885eff3a748a3d20e8d87d12da5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/a8fc862e2b85f8ac762675a9115f210216023f01/README.md) at commit [`a8fc862`](https://github.com/gencto/wyrm/commit/a8fc862e2b85f8ac762675a9115f210216023f01). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
