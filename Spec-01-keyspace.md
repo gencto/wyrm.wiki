@@ -7,7 +7,7 @@ site       = seg
 branch     = "downstream/" link ("/" path)? ("/" suffix)?
            | "downstream/" site ("/connected")? ("/" suffix)?  ; downstream broker node
            | "upstream/" site ("/connected")? ("/" suffix)?    ; upstream broker node
-           | "dataflows/" flowid ("/" ("~def" | "~meta" | "~val" | "~act/" name | "nodes/" seg "/" suffix))?
+           | "dataflows/" flowid ("/" ("~def" | "~meta" | "~val" | "~act/" name | "nodes/" seg "/" suffix | "progress/" seg "/" suffix))?
            | "storage" ("/" path)? ("/" suffix)?                ; broker storage (0.2.2)
            | "pub/" profile "/~meta"
            | "sys/" syspath
@@ -61,4 +61,4 @@ Downstream — те, що підключається до брокера: лін
 
 ---
 
-*Generated from [`spec/01-keyspace.md`](https://github.com/gencto/wyrm/blob/c36b617f5014a0f17b1615ac65590431f576068d/spec/01-keyspace.md) at commit [`c36b617`](https://github.com/gencto/wyrm/commit/c36b617f5014a0f17b1615ac65590431f576068d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/01-keyspace.md`](https://github.com/gencto/wyrm/blob/5f515a1e0f2633f4dcc520b58459515eb5931ddc/spec/01-keyspace.md) at commit [`5f515a1`](https://github.com/gencto/wyrm/commit/5f515a1e0f2633f4dcc520b58459515eb5931ddc). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

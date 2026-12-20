@@ -329,4 +329,4 @@ bytes, 37 bits, IEEE floats.
 
 ---
 
-*Generated from [`docs/can.md`](https://github.com/gencto/wyrm/blob/c36b617f5014a0f17b1615ac65590431f576068d/docs/can.md) at commit [`c36b617`](https://github.com/gencto/wyrm/commit/c36b617f5014a0f17b1615ac65590431f576068d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/can.md`](https://github.com/gencto/wyrm/blob/5f515a1e0f2633f4dcc520b58459515eb5931ddc/docs/can.md) at commit [`5f515a1`](https://github.com/gencto/wyrm/commit/5f515a1e0f2633f4dcc520b58459515eb5931ddc). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
