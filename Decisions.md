@@ -59,7 +59,7 @@ One file per decision, in the order they were made. The status says whether a de
 | 0054 | [The owners of values answer their reads; the `~val` storage keeps raw puts only](ADR-0054-owners-answer-their-values) | accepted · 2026-12-03 |
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | accepted · 2026-12-04 |
-| 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-05 |
+| 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-13 |
 | 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
 | 0059 | [Metering and SCADA links: DNP3, DLMS/COSEM, M-Bus; devices that dial in; register books](ADR-0059-meter-and-scada-links-dial-in-and-register-books) | proposed · 2026-12-05 |
 | 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
@@ -83,4 +83,4 @@ One file per decision, in the order they were made. The status says whether a de
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/938571b3db06f6e589c76c472b990b9809c8d495/docs/adr) at commit [`938571b`](https://github.com/gencto/wyrm/commit/938571b3db06f6e589c76c472b990b9809c8d495). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49/docs/adr) at commit [`eaddaac`](https://github.com/gencto/wyrm/commit/eaddaac6fc75ab4aa9397e5a3554f01a3681bb49). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
