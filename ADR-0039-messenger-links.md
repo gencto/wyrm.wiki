@@ -54,4 +54,4 @@ A bot token is the bot: whoever holds it reads every update and writes anywhere 
 
 ---
 
-*Generated from [`docs/adr/0039-messenger-links.md`](https://github.com/gencto/wyrm/blob/a8fc862e2b85f8ac762675a9115f210216023f01/docs/adr/0039-messenger-links.md) at commit [`a8fc862`](https://github.com/gencto/wyrm/commit/a8fc862e2b85f8ac762675a9115f210216023f01). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0039-messenger-links.md`](https://github.com/gencto/wyrm/blob/8102098791bb1404a736c2c82ce3a7fcd3ab90a6/docs/adr/0039-messenger-links.md) at commit [`8102098`](https://github.com/gencto/wyrm/commit/8102098791bb1404a736c2c82ce3a7fcd3ab90a6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
