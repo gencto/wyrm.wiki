@@ -597,7 +597,12 @@ wyr link pack --component register.wasm --name register --version 1.0.0
 Each build is one zip, `<name>-<version>-<host>.zip`, in
 `<target dir>/wyrm-link` (or `--out`); the same input gives the same bytes.
 Unknown fields in the section are refused. `--no-build` packs the binaries
-built before; `--name` packs the crate under another package name. The
+built before; `--name` packs the crate under another package name.
+`--licenses <dir>` puts every file of the directory into each package of a
+binary as `licenses/<name>`: a binary linked statically with glibc carries
+the notice of that glibc (`packaging/licenses/glibc-notice.sh <target>
+<dir>` writes it on the host that links the binary; ADR 0055).
+`wyr repo build --licenses` does the same for the official packages. The
 format lives in `wyrm-link-sdk` (feature `package`): the broker checks a
 package with the same code that `wyr` writes it with.
 
@@ -1237,4 +1242,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/be0d82c970cd7cf17c576a4961c5884ba2dce70e/docs/links.md) at commit [`be0d82c`](https://github.com/gencto/wyrm/commit/be0d82c970cd7cf17c576a4961c5884ba2dce70e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/8692cc56d0e84f6a1582219e477564dcb1c44567/docs/links.md) at commit [`8692cc5`](https://github.com/gencto/wyrm/commit/8692cc56d0e84f6a1582219e477564dcb1c44567). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
