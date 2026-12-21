@@ -163,4 +163,4 @@ and no real stick has been run yet.
 
 ---
 
-*Generated from [`docs/wmbus.md`](https://github.com/gencto/wyrm/blob/aedfbb5adb94c5e8ea73b538be18298b11f12f5f/docs/wmbus.md) at commit [`aedfbb5`](https://github.com/gencto/wyrm/commit/aedfbb5adb94c5e8ea73b538be18298b11f12f5f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/wmbus.md`](https://github.com/gencto/wyrm/blob/ba7e6c635fdab4f503fc026984041e1ceb3b1ceb/docs/wmbus.md) at commit [`ba7e6c6`](https://github.com/gencto/wyrm/commit/ba7e6c635fdab4f503fc026984041e1ceb3b1ceb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
