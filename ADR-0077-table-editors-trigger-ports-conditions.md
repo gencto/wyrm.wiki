@@ -1,6 +1,6 @@
 # ADR 0077 — Table editors as trigger blocks, one firing rule, conditions, join and append
 
-**Status:** proposed · 2026-12-20 (owner decisions of that day; engine built, Studio follows)
+**Status:** proposed · 2026-12-20 (owner decisions of that day; engine built; Studio built 2026-12-21, `studio/docs/design/specs/flow-editor.md` §27–§30)
 
 Amends ADR 0044 §2 (its rule "table mutators are pure transforms") and ADR 0040 §2 (the
 firing rule of `trigger` now holds for every trigger port).
@@ -166,7 +166,7 @@ deployed again:
 
 - 130 node types (`table_append` added); 81 pure blocks (the three editors left the set).
 - Clients read `kind`, `roles` and the hints from `node_types`; an older client ignores
-  them. Studio's editor follows in its own change.
+  them. Studio's editor came in its own change (2026-12-21).
 - The write-ahead log of flow states grows by one record per flush only when a state
   changed or is older than a quarter of its age limit: a table variable does not write its
   table every 30 s for nothing.
@@ -174,4 +174,4 @@ deployed again:
 
 ---
 
-*Generated from [`docs/adr/0077-table-editors-trigger-ports-conditions.md`](https://github.com/gencto/wyrm/blob/2bec5506f29dabbe3afdc057362163cf6499cd37/docs/adr/0077-table-editors-trigger-ports-conditions.md) at commit [`2bec550`](https://github.com/gencto/wyrm/commit/2bec5506f29dabbe3afdc057362163cf6499cd37). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0077-table-editors-trigger-ports-conditions.md`](https://github.com/gencto/wyrm/blob/be0d82c970cd7cf17c576a4961c5884ba2dce70e/docs/adr/0077-table-editors-trigger-ports-conditions.md) at commit [`be0d82c`](https://github.com/gencto/wyrm/commit/be0d82c970cd7cf17c576a4961c5884ba2dce70e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
