@@ -239,4 +239,4 @@ Follow-ups of the review of the HLS build (issue #269). Built in `links/dlms`:
 
 ---
 
-*Generated from [`docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md`](https://github.com/gencto/wyrm/blob/d77c6a1284fb42a335dffb0c95b4e8a1d464e6be/docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md) at commit [`d77c6a1`](https://github.com/gencto/wyrm/commit/d77c6a1284fb42a335dffb0c95b4e8a1d464e6be). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md`](https://github.com/gencto/wyrm/blob/7c9699e8b45360f6d34a3a7d24ced5b4f00fcb9a/docs/adr/0059-meter-and-scada-links-dial-in-and-register-books.md) at commit [`7c9699e`](https://github.com/gencto/wyrm/commit/7c9699e8b45360f6d34a3a7d24ced5b4f00fcb9a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
