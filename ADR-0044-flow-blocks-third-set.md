@@ -47,6 +47,10 @@ A table is a value:
   engine the output is the next table. A flow that
   keeps a table across samples wires it through `table_recorder` or keeps it in
   broker storage.
+  **Amended 2026-12-20 by ADR 0077:** the three mutators are trigger blocks
+  that edit a `table` variable of the flow; the pure versions are removed.
+  `table_join` has inputs `left`/`right` and no `union` (`table_append`), and
+  `table_filter` takes conditions.
 - Per-row scripts (`table_filter`, `table_map_columns`, `table_edit_rows`,
   `table_remove_rows`) are rhai over the variables `row` (the row as a map) and
   `index`. A column name is not a variable: names come from the data and the
@@ -174,4 +178,4 @@ value on `in` meant nothing. Now:
 
 ---
 
-*Generated from [`docs/adr/0044-flow-blocks-third-set.md`](https://github.com/gencto/wyrm/blob/8102098791bb1404a736c2c82ce3a7fcd3ab90a6/docs/adr/0044-flow-blocks-third-set.md) at commit [`8102098`](https://github.com/gencto/wyrm/commit/8102098791bb1404a736c2c82ce3a7fcd3ab90a6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0044-flow-blocks-third-set.md`](https://github.com/gencto/wyrm/blob/2bec5506f29dabbe3afdc057362163cf6499cd37/docs/adr/0044-flow-blocks-third-set.md) at commit [`2bec550`](https://github.com/gencto/wyrm/commit/2bec5506f29dabbe3afdc057362163cf6499cd37). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

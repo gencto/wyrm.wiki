@@ -79,8 +79,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0074 | [The uplink is one link per platform](ADR-0074-uplink-one-link-per-platform) |  |
 | 0075 | [Flows of an upstream broker configure the brokers below it](ADR-0075-flows-configure-brokers-below) | accepted · 2026-12-20 |
 | 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | accepted · 2026-12-20 |
+| 0077 | [Table editors as trigger blocks, one firing rule, conditions, join and append](ADR-0077-table-editors-trigger-ports-conditions) | proposed · 2026-12-20 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/8102098791bb1404a736c2c82ce3a7fcd3ab90a6/docs/adr) at commit [`8102098`](https://github.com/gencto/wyrm/commit/8102098791bb1404a736c2c82ce3a7fcd3ab90a6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/2bec5506f29dabbe3afdc057362163cf6499cd37/docs/adr) at commit [`2bec550`](https://github.com/gencto/wyrm/commit/2bec5506f29dabbe3afdc057362163cf6499cd37). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

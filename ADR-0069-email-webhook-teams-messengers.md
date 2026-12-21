@@ -193,4 +193,4 @@ design, so the next step starts from it:
 
 ---
 
-*Generated from [`docs/adr/0069-email-webhook-teams-messengers.md`](https://github.com/gencto/wyrm/blob/8102098791bb1404a736c2c82ce3a7fcd3ab90a6/docs/adr/0069-email-webhook-teams-messengers.md) at commit [`8102098`](https://github.com/gencto/wyrm/commit/8102098791bb1404a736c2c82ce3a7fcd3ab90a6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0069-email-webhook-teams-messengers.md`](https://github.com/gencto/wyrm/blob/2bec5506f29dabbe3afdc057362163cf6499cd37/docs/adr/0069-email-webhook-teams-messengers.md) at commit [`2bec550`](https://github.com/gencto/wyrm/commit/2bec5506f29dabbe3afdc057362163cf6499cd37). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

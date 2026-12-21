@@ -725,4 +725,4 @@ hand-typed points. On a device of a master connection:
 
 ---
 
-*Generated from [`docs/modbus.md`](https://github.com/gencto/wyrm/blob/8102098791bb1404a736c2c82ce3a7fcd3ab90a6/docs/modbus.md) at commit [`8102098`](https://github.com/gencto/wyrm/commit/8102098791bb1404a736c2c82ce3a7fcd3ab90a6). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/modbus.md`](https://github.com/gencto/wyrm/blob/2bec5506f29dabbe3afdc057362163cf6499cd37/docs/modbus.md) at commit [`2bec550`](https://github.com/gencto/wyrm/commit/2bec5506f29dabbe3afdc057362163cf6499cd37). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
