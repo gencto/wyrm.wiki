@@ -11,4 +11,4 @@ Instant restart without a zero-copy index; no second source of truth; the same l
 
 ---
 
-*Generated from [`docs/adr/0003-broker-owns-only-itself.md`](https://github.com/gencto/wyrm/blob/9d58240c2d082e61258730aea9d2fee682e069d4/docs/adr/0003-broker-owns-only-itself.md) at commit [`9d58240`](https://github.com/gencto/wyrm/commit/9d58240c2d082e61258730aea9d2fee682e069d4). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0003-broker-owns-only-itself.md`](https://github.com/gencto/wyrm/blob/a757ced9c2b7a28186e102d9107cc587b8d2f83e/docs/adr/0003-broker-owns-only-itself.md) at commit [`a757ced`](https://github.com/gencto/wyrm/commit/a757ced9c2b7a28186e102d9107cc587b8d2f83e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
