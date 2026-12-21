@@ -144,4 +144,4 @@ Part 1 as above, with the deviations already written into it: an unknown ASDU ty
 
 ---
 
-*Generated from [`docs/adr/0064-iec104-link.md`](https://github.com/gencto/wyrm/blob/ba7e6c635fdab4f503fc026984041e1ceb3b1ceb/docs/adr/0064-iec104-link.md) at commit [`ba7e6c6`](https://github.com/gencto/wyrm/commit/ba7e6c635fdab4f503fc026984041e1ceb3b1ceb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0064-iec104-link.md`](https://github.com/gencto/wyrm/blob/b7bab0f18b524b44b7d6d4d605b1841af62cf378/docs/adr/0064-iec104-link.md) at commit [`b7bab0f`](https://github.com/gencto/wyrm/commit/b7bab0f18b524b44b7d6d4d605b1841af62cf378). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

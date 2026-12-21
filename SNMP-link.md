@@ -367,4 +367,4 @@ WYRM_SNMP_AGENT=127.0.0.1:16163 WYRM_SNMP_USER=sha1user WYRM_SNMP_PASS=sha1user-
 
 ---
 
-*Generated from [`docs/snmp.md`](https://github.com/gencto/wyrm/blob/ba7e6c635fdab4f503fc026984041e1ceb3b1ceb/docs/snmp.md) at commit [`ba7e6c6`](https://github.com/gencto/wyrm/commit/ba7e6c635fdab4f503fc026984041e1ceb3b1ceb). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/snmp.md`](https://github.com/gencto/wyrm/blob/b7bab0f18b524b44b7d6d4d605b1841af62cf378/docs/snmp.md) at commit [`b7bab0f`](https://github.com/gencto/wyrm/commit/b7bab0f18b524b44b7d6d4d605b1841af62cf378). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
