@@ -307,4 +307,4 @@ it a `read` grant on the points (`requester` in its package, or `sys/links/<id>`
 
 ---
 
-*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/5ea75100e67ee2afc8d57dd15e80373fc79f71f9/docs/history.md) at commit [`5ea7510`](https://github.com/gencto/wyrm/commit/5ea75100e67ee2afc8d57dd15e80373fc79f71f9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/5e05823bbe00e3d6fba67e463fa23e1094deb48e/docs/history.md) at commit [`5e05823`](https://github.com/gencto/wyrm/commit/5e05823bbe00e3d6fba67e463fa23e1094deb48e). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
