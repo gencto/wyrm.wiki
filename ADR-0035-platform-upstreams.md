@@ -39,4 +39,4 @@ What exists: history sync (ADR 0026) sends the historian's rows to databases in 
 
 ---
 
-*Generated from [`docs/adr/0035-platform-upstreams.md`](https://github.com/gencto/wyrm/blob/b3f92bba9f527d52b12d0526ba941fef8c17af6a/docs/adr/0035-platform-upstreams.md) at commit [`b3f92bb`](https://github.com/gencto/wyrm/commit/b3f92bba9f527d52b12d0526ba941fef8c17af6a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0035-platform-upstreams.md`](https://github.com/gencto/wyrm/blob/e81f8ba816bbb1edc2471d8a25720db4b87451e1/docs/adr/0035-platform-upstreams.md) at commit [`e81f8ba`](https://github.com/gencto/wyrm/commit/e81f8ba816bbb1edc2471d8a25720db4b87451e1). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

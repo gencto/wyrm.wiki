@@ -434,6 +434,12 @@ gateway: {
   `enabled: false`) to stop it without losing its map and secret: its button
   goes, its people's sessions end, and an administrator can still test it.
   Turning it on again brings no session back.
+- **Device keys.** A device key of a company account needs a full sign-in
+  every `reauth_days` of its method (default 30), not every
+  `devices.password_every_days`. `GET /api/info` names that number in each row
+  of `sign_in` (`{id, kind, label, icon, reauth_days}`), before login, so a
+  client shows the days the gateway counts; the row carries nothing else of
+  the method.
 - **Standby.** Nothing to set: the methods, the sealed secrets and the people
   are in the replicated users store, and both hosts hold the state key. Give
   the IdP the redirect URIs of both hosts if they have different public names.
@@ -1632,4 +1638,4 @@ it does for the official one.
 
 ---
 
-*Generated from [`docs/operations.md`](https://github.com/gencto/wyrm/blob/b3f92bba9f527d52b12d0526ba941fef8c17af6a/docs/operations.md) at commit [`b3f92bb`](https://github.com/gencto/wyrm/commit/b3f92bba9f527d52b12d0526ba941fef8c17af6a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/operations.md`](https://github.com/gencto/wyrm/blob/e81f8ba816bbb1edc2471d8a25720db4b87451e1/docs/operations.md) at commit [`e81f8ba`](https://github.com/gencto/wyrm/commit/e81f8ba816bbb1edc2471d8a25720db4b87451e1). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

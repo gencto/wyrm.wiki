@@ -87,7 +87,7 @@ Identity is turned into roles in one place, the gateway, which already mints a `
 
 ### 5. What clients are told
 
-`GET /api/info` gains `sign_in: [{id, kind, label, icon: "microsoft" | "google" | "keycloak" | "generic" | "directory"}], local: "on" | "admins_only" | "off"`. No issuer, client id or server address is shown before login. The gateway's own OAuth sign-in page (`/oauth/authorize`, used by `/mcp` clients) shows the same buttons. A connector user signs in with the company account, and the consent page that follows is unchanged.
+`GET /api/info` gains `sign_in: [{id, kind, label, icon: "microsoft" | "google" | "keycloak" | "generic" | "directory", reauth_days}], local: "on" | "admins_only" | "off"` (`reauth_days` since the amendment of 2026-12-22). No issuer, client id or server address is shown before login. The gateway's own OAuth sign-in page (`/oauth/authorize`, used by `/mcp` clients) shows the same buttons. A connector user signs in with the company account, and the consent page that follows is unchanged.
 
 ### 6. Configuration
 
@@ -197,7 +197,12 @@ The live run of 2026-12-07 (Keycloak and OpenLDAP) found five gaps; the owner as
 - **Where the roles come from.** `GET /api/me` of a company account adds `source`, `source_label`, `groups`, `group_roles` and `by_hand` (`role`, `by`, `at`, `until`), as `GET /api/users/<name>` gives them; a local account gets none of them. The Welcome says "`<roles>` from your groups in `<method>`" and one line per role by hand. MCP `whoami` does not carry them.
 - **Find on this network.** Picking a found gateway (or trusting its CA) closes the list, so the full form with the company buttons shows (`unlock-discover.md` §4).
 
+## Amendment 4 (2026-12-22): `reauth_days` in `/api/info`
+
+- **Each row of `/api/info` `sign_in[]` carries the method's `reauth_days`** (#269): the days a device key of that method's people lasts before a full sign-in, which the gateway counts in place of `devices.password_every_days` (§3.5). A client had only the local accounts' number and showed it to company accounts too. It is a policy number, as `devices.password_every_days` in the same answer; the row still names no issuer, client id, server address, claim or group.
+- **Clients.** A row without `reauth_days` comes from an older gateway: the client names no number of days for that method's people. A client reads a `kind` it does not know as an unknown kind and does not offer that method; the other rows still decode (`SignInOption` in `dart/wyrm_client`).
+
 
 ---
 
-*Generated from [`docs/adr/0060-company-sign-in-oidc-ldap.md`](https://github.com/gencto/wyrm/blob/b3f92bba9f527d52b12d0526ba941fef8c17af6a/docs/adr/0060-company-sign-in-oidc-ldap.md) at commit [`b3f92bb`](https://github.com/gencto/wyrm/commit/b3f92bba9f527d52b12d0526ba941fef8c17af6a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0060-company-sign-in-oidc-ldap.md`](https://github.com/gencto/wyrm/blob/e81f8ba816bbb1edc2471d8a25720db4b87451e1/docs/adr/0060-company-sign-in-oidc-ldap.md) at commit [`e81f8ba`](https://github.com/gencto/wyrm/commit/e81f8ba816bbb1edc2471d8a25720db4b87451e1). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
