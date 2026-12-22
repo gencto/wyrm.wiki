@@ -51,4 +51,4 @@ danger: a selector parameter it does not know is ignored, and it would run the a
 
 ---
 
-*Generated from [`docs/adr/0047-action-check.md`](https://github.com/gencto/wyrm/blob/a70e5b13d4aee08b325076999df67a61c60b4f0d/docs/adr/0047-action-check.md) at commit [`a70e5b1`](https://github.com/gencto/wyrm/commit/a70e5b13d4aee08b325076999df67a61c60b4f0d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0047-action-check.md`](https://github.com/gencto/wyrm/blob/0bbe916e32ec42ea484ebbfed06df91c8edacca9/docs/adr/0047-action-check.md) at commit [`0bbe916`](https://github.com/gencto/wyrm/commit/0bbe916e32ec42ea484ebbfed06df91c8edacca9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
