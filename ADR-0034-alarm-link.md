@@ -111,4 +111,4 @@ A record's `state` in answers: `active` (not normal, not acknowledged), `acked` 
 
 ---
 
-*Generated from [`docs/adr/0034-alarm-link.md`](https://github.com/gencto/wyrm/blob/e81f8ba816bbb1edc2471d8a25720db4b87451e1/docs/adr/0034-alarm-link.md) at commit [`e81f8ba`](https://github.com/gencto/wyrm/commit/e81f8ba816bbb1edc2471d8a25720db4b87451e1). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0034-alarm-link.md`](https://github.com/gencto/wyrm/blob/7f08a8ebbfffda2100281fa73eb117edae5beac5/docs/adr/0034-alarm-link.md) at commit [`7f08a8e`](https://github.com/gencto/wyrm/commit/7f08a8ebbfffda2100281fa73eb117edae5beac5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
