@@ -50,4 +50,4 @@ Rust has no stable ABI, and principle 2 forbids dynamic plugins. Code that arriv
 
 ---
 
-*Generated from [`docs/adr/0011-runtime-link-install.md`](https://github.com/gencto/wyrm/blob/0bbe916e32ec42ea484ebbfed06df91c8edacca9/docs/adr/0011-runtime-link-install.md) at commit [`0bbe916`](https://github.com/gencto/wyrm/commit/0bbe916e32ec42ea484ebbfed06df91c8edacca9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0011-runtime-link-install.md`](https://github.com/gencto/wyrm/blob/b3f92bba9f527d52b12d0526ba941fef8c17af6a/docs/adr/0011-runtime-link-install.md) at commit [`b3f92bb`](https://github.com/gencto/wyrm/commit/b3f92bba9f527d52b12d0526ba941fef8c17af6a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

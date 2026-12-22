@@ -54,4 +54,4 @@ WYRM brokers talk over QUIC with mTLS, so a downstream broker needs a certificat
 
 ---
 
-*Generated from [`docs/adr/0015-peer-admission-by-upstream-ca.md`](https://github.com/gencto/wyrm/blob/0bbe916e32ec42ea484ebbfed06df91c8edacca9/docs/adr/0015-peer-admission-by-upstream-ca.md) at commit [`0bbe916`](https://github.com/gencto/wyrm/commit/0bbe916e32ec42ea484ebbfed06df91c8edacca9). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0015-peer-admission-by-upstream-ca.md`](https://github.com/gencto/wyrm/blob/b3f92bba9f527d52b12d0526ba941fef8c17af6a/docs/adr/0015-peer-admission-by-upstream-ca.md) at commit [`b3f92bb`](https://github.com/gencto/wyrm/commit/b3f92bba9f527d52b12d0526ba941fef8c17af6a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
