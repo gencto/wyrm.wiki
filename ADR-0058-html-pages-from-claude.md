@@ -82,4 +82,4 @@ A genui page can only be what the catalog draws. A chart of a kind the catalog d
 
 ---
 
-*Generated from [`docs/adr/0058-html-pages-from-claude.md`](https://github.com/gencto/wyrm/blob/3f1dbf389d6851993629c19b4373ced3cd8a0591/docs/adr/0058-html-pages-from-claude.md) at commit [`3f1dbf3`](https://github.com/gencto/wyrm/commit/3f1dbf389d6851993629c19b4373ced3cd8a0591). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0058-html-pages-from-claude.md`](https://github.com/gencto/wyrm/blob/a70e5b13d4aee08b325076999df67a61c60b4f0d/docs/adr/0058-html-pages-from-claude.md) at commit [`a70e5b1`](https://github.com/gencto/wyrm/commit/a70e5b13d4aee08b325076999df67a61c60b4f0d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

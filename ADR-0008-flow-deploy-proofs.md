@@ -36,4 +36,4 @@ The flow engine (`crates/wyrm-flow`, responder for `wy/<site>/dataflows/**`) run
 
 ---
 
-*Generated from [`docs/adr/0008-flow-deploy-proofs.md`](https://github.com/gencto/wyrm/blob/3f1dbf389d6851993629c19b4373ced3cd8a0591/docs/adr/0008-flow-deploy-proofs.md) at commit [`3f1dbf3`](https://github.com/gencto/wyrm/commit/3f1dbf389d6851993629c19b4373ced3cd8a0591). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0008-flow-deploy-proofs.md`](https://github.com/gencto/wyrm/blob/a70e5b13d4aee08b325076999df67a61c60b4f0d/docs/adr/0008-flow-deploy-proofs.md) at commit [`a70e5b1`](https://github.com/gencto/wyrm/commit/a70e5b13d4aee08b325076999df67a61c60b4f0d). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
