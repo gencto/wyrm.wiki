@@ -64,4 +64,4 @@ param-meta = { 1: type_code, 3: [enum...], 2: unit, "default": any, "required": 
 
 ---
 
-*Generated from [`spec/02-meta.md`](https://github.com/gencto/wyrm/blob/b7bab0f18b524b44b7d6d4d605b1841af62cf378/spec/02-meta.md) at commit [`b7bab0f`](https://github.com/gencto/wyrm/commit/b7bab0f18b524b44b7d6d4d605b1841af62cf378). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/02-meta.md`](https://github.com/gencto/wyrm/blob/3f1dbf389d6851993629c19b4373ced3cd8a0591/spec/02-meta.md) at commit [`3f1dbf3`](https://github.com/gencto/wyrm/commit/3f1dbf389d6851993629c19b4373ced3cd8a0591). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

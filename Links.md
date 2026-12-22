@@ -566,6 +566,13 @@ The broker starts it with a cleared environment (only `RUST_LOG`,
 trusted keys), then serves the tree. The supervisor restarts a crashed link
 with backoff, at most `max_restarts` times (10 by default).
 
+When the broker goes away (a restart, or the router rebuild after an ACL
+change: a grant, a new link) the link keeps its tree and trusts no key until
+the broker is back and has answered a new `hello`: usually about a second
+for a rebuild. A request with a token gets `busy` with "try again" in that
+time (spec 04 0.2.50): the token is not judged, the request is not run, and
+the caller sends it again. Requests without a token are served as before.
+
 Process mode needs a `tls/` listener in `wyrmd.json5`.
 
 ### Pack it with `wyr link pack` (ADR 0021)
@@ -1242,4 +1249,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/b7bab0f18b524b44b7d6d4d605b1841af62cf378/docs/links.md) at commit [`b7bab0f`](https://github.com/gencto/wyrm/commit/b7bab0f18b524b44b7d6d4d605b1841af62cf378). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/3f1dbf389d6851993629c19b4373ced3cd8a0591/docs/links.md) at commit [`3f1dbf3`](https://github.com/gencto/wyrm/commit/3f1dbf389d6851993629c19b4373ced3cd8a0591). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -55,4 +55,4 @@ Every protocol link has a simulator. The guides show how to run it. No link has 
 
 ---
 
-*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/b7bab0f18b524b44b7d6d4d605b1841af62cf378/docs/README.md) at commit [`b7bab0f`](https://github.com/gencto/wyrm/commit/b7bab0f18b524b44b7d6d4d605b1841af62cf378). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/3f1dbf389d6851993629c19b4373ced3cd8a0591/docs/README.md) at commit [`3f1dbf3`](https://github.com/gencto/wyrm/commit/3f1dbf389d6851993629c19b4373ced3cd8a0591). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
