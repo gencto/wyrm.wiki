@@ -19,7 +19,7 @@ The owner designed WYRM Studio (a design canvas of every screen and its states: 
 The plan, phase by phase with the commands, is `docs/studio.md`.
 
 ## Consequences
-- Studio targets desktop and mobile first. `wyrm_client` uses `dart:io` (HTTP, WebSocket), so the web build needs a second transport before it works.
+- Studio targets desktop and mobile first. `wyrm_client` uses `dart:io` (HTTP, WebSocket), so the web build needs a second transport before it works. (Built since: `gateway_net_web.dart`; from 2026-12-23 Studio is released for the browser too, `packaging/studio/README.md`.)
 - What the design needs from the broker and the agent link that does not exist yet is listed in `docs/studio.md` §10; each item becomes its own change on the Rust side.
 - The template's machinery (the `frx` sources, its CI) is not in this repository; `frx` is installed as a binary (`frx upgrade`).
 
@@ -31,4 +31,4 @@ The plan, phase by phase with the commands, is `docs/studio.md`.
 
 ---
 
-*Generated from [`docs/adr/0037-wyrm-studio-on-frx-template.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/adr/0037-wyrm-studio-on-frx-template.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0037-wyrm-studio-on-frx-template.md`](https://github.com/gencto/wyrm/blob/5fcef54a83617aeccd2515ac99eb6356a52a93e7/docs/adr/0037-wyrm-studio-on-frx-template.md) at commit [`5fcef54`](https://github.com/gencto/wyrm/commit/5fcef54a83617aeccd2515ac99eb6356a52a93e7). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

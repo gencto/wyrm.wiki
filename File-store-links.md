@@ -341,4 +341,4 @@ and S3 signing is checked against the AWS Signature V4 test vectors.
 
 ---
 
-*Generated from [`docs/filestores.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/filestores.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/filestores.md`](https://github.com/gencto/wyrm/blob/5fcef54a83617aeccd2515ac99eb6356a52a93e7/docs/filestores.md) at commit [`5fcef54`](https://github.com/gencto/wyrm/commit/5fcef54a83617aeccd2515ac99eb6356a52a93e7). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

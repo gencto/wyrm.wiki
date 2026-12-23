@@ -262,4 +262,4 @@ free under RouterOS); the broker itself (40–90 MiB) does not.
 
 ---
 
-*Generated from [`docs/mikrotik.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/mikrotik.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/mikrotik.md`](https://github.com/gencto/wyrm/blob/5fcef54a83617aeccd2515ac99eb6356a52a93e7/docs/mikrotik.md) at commit [`5fcef54`](https://github.com/gencto/wyrm/commit/5fcef54a83617aeccd2515ac99eb6356a52a93e7). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

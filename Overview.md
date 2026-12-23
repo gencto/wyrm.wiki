@@ -97,6 +97,8 @@ cd studio && flutter pub get
 cd app && flutter run -d macos     # or linux, windows
 ```
 
+Releases (`studio-v*`) hold Studio for macOS, Windows and Linux, and as a web page to serve beside a gateway: [packaging/studio](https://github.com/gencto/wyrm/blob/main/packaging/studio/README.md).
+
 Log in to one of the demo gateways. Each screen and its broker calls are in docs/studio.md.
 
 ### One broker
@@ -208,4 +210,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/README.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/5fcef54a83617aeccd2515ac99eb6356a52a93e7/README.md) at commit [`5fcef54`](https://github.com/gencto/wyrm/commit/5fcef54a83617aeccd2515ac99eb6356a52a93e7). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
