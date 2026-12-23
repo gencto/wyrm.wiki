@@ -98,6 +98,7 @@ Links.md
 LoRaWAN-link.md
 Logic-blocks-in-dataflows.md
 M-Bus-link.md
+MQTT-link.md
 Messenger-links.md
 Microsoft-Teams-link.md
 MikroTik-link.md

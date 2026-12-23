@@ -15,6 +15,8 @@ Security is not optional in WYRM: TLS or mTLS on every connection except loopbac
 | 0018 | [Requests from upstream sites](ADR-0018-requests-from-upstream) | accepted · 2026-10-24 |
 | 0046 | [Link grants on the site's storage](ADR-0046-link-grants-on-storage) | accepted · 2026-11-13 |
 | 0050 | [Biometric unlock with device keys, and finding a gateway on the local network](ADR-0050-device-unlock-and-gateway-discovery) | accepted · 2026-11-14 |
+| 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
+| 0075 | [Flows of an upstream broker configure the brokers below it](ADR-0075-flows-configure-brokers-below) | accepted · 2026-12-20 |
 
 ## Read also
 
@@ -25,4 +27,4 @@ Security is not optional in WYRM: TLS or mTLS on every connection except loopbac
 
 ---
 
-*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/7f08a8ebbfffda2100281fa73eb117edae5beac5/tool/site/build.py) at commit [`7f08a8e`](https://github.com/gencto/wyrm/commit/7f08a8ebbfffda2100281fa73eb117edae5beac5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/tool/site/build.py) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

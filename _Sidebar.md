@@ -12,12 +12,6 @@
 - [Scheduler](Scheduler)
 - [Alarms](Alarms)
 - [DQL — queries over the tree](DQL)
-- [DLMS/COSEM link](DLMS-COSEM-link)
-- [DNP3 link](DNP3-link)
-- [IEC 60870-5-104 link](IEC-60870-5-104-link)
-- [M-Bus link](M-Bus-link)
-- [MikroTik link](MikroTik-link)
-- [Wireless M-Bus link](Wireless-M-Bus-link)
 
 **03 Links**
 
@@ -29,8 +23,15 @@
 - [OPC UA link](OPC-UA-link)
 - [S7 link (`s7`)](S7-link)
 - [EtherNet/IP link (`enip`)](EtherNet-IP-link)
+- [DNP3 link](DNP3-link)
+- [IEC 60870-5-104 link](IEC-60870-5-104-link)
+- [DLMS/COSEM link](DLMS-COSEM-link)
+- [M-Bus link](M-Bus-link)
+- [Wireless M-Bus link](Wireless-M-Bus-link)
 - [LoRaWAN link](LoRaWAN-link)
+- [MQTT link](MQTT-link)
 - [SNMP link](SNMP-link)
+- [MikroTik link](MikroTik-link)
 - [HTTP link](HTTP-link)
 - [Prometheus link](Prometheus-link)
 - [File store links: S3, Google Drive, WebDAV, local directories](File-store-links)
@@ -69,7 +70,7 @@
 - [02 — `~meta`](Spec-02-meta)
 - [03 — `~val`](Spec-03-val)
 - [04 — Attachment](Spec-04-attachment)
-- [05 — Методи](Spec-05-methods)
+- [05 — Methods](Spec-05-methods)
 - [06 — `dataflows/<id>/~def`](Spec-06-flow-def)
 - [Changelog](Spec-changelog)
 

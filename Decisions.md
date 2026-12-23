@@ -63,9 +63,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
 | 0059 | [Metering and SCADA links: DNP3, DLMS/COSEM, M-Bus; devices that dial in; register books](ADR-0059-meter-and-scada-links-dial-in-and-register-books) | proposed · 2026-12-05 |
 | 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
-| 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) |  |
-| 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) |  |
-| 0063 | [CAN link: SocketCAN with CAN FD, frames and DBC signals](ADR-0063-can-link) |  |
+| 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) | proposed · 2026-12-08 |
+| 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) | proposed |
+| 0063 | [CAN link: SocketCAN with CAN FD, frames and DBC signals](ADR-0063-can-link) | proposed · 2026-12-15 |
 | 0064 | [IEC 60870-5-104 link](ADR-0064-iec104-link) | proposed · 2026-12-16 |
 | 0065 | [SunSpec on the Modbus link](ADR-0065-sunspec-on-modbus) | proposed · 2026-12-16 |
 | 0066 | [OPC UA server of the tree, and subscriptions in the OPC UA client](ADR-0066-opcua-server-and-subscriptions) | proposed · 2026-12-16 |
@@ -74,9 +74,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
-| 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) |  |
-| 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) |  |
-| 0074 | [The uplink is one link per platform](ADR-0074-uplink-one-link-per-platform) |  |
+| 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) | proposed · 2026-12-16 |
+| 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) | proposed · 2026-12-19 |
+| 0074 | [The uplink is one link per platform](ADR-0074-uplink-one-link-per-platform) | proposed · 2026-12-19 |
 | 0075 | [Flows of an upstream broker configure the brokers below it](ADR-0075-flows-configure-brokers-below) | accepted · 2026-12-20 |
 | 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | accepted · 2026-12-20 |
 | 0077 | [Table editors as trigger blocks, one firing rule, conditions, join and append](ADR-0077-table-editors-trigger-ports-conditions) | proposed · 2026-12-20 |
@@ -84,4 +84,4 @@ One file per decision, in the order they were made. The status says whether a de
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/7f08a8ebbfffda2100281fa73eb117edae5beac5/docs/adr) at commit [`7f08a8e`](https://github.com/gencto/wyrm/commit/7f08a8ebbfffda2100281fa73eb117edae5beac5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/adr) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

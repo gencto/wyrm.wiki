@@ -27,6 +27,7 @@ Amended 2026-12-03 (ADR 0054, issue #254): the memory storage keeps only the val
 
 ### 5. Links are tested against their own simulators
 Every protocol link has a simulator in its crate, and the tests run against it. No link has been checked against a real device or a third-party simulator (`diagslave` for Modbus) yet; the guides say so in their limits. This is a gap in evidence, not a decision to skip it.
+Amended 2026-12-23: `links/mikrotik` has run against a real router (2026-12-04), `links/opcua`, `links/dnp3`, `links/iec104` and `links/enip` against third-party test peers (their guides name them). The other links are still tested against simulators only.
 
 ### 6. rustls stays pinned at `=0.23.45`
 zenoh-link-tls 1.10.1 reads and writes one TLS session from two tasks; rustls 0.23.46 checks the shared state on every write, and the race shows as SIGBUS or dropped TLS sessions. The pin is in the root `Cargo.toml` with the reason. Revisit it when Zenoh is upgraded (quarterly, with the fixture suite): drop the pin when the TLS link no longer shares one session between tasks.
@@ -82,4 +83,4 @@ Added 2026-11-16 (owner decision, typing audit of #127, commit `b961157c`). The 
 
 ---
 
-*Generated from [`docs/adr/0029-delegated-decisions.md`](https://github.com/gencto/wyrm/blob/7f08a8ebbfffda2100281fa73eb117edae5beac5/docs/adr/0029-delegated-decisions.md) at commit [`7f08a8e`](https://github.com/gencto/wyrm/commit/7f08a8ebbfffda2100281fa73eb117edae5beac5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0029-delegated-decisions.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/adr/0029-delegated-decisions.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
