@@ -108,4 +108,4 @@ Decided under the owner's delegation (ADR 0029). A job whose targets differ per 
 
 ---
 
-*Generated from [`docs/adr/0076-flow-progress-steps.md`](https://github.com/gencto/wyrm/blob/e9536c92caa4de00651aa7bd49dbee4a65f9759b/docs/adr/0076-flow-progress-steps.md) at commit [`e9536c9`](https://github.com/gencto/wyrm/commit/e9536c92caa4de00651aa7bd49dbee4a65f9759b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0076-flow-progress-steps.md`](https://github.com/gencto/wyrm/blob/848e36f25c338642814149f8f2c955b374303070/docs/adr/0076-flow-progress-steps.md) at commit [`848e36f`](https://github.com/gencto/wyrm/commit/848e36f25c338642814149f8f2c955b374303070). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

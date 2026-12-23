@@ -14,7 +14,7 @@ Flutter app, is the desktop window onto one broker or a chain of them.
 *Wyrm*: a wingless serpent-dragon. Its long body of segments is like a tree of
 nodes, and it is kin to the dragon on Zenoh's logo.
 
-> **Status: before 1.0 (version 0.4.2).** The protocol (`spec/` 0.2.50) and the
+> **Status: before 1.0 (version 0.4.3).** The protocol (`spec/` 0.2.51) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Protocol links
 > are tested against simulators; so far only the MikroTik link has also run
 > against a real device ([ADR 0029](ADR-0029-delegated-decisions),
@@ -138,7 +138,7 @@ The `wyrmd` release workflow ([`packaging/wyrmd`](https://github.com/gencto/wyrm
 [`deploy/docker`](https://github.com/gencto/wyrm/blob/main/deploy/docker/README.md) builds minimal `scratch` images for linux/amd64, linux/arm64, linux/arm/v7 and linux/arm/v6: static binaries (glibc linked in, ADR 0055), no shell, a non-root user. A `docker-v<version>` tag publishes them on [Docker Hub](https://hub.docker.com/u/genctouk) as `genctouk/wyrmd`, `genctouk/wyrm-link-<name>`, `genctouk/wyrm-sim-<name>` and `genctouk/wyrm-tools`.
 
 ```sh
-docker pull genctouk/wyrmd:0.4.2
+docker pull genctouk/wyrmd:0.4.3
 ```
 
 To build them from the source instead:
@@ -210,4 +210,4 @@ The [wiki](https://github.com/gencto/wyrm/wiki) holds the same documentation as 
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/e9536c92caa4de00651aa7bd49dbee4a65f9759b/README.md) at commit [`e9536c9`](https://github.com/gencto/wyrm/commit/e9536c92caa4de00651aa7bd49dbee4a65f9759b). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/848e36f25c338642814149f8f2c955b374303070/README.md) at commit [`848e36f`](https://github.com/gencto/wyrm/commit/848e36f25c338642814149f8f2c955b374303070). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
