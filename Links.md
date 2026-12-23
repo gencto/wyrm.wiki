@@ -244,8 +244,8 @@ and **message** (what happened, or why it failed).
 |---|---|---|
 | from Driver | Link ID, Driver (the drivers this broker hosts, as choices), Mode, Params | A built-in driver as `embedded`, `process` or `external`. |
 | from Zip | Name, Zip (a file you choose) | Installs the package in the zip and runs it as link *Name*. |
-| from Url | Name, Url | Downloads a package zip, then as *from Zip*. |
-| from Git | Name, Url, Ref | Clones a repository that holds a **built** package, then as *from Zip*. |
+| from Url | Name, Url | Downloads a package zip, then as *from Zip*. The package's `source` and the audit keep the URL without its `?query`. |
+| from Git | Name, Url, Ref | Clones a repository that holds a **built** package, then as *from Zip*. Public repositories only: a URL with a user, a password or a `?query` is refused. |
 | from Repository | Name, Package | Takes a package from the index in `packages.repository`, checks its SHA-256, then as *from Zip*. |
 | from WASM | Name, Component (a `.wasm` file) | Wraps one component as a WASM package named *Name* and runs it. |
 
@@ -1249,4 +1249,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/links.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/links.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

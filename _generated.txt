@@ -74,6 +74,7 @@ ADR-0074-uplink-one-link-per-platform.md
 ADR-0075-flows-configure-brokers-below.md
 ADR-0076-flow-progress-steps.md
 ADR-0077-table-editors-trigger-ports-conditions.md
+ADR-0078-viewer-servers-known-to-the-gateway.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md

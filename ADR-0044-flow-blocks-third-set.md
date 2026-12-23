@@ -160,7 +160,7 @@ value on `in` meant nothing. Now:
 - `in` is only a trigger: it takes no constant (`values: true` is dropped
   from its catalog entry). A `values` saved before is read and ignored, so a
   stored flow still compiles.
-- ОБЕРЕЖНО: a `now` stored before 0.2.30 has no `interval_ms`, so after the
+- CAUTION: a `now` stored before 0.2.30 has no `interval_ms`, so after the
   upgrade it also sends every second (the default). Its ticks are ordinary
   samples: a `now` wired to `in` of a `set` or an `invoke`, or to a `trigger`,
   then runs that command every second. Set `interval_ms: 0` to keep the old
@@ -178,4 +178,4 @@ value on `in` meant nothing. Now:
 
 ---
 
-*Generated from [`docs/adr/0044-flow-blocks-third-set.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/adr/0044-flow-blocks-third-set.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0044-flow-blocks-third-set.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/adr/0044-flow-blocks-third-set.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

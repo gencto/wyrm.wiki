@@ -15,6 +15,7 @@ WYRM Studio is the app for the tree, the dataflows and the system of a site, wri
 | 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-13 |
 | 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
 | 0062 | [Access-aware Studio: ask only for what the role reaches](ADR-0062-access-aware-studio) | proposed |
+| 0078 | [Viewer servers the gateway knows](ADR-0078-viewer-servers-known-to-the-gateway) | proposed · 2026-12-22 |
 
 ## Read also
 
@@ -24,4 +25,4 @@ WYRM Studio is the app for the tree, the dataflows and the system of a site, wri
 
 ---
 
-*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/tool/site/build.py) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`tool/site/build.py`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/tool/site/build.py) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

@@ -171,7 +171,12 @@ Notes:
   error (Zenoh tries a listener once); with `Restart=always` the next
   attempt comes a second later, which covers a port the kernel releases
   late after a kill. A port held by another program stays an error in the
-  journal.
+  journal. The QUIC ports of `peers.listen` and `peers.enroll` are the
+  exception: after 30 s of waiting the broker serves without that listener
+  (a warning in the journal), checks the port after 1 s, 2 s … 60 s, and
+  rebuilds its router once it is free (`the QUIC listener is open again`).
+  With a `standby` section a busy `peers.listen` still ends the broker: the
+  other host hears it only there.
 - `wyrmd` as a container: one container per broker, `data_dir` on a volume,
   `restart: unless-stopped` (compose) or a restart policy of the orchestrator,
   `stop_grace_period` of 20 s so SIGTERM has time to flush. The process
@@ -182,6 +187,29 @@ Notes:
   (`deploy/docker/README.md`). To update, change the tag and run
   `docker compose pull && docker compose up -d` (updates mode `external`,
   "A broker that updates itself" below).
+
+### The self-check (exit code 70)
+
+A process that lives is not a broker that serves: a panic inside Zenoh on the
+live router poisons its routing tables, and nothing restarts a process that
+stays up. So `wyrmd` reads one own value (`wy/<site>/sys/version`) through its
+router every 10 s. A round has 5 s; three rounds in a row without an answer
+end the process with **exit code 70**, and the supervisor starts it again. The
+journal has a warning for each round and one error at the end.
+
+- A supervisor that restarts on failure is required (`Restart=always` above,
+  `respawn` of procd, `restart: unless-stopped`). Nothing is flushed: the
+  start recovers as after a kill (§1).
+- A slow host is not a dead one. A read that does not come back is waited for,
+  not asked again, so one read has 35 s. In six runs of the peer e2e tests at
+  low priority (Apple M4 Max) 100 of 100 reads took 1 ms or less; a loaded
+  4-core board is not measured yet.
+- Nothing counts while the router is rebuilt (each router has a check of its
+  own, from zero), while the broker is replaced by an update or a restore, on
+  a standby, which has no router, and before the first answer.
+- In the trial of an update (below) the guard reads no exit code but 76: an
+  exit 70 is one more start that did not end the trial, and after three of
+  them it goes back to the old version. Outside a trial it does nothing.
 
 ### Certificate keys and TLS key exchange
 
@@ -315,7 +343,9 @@ the client proves the code to the server. A client (`wyr setup`, through
    is missing or does not verify, stop: send nothing, and say that the
    device is not the one the code belongs to.
 3. Only then send `POST /api/setup {code, user, password}` on a connection
-   that trusts that `ca` alone.
+   that trusts that `ca` alone and whose certificate names the host of the
+   URL or `wyrm-<site>.local`. `wyr setup` takes no other name: with a
+   gateway certificate of your own, use an address the certificate carries.
 4. Pin that `ca` for every later connection.
 
 Without the hash, nobody can make a proof for a CA of their own, so a
@@ -507,6 +537,28 @@ Tested against an IdP and a directory simulated in the test process
 (`crates/wyrm-gateway/tests/signin.rs`), and live (2026-12-07) against Keycloak
 26 and OpenLDAP over LDAPS with methods set up in Studio, on a Raspberry Pi
 gateway. Not yet run against Entra ID, Google or Active Directory.
+
+### Viewer servers (ADR 0078)
+
+A viewer server is a computer that shows published views to browsers and passes their requests on to the gateway (Studio does this). It works without the gateway knowing it: browsers then warn about its certificate, and the gateway counts and audits all its viewers as one address. A record changes that.
+
+What an administrator does:
+
+1. Open the viewer server's settings in Studio and add it to the broker (`POST /api/viewers`). This needs the `admin` role, and a confirmation where `gateway.devices.step_up` is `config`.
+2. Give every name and address browsers use for that computer. The names cannot be changed later: for a new address, add a new record and remove the old one. The broker's own names and addresses are refused.
+3. Install the site's CA on the computers that open the views, the one `POST /api/viewers` answers as `ca`. It is the gateway's CA too, unless the gateway has a certificate of your own (`tls_cert`): then the computers need both.
+
+What the record gives:
+
+- A certificate from the site's CA for these names, for 90 days. The viewer server renews it by itself; no person is needed.
+- The address of each browser in the log-in limit and in the audit. The audit detail then ends with ` via=viewer:<id>`.
+- Company sign-in from the page of a published view. Nothing is registered at the IdP for it: the redirect URI stays the gateway's.
+
+To end it, disable or remove the record (`POST /api/viewers/<id>/enabled`, `DELETE /api/viewers/<id>`). Its headers, its return address and its renewals stop at once. A certificate it already has stays valid to its end: when the computer was taken over, tell the people who use it as well.
+
+`GET /api/viewers` lists the records with the SHA-256 of each key. The audit has `viewer_server` for each change and `viewer_session` for each session that *Open in browser* makes for one project. Such a session reads the keys of the project (and writes them when the project allows it), never more than its person may, and ends with that person's session or when the broker stops.
+
+**Upgrade:** the users store goes to SCHEMA 9. Existing accounts are kept. An older `wyrmd` does not open the store afterwards, so take a backup before the update if you may go back.
 
 ### Seed packages (ADR 0051 §1)
 
@@ -1445,8 +1497,10 @@ The channel file holds the releases index and its signature. Each entry
 of the index is a release document with its own signature, and the index
 carries a sequence number: a broker refuses an index older than one it
 has read (`data_dir/update.seen`), so an old index that is put back hides
-no release. A read that fails is tried again after 5 minutes; the index
-read before stays in use.
+no release. A standby takes that number over from the active, and a broker
+backup carries it: a takeover or a restore raises it, never lowers it. A
+read that fails is tried again after 5 minutes; the index read before stays
+in use.
 
 `update.seen` holds that sequence as one decimal number. A host that has
 no such file starts at 0. A file that is there and cannot be told (not
@@ -1638,4 +1692,4 @@ it does for the official one.
 
 ---
 
-*Generated from [`docs/operations.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/operations.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/operations.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/operations.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

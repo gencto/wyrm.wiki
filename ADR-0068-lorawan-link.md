@@ -67,9 +67,9 @@ MQTT packets ≤ 256 KiB; ≤ 10 000 devices kept per session (the one heard fro
 
 ## Not in this step
 
-- A LoRaWAN network server or gateway bridge in WYRM (refused above); device provisioning through the servers' APIs.
-- ChirpStack's protobuf encoding, its integrations other than MQTT (HTTP, …); The Things Stack webhooks and Pub/Subs; `location/solved`, `service/data`; multicast groups; FUOTA.
-- Other network servers (Actility ThingPark, Loriot, Helium, Kerlink, Milesight's embedded one): a third connection kind when one is asked for, if it has an MQTT integration.
+- A LoRaWAN network server or gateway bridge in WYRM (refused above). Provisioning through the servers' APIs: amendment 3.
+- ChirpStack's integrations other than MQTT (its protobuf encoding: amendment 2) (HTTP, …); The Things Stack webhooks and Pub/Subs; `location/solved`, `service/data`; multicast groups; FUOTA.
+- Other network servers (Kerlink, Milesight's embedded one): a connection kind when one is asked for. Helium, ThingPark and Loriot: amendment 1 below.
 - No run against a real ChirpStack or The Things Stack yet: the formats are taken from their documentation and checked against the simulator only.
 
 ## Consequences
@@ -78,7 +78,32 @@ MQTT packets ≤ 256 KiB; ≤ 10 000 devices kept per session (the one heard fro
 - History, alarms, flows and the uplink of these values are the usual ones; `received` and `f_cnt` show when a device last spoke.
 - Downlinks go through the tree's rights (`write`), the audit of every `~set`/`~act`, and the server's own queue.
 
+## Amendment 1 — 2026-12-17: Helium, ThingPark, Loriot
+
+Owner's follow-up of item 4b: more network servers on the same pipeline (one uplink shape, one table of what was heard, the same points, downlinks and states). Three connection kinds join the two:
+
+- `helium_connection`: the Helium Console's MQTT integration (JSON schema of the Console's integrations: `dev_eui`, `id`, `name`, `fcnt`, `port`, base64 `payload`, `hotspots[]` with `rssi`/`snr`/`frequency` in MHz/`spreading`, `decoded {payload, status}`); downlink `{payload_raw, port, confirmed}`. Consoles on ChirpStack (the Helium Foundation's since 2023) are ChirpStack connections. The Console tells no downlink state over MQTT and has no downlink codec: an object is refused.
+- `thingpark_connection`: ThingPark (Actility) IoT Flow's MQTT connector: `DevEUI_uplink` (`FPort`, `FCntUp`, `payload_hex`, `payload` decoded by the device's driver, `LrrRSSI`/`LrrSNR` of the best base station, `DevLrrCnt`, `SpFact`, `Frequency` in MHz, `CustomerData.name`, `points.batteryLevel.record`), `DevEUI_downlink_Sent` (`DeliveryStatus` 1 = sent, else failed with `DeliveryFailedCause1`), `DevEUI_join`; downlink `{"DevEUI_downlink": {DevEUI, FPort, payload_hex | payload, Confirmed 0/1, FlushDownlinkQueue 0/1}}` (`replace` flushes).
+- Both have the MQTT fields of the others plus `uplink_topic` (an MQTT filter, checked) and `downlink_topic` (a topic with `{device_id}`, `{dev_eui}`, `{DevEUI}`; the ids from the device's name or learnt from its uplinks, never guessed). Defaults: Helium `helium/+/rx` and `helium/{device_id}/tx` (the Console's), ThingPark `mqtt/things/+/uplink` and `mqtt/things/{DevEUI}/downlink`.
+- `loriot_connection`: a Loriot application server's WebSocket (`host`, `port` 443, `tls` on, `ca_pem`, `path` `/app`, `token` secret, `keepalive_s`, `timeout_ms`, `add_devices`, `max_devices`). Loriot takes the token in the query (`?token=`): it goes in plaintext only to loopback and never into an error (an HTTP refusal shows its status only). `tokio-tungstenite` (already in the workspace, `wyrm-gateway-client`) over `tokio-rustls` with ring and the same CA rules as MQTT; TCP, TLS and the upgrade each under `timeout_ms`; frames ≤ 256 KiB; a ping every `keepalive_s`, nothing heard for three of them ends the session. Frames `rx` (hex `data`, `decoded`, `rssi`, `snr`, `freq`, `dr` text, `bat` as LoRaWAN's 1–254, `ack` → `acknowledged`), `gw` (the gateways of an uplink: best RSSI/SNR and the count, folded into the last uplink of that `fcnt`), `tx` answers (`queued`, or `failed` with `error`), `txd` (`sent`); downlink `{cmd: "tx", EUI, port, confirmed, data}`; no object.
+
+A device that arrives by itself is named by its DevEUI (`eui-<DevEUI>`) on every server but The Things Stack, whose device ids people choose. The simulator plays all five (`--server`), tests run each new kind through the link (uplink fields, radio, battery, a downlink and its state, the codec refusal) and a refused Loriot token; unit tests read the vendors' documented examples. Not built: ThingPark's HTTP push (it needs a listener), Loriot's other outputs; no run against a real server of any of the three.
+
+## Amendment 2 — 2026-12-17: ChirpStack's protobuf marshaler
+
+`chirpstack_connection` takes `marshaler` (`json`, the default, or `protobuf`), as the integration's encoding in `chirpstack.toml`. With `protobuf` the link reads `integration.UplinkEvent`, `JoinEvent`, `StatusEvent`, `AckEvent`, `TxAckEvent` and `LogEvent` (INFO left, as with JSON) and writes `integration.DownlinkCommand` (`data`, or `object` as a `google.protobuf.Struct`). The messages are hand-written for `prost` in `src/proto.rs` (as the Sparkplug payload of `links/mqtt`: no `protoc` in the build), only the fields the link reads, with the tags of ChirpStack's `api/proto` (MIT); `google.protobuf.Struct` ↔ JSON in `src/decode.rs` (a whole double becomes an integer, as a decoder wrote it). Test vectors were made from the official `.proto` files with python `protobuf`/`grpcio-tools`: uplink with tags, nested object, two gateways and modulation; status, ack, txack, log, join; both downlink forms byte for byte. The simulator speaks either encoding (`Sim::set_protobuf`), and a sim test runs uplinks, a confirmed downlink and its acknowledgement in protobuf.
+
+## Amendment 3 — 2026-12-17: devices from the server's API
+
+`chirpstack_connection` and `ttn_connection` take `api_url` (empty: off) and `api_key` (secret; plaintext only to loopback, as the MQTT password). With them the connection has three `config` actions (group "Server API"), run off the owner task (`Driver::invoke_later`, 120 s), so polls go on:
+
+- `lns_devices {application_id?}`: ChirpStack v4's REST API (the gRPC gateway `chirpstack-rest-api`: `GET /api/devices?limit=&offset=&applicationId=`, `Authorization` and `Grpc-Metadata-Authorization: Bearer`) or The Things Stack v3 (`GET /api/v3/applications/<app>/devices?field_mask=name,description&limit=&page=`, `X-Total-Count`); the application is the connection's (ChirpStack `application_id`, The Things Stack the part of `username` before `@`) or the one named; pages of 100, at most 10 000.
+- `import_devices {application_id?, expect_s}`: the listed devices the tree does not claim go through the arrivals path of ADR 0059 (a queue in the transport beside the heard devices; `listens` is now `add_devices` or an API; `max_devices` bounds both), named as arrivals are, a The Things Stack device by its id.
+- `create_lns_device {dev_eui, name, device_profile_id, application_id?, app_key?, description, add, expect_s}`, ChirpStack only: `POST /api/devices`, then `POST /api/devices/<DevEUI>/keys {deviceKeys: {nwkKey}}`; the key is checked (32 hex digits) before anything is sent, passed on and kept nowhere. Creating a device on The Things Stack takes four servers (identity, join, network, application) with their own registries: not built.
+
+Client in `src/api.rs`: hyper http1 over tokio-rustls (ring; system roots + the connection's `ca_pem`), one connection per request with `Connection: close`, the host through `wyrm_link_sdk::outbound::resolve` (link-local and metadata addresses refused), the whole request within `timeout_ms`, answers ≤ 4 MiB; errors carry the method, path and status, never a header, body or query. JSON in `src/decode.rs` (`chirpstack_devices`, `ttn_devices`, `chirpstack_new_device`, `chirpstack_keys`). Tests: a fake API (`src/sim_api.rs`, feature `sim`: both servers' paths on one loopback HTTP/1.1 listener, bearer checked, created devices and keys recorded) with list, import with merge, create with key and its 409, a key refused before any request, The Things Stack's two pages and ids, a wrong key (`permission_denied`, the key in no error), plaintext refused off loopback. Not run against a real server.
+
 
 ---
 
-*Generated from [`docs/adr/0068-lorawan-link.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/adr/0068-lorawan-link.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0068-lorawan-link.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/adr/0068-lorawan-link.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

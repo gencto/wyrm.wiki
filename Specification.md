@@ -1,33 +1,33 @@
 # WYRM spec v0.2
 
-Нормативна частина. Усе, що тут, має тестуватись у кожному SDK (Rust, Dart, C) проти одних і тих самих байтів із `fixtures/`. Вікі пояснює «чому», spec — «що саме».
+The normative part. Everything here must be tested in every SDK (Rust, Dart, C) against the same bytes from `fixtures/`. The guides and the ADRs explain "why", the spec says "what exactly".
 
-| Файл | Зміст |
+| File | Content |
 |---|---|
-| [01-keyspace](Spec-01-keyspace) | граматика ключів, суфікси, зарезервовані імена |
-| [02-meta](Spec-02-meta) | `~meta`: цілі ключі, типи, коди, `view=list`, `view=keys`, patch |
+| [01-keyspace](Spec-01-keyspace) | key grammar, suffixes, reserved names |
+| [02-meta](Spec-02-meta) | `~meta`: integer keys, types, codes, `view=list`, `view=keys`, patch |
 | [03-val](Spec-03-val) | `~val`: `{v,q,t}`, quality, timestamps |
-| [04-attachment](Spec-04-attachment) | attachment: ключі, статуси, `ptok v1` |
-| [05-methods](Spec-05-methods) | `list`, `resolve`, `subscribe`, `set`, `invoke`, стріми, таймаути |
-| [06-flow-def](Spec-06-flow-def) | схема `dataflows/<id>/~def` |
-| `tables.json` | машинно-читані таблиці кодів (джерело істини для кодогенерації) |
-| `fixtures/fixtures.json` + `*.cbor.hex` | 22 фікстури: канонічний CBOR, hex, JSON-еквівалент |
+| [04-attachment](Spec-04-attachment) | attachment: keys, statuses, `ptok v1` |
+| [05-methods](Spec-05-methods) | `list`, `resolve`, `subscribe`, `set`, `invoke`, streams, timeouts |
+| [06-flow-def](Spec-06-flow-def) | the schema of `dataflows/<id>/~def` |
+| `tables.json` | machine-readable code tables (the source of truth for code generation) |
+| `fixtures/fixtures.json` + `*.cbor.hex` | 30 fixtures: canonical CBOR, hex, the JSON equivalent |
 
-## Правила spec
-1. **Кодек на дроті — CBOR** (RFC 8949), канонічне кодування (RFC 8949 §4.2.1: цілі ключі за зростанням, мінімальна довжина цілих). Decoder **мусить** приймати неканонічне.
-2. **Невідомі ключі ігноруються** у `~meta`, attachment, `~def`. Нові поля додаються без зміни версії.
-3. **Ключі — цілі**; рядкові ключі дозволені лише всередині `cfg`, `attr`, `actions.*.params`, `patch` (користувацький вміст).
-4. **Версія протоколу** — у `wy/<site>/sys/~meta`, `attr.proto = 1`; клієнт з іншою мажорною версією отримує `invalid_message`. Liveliness-токен брокера — `wy/<site>/sys/broker` (вузла з цим ключем немає).
-5. Зміна будь-якої таблиці → новий запис у `tables.json` → регенерація фікстур → прогін у всіх SDK.
-6. **Глибина вкладення** масивів, map і тегів в одному значенні — не більше 32. Decoder відкидає глибше як `invalid_message` і не входить у рекурсію: вхід від будь-кого не може вичерпати стек.
+## Rules of the spec
+1. **The wire codec is CBOR** (RFC 8949) in canonical encoding (RFC 8949 §4.2.1: integer keys in ascending order, integers in their shortest form). A decoder **must** accept non-canonical encoding.
+2. **Unknown keys are ignored** in `~meta`, the attachment and `~def`. New fields are added without a version change.
+3. **Keys are integers**; string keys are allowed only inside `cfg`, `attr`, `actions.*.params`, `patch` (user content).
+4. **The protocol version** is in `wy/<site>/sys/~meta`, `attr.proto = 1`; a client with another major version gets `invalid_message`. The liveliness token of the broker is `wy/<site>/sys/broker` (there is no node with this key).
+5. A change of any table → a new entry in `tables.json` → regenerate the fixtures → run them in every SDK.
+6. **The nesting depth** of arrays, maps and tags in one value is at most 32. A decoder rejects anything deeper as `invalid_message` and does not recurse into it: input from anyone cannot exhaust the stack.
 
-## Тест сумісності (контракт для SDK)
-Для кожної фікстури:
-- `decode(hex) == json` (семантично, з урахуванням float/int)
-- `encode(json)` канонічно `== hex`
+## Compatibility test (the contract for an SDK)
+For each fixture:
+- `decode(hex) == json` (semantically, float/int taken into account)
+- `encode(json)` canonically `== hex`
 - `decode(encode(decode(hex))) == decode(hex)`
 
 
 ---
 
-*Generated from [`spec/README.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/spec/README.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/README.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/spec/README.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

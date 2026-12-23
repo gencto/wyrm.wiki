@@ -330,7 +330,7 @@ also writes only what its author may write (ADR 0029, decision 10):
    whose key pattern matches decides (spec 04). Put a narrow grant before a
    wider one (ADR 0031).
 
-УВАГА: a target made before this rule has no stored rights. It writes
+WARNING: a target made before this rule has no stored rights. It writes
 nothing and stays `retrying` with "its author's rights are unknown" until
 someone with `config` edits it once (an `edit` with no fields is enough).
 
@@ -541,4 +541,4 @@ WASM package, 200 schedules × 10 events × 1 target: `start` answered in
 
 ---
 
-*Generated from [`docs/scheduler.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/scheduler.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/scheduler.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/scheduler.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

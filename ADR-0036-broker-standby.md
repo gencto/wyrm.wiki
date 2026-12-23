@@ -54,6 +54,7 @@ Options 1, 2 and 3 together; 3 in three stages, each useful on its own.
 ### Option 1 — supervised restart (now)
 
 - `wyrmd` is run under a supervisor (`systemd` `Restart=always`, or the container runtime); `docs/operations.md` documents the unit, the `data_dir` backup (the WAL and the key files are what cannot be regenerated) and the restore.
+- *A router that is dead in a live process (amended 2026-12-22).* A supervisor sees a process, not the router in it: a Zenoh panic that poisons the routing tables leaves both up. `wyrmd::selfcheck` reads `wy/<site>/sys/version` through the router every 10 s on a thread of its own and ends the process with exit code 70 after three rounds of 5 s without an answer (`docs/operations.md` "The self-check"). A watchdog, not a panic hook: a panic of a runtime that is being thrown away is harmless (`docs/backlog.md` §6).
 - The process link back-off cap goes from 30 s to 5 s (`process.rs`): with 30 s the link's timer, not the broker, sets the RTO. The SDK runtime keeps its own schedule.
 - An e2e test `broker_restart_rto` kills the active broker (SIGKILL, not a rebuild), starts it again and measures the time until every link's liveliness token and last value are back; the number goes to `docs/backlog.md` beside the `wyr bench` figures and is measured on the reference board.
 - The historian's pending rows are lost on a kill (`flush_ms`, pending cap 200 000): accepted as the RPO of history on F1; the flush interval is the knob.
@@ -116,4 +117,4 @@ A second `wyrmd` on a second host, role `standby`, the same site name, with the 
 
 ---
 
-*Generated from [`docs/adr/0036-broker-standby.md`](https://github.com/gencto/wyrm/blob/bba80e3cc45d6ddd5dcfbcd807a85273725ff149/docs/adr/0036-broker-standby.md) at commit [`bba80e3`](https://github.com/gencto/wyrm/commit/bba80e3cc45d6ddd5dcfbcd807a85273725ff149). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0036-broker-standby.md`](https://github.com/gencto/wyrm/blob/fad645e5d47282040bb92c521d261dfe9f8b459f/docs/adr/0036-broker-standby.md) at commit [`fad645e`](https://github.com/gencto/wyrm/commit/fad645e5d47282040bb92c521d261dfe9f8b459f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
