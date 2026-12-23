@@ -380,10 +380,11 @@ beside the source.
 ```
 
 - Secrets are never exported: a secret with a value is `"<not exported>"`.
-- `import {json, name?, overwrite?}`: a connection branch at the root, a
+- `import {json, name?, overwrite?, start?}`: a connection branch at the root, a
   device branch on a connection, a folder branch on a device or folder.
   `name` renames the top node; `overwrite: true` replaces a node of that
-  name. It replies `{name, reenter}`: `reenter` lists the secrets to enter
+  name. `start: true` starts the imported connection or device at once
+  (without it the node starts stopped); a folder import refuses it. It replies `{name, reenter}`: `reenter` lists the secrets to enter
   again with `edit` (an import never takes secrets from the text).
   Overwrite keeps a stored secret while the node's destination fields stay
   the same.
@@ -725,4 +726,4 @@ hand-typed points. On a device of a master connection:
 
 ---
 
-*Generated from [`docs/modbus.md`](https://github.com/gencto/wyrm/blob/5fcef54a83617aeccd2515ac99eb6356a52a93e7/docs/modbus.md) at commit [`5fcef54`](https://github.com/gencto/wyrm/commit/5fcef54a83617aeccd2515ac99eb6356a52a93e7). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/modbus.md`](https://github.com/gencto/wyrm/blob/201db1b8a988c905ac3f672dd1bfdf1e3627de9f/docs/modbus.md) at commit [`201db1b`](https://github.com/gencto/wyrm/commit/201db1b8a988c905ac3f672dd1bfdf1e3627de9f). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
