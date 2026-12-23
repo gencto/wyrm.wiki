@@ -1523,4 +1523,4 @@ a scope (`key_scope`, `path_scope`); the command targets (`set.path`,
 
 ---
 
-*Generated from [`docs/flow-blocks.md`](https://github.com/gencto/wyrm/blob/848e36f25c338642814149f8f2c955b374303070/docs/flow-blocks.md) at commit [`848e36f`](https://github.com/gencto/wyrm/commit/848e36f25c338642814149f8f2c955b374303070). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/flow-blocks.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/flow-blocks.md) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

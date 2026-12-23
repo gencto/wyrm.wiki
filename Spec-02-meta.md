@@ -64,4 +64,4 @@ Fixtures: `meta_number_full`, `meta_folder_full`, `meta_action_ui`, `meta_profil
 
 ---
 
-*Generated from [`spec/02-meta.md`](https://github.com/gencto/wyrm/blob/848e36f25c338642814149f8f2c955b374303070/spec/02-meta.md) at commit [`848e36f`](https://github.com/gencto/wyrm/commit/848e36f25c338642814149f8f2c955b374303070). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`spec/02-meta.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/spec/02-meta.md) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

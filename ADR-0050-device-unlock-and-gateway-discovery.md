@@ -122,4 +122,4 @@ The owner's request was the decision to build this ADR as written. Where it left
 
 ---
 
-*Generated from [`docs/adr/0050-device-unlock-and-gateway-discovery.md`](https://github.com/gencto/wyrm/blob/848e36f25c338642814149f8f2c955b374303070/docs/adr/0050-device-unlock-and-gateway-discovery.md) at commit [`848e36f`](https://github.com/gencto/wyrm/commit/848e36f25c338642814149f8f2c955b374303070). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/0050-device-unlock-and-gateway-discovery.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/adr/0050-device-unlock-and-gateway-discovery.md) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
