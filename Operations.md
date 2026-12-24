@@ -560,6 +560,16 @@ To end it, disable or remove the record (`POST /api/viewers/<id>/enabled`, `DELE
 
 **Upgrade:** the users store goes to SCHEMA 9. Existing accounts are kept. An older `wyrmd` does not open the store afterwards, so take a backup before the update if you may go back.
 
+### HTML pages of views (ADR 0058)
+
+A view of WYRM Studio may hold HTML pages. Such a page sets a value or runs an action only when a person allowed it for that page, and each time only after a person confirmed it. To forbid it on the whole site:
+
+```json5
+gateway: { listen: "0.0.0.0:8445", tls: "site_ca", artifacts: { writes: false } }
+```
+
+`GET /api/info` then tells `artifact_writes: false`, and Studio, its preview windows and the viewer refuse every write of an HTML page. The switch binds the program that shows the page, not the gateway: it does not change what a person may set in Studio itself. That is what roles are for.
+
 ### Seed packages (ADR 0051 §1)
 
 A broker made from an image can install link packages on its first start.
@@ -985,7 +995,19 @@ The recovery time (RTO) of a restart is the sum of:
 1. the supervisor's delay (`RestartSec`);
 2. the router build: the state is read from the snapshot and the WAL tail,
    the ACL generated, the listeners opened — one to three seconds;
-3. embedded links: started at once with the router;
+3. embedded links: the ones built into the broker start with the router,
+   several at a time, and the gateway answers when they are up. A WASM link
+   (a `wasm` package, the drivers `wasm` and `app`) compiles its component
+   first, some seconds of one core on a small board, and the broker waits
+   for all of them together 2 s at most: the rest start behind the running
+   gateway, show `state` `starting` in `sys/links` and connect one after
+   another. One core stays free meanwhile. A flow or a schedule that
+   commands such a link in the first seconds is refused, as with a process
+   link that is not back yet. A rebuild of the router finds the components
+   compiled, so they start with it. On a board with little
+   memory and many WASM links set `MALLOC_ARENA_MAX=2` in the broker's
+   environment (`Environment=` of its unit): it held 90 MB less on a
+   Raspberry Pi 4 with ten of them;
 4. process links: spawned by the supervisor when the admin attaches, which
    is before the listeners open, so a link's first connect is usually
    refused (one `cannot connect` warning per start) and its next one comes
@@ -1320,6 +1342,8 @@ is refused. `packaging/wyrmd/README.md` says how a key is made.
    ```
 3. Change the unit of section 2:
    ```ini
+   # as root: wyrmd up to 0.4.3 leaves the guard 0700 after an update (see below)
+   ExecStartPre=+/bin/chmod 0755 /opt/wyrm/bin/wyrmd-guard
    # as the broker's user: takes a failed update back, verifies what starts
    ExecStartPre=/opt/wyrm/bin/wyrmd-guard -c /etc/wyrm/wyrmd.json5 update-guard
    # as root ("+"): keeps the guard the verified binary of the current version
@@ -1336,6 +1360,14 @@ is refused. `packaging/wyrmd/README.md` says how a key is made.
 4. `systemctl daemon-reload && systemctl restart wyrmd`. `sys/update_hint`
    is empty when the layout and the guard are in place; else it says what
    is missing, and `update` is refused with the same text.
+
+CAUTION: add the `chmod` line before you update a broker of version 0.4.3 or
+older. With `UMask=0077` such a version writes the new guard with mode 0700,
+owned by root. The broker comes up after the update, and the next start fails
+with `status=203/EXEC` on `wyrmd-guard`. The new version cannot prevent it: the
+old guard writes the file. To repair a broker that does not start, as root:
+`chmod 0755 /opt/wyrm/bin/wyrmd-guard && systemctl restart wyrmd`. A broker
+installed with a version after 0.4.3 does not need the line; it does no harm.
 
 CAUTION: without `ExecStartPre` a failed update is not taken back. The
 broker checks that the guard ran before it started and refuses `update`
@@ -1670,8 +1702,11 @@ it does for the official one.
 
 ## 4. Checks
 
-- `wyrmd -c … check`: the configuration parses and validates; exit code 1
-  otherwise. Run it before a restart with a changed file. With
+- `wyrmd -c … check`: the configuration parses and validates, with the params
+  of its links as a start checks them (a secret among them, a driver this
+  build lacks); exit code 1 otherwise. A connection, device or point whose
+  params are wrong, or a link that would not start, does not stop the broker:
+  it is a line `warning: links.<id>: <node>: <why>`, exit code 0. Run it before a restart with a changed file. With
   `--state <dir>` it also opens every control-plane store of a copy of a
   `data_dir` with this binary (what a broker does with a newer version
   before it updates to it); it never opens the live `data_dir`.
@@ -1692,4 +1727,4 @@ it does for the official one.
 
 ---
 
-*Generated from [`docs/operations.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/operations.md) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/operations.md`](https://github.com/gencto/wyrm/blob/40ca040bd4bb971214e64ad6f6c447ffa38f0299/docs/operations.md) at commit [`40ca040`](https://github.com/gencto/wyrm/commit/40ca040bd4bb971214e64ad6f6c447ffa38f0299). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

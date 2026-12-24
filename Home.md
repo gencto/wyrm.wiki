@@ -7,7 +7,7 @@ to values, `set` a value, `invoke` an action. Under the tree runs
 on top: key-space conventions, canonical CBOR, tokens and static plugins.
 Zenoh itself is not patched or forked.
 
-> **Status: before 1.0 (version 0.4.3).** The protocol (`spec/` 0.2.51) and the
+> **Status: before 1.0 (version 0.4.3).** The protocol (`spec/` 0.2.52) and the
 > broker are tested on every commit (unit, fixture and end-to-end tests). Protocol links
 > are tested against simulators; so far only the MikroTik link has also run
 > against a real device ([ADR 0029](ADR-0029-delegated-decisions),
@@ -27,7 +27,7 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Methods](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 77 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 78 decisions |
 
 ## Official links
 
@@ -83,6 +83,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0079 | [Studio's own MCP server: Claude works on views and on Studio itself](ADR-0079-studio-mcp-server) | accepted · 2026-12-23 |
 | 0078 | [Viewer servers the gateway knows](ADR-0078-viewer-servers-known-to-the-gateway) | proposed · 2026-12-22 |
 | 0077 | [Table editors as trigger blocks, one firing rule, conditions, join and append](ADR-0077-table-editors-trigger-ports-conditions) | proposed · 2026-12-20 |
 | 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | accepted · 2026-12-20 |
@@ -92,18 +93,17 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) | proposed · 2026-12-16 |
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
 | 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
-| 0069 | [Email, webhooks and Microsoft Teams on the messenger core](ADR-0069-email-webhook-teams-messengers) | proposed · 2026-12-16 |
 
 All decisions: [architecture decisions](Decisions).
 
 ## Latest specification changes
 
+- 0.2.52 (2026-12-23): 06 — `validate` answers what a definition does: `blocks`, `targets [{key, level}]`, `sources` (additional fields, only with `ok: true`). A deploy proof may be bound to one definition by its claim `args` (SHA-256 of `0xff`, `wyrm-flow-proof/1`, a line feed and the canonical CBOR of `def`: a domain of its own, so no proof is the token of a command); a proof without it is taken as before (ADR 0049, amendment 3). No fixture change.
 - 0.2.51 (2026-12-23): 01, 06 — flows reach further into the sites below (ADR 0075 amendment 2026-12-23, owner request). (1) A source (`subscribe`, `liveliness`, `load_value`, `load_history`, `get_node`, `list_children`, by a key or a scope) reads `downstream`, `dataflows`, `storage` and `sys` of a site below this broker; the deployer holds `read` there and `config` on `sys`; no switch on the site below (step 9). (2) A config flow sets values on a site below: `wy/<d>/{sys,downstream,storage}/<node>/~set`, as an action there (step 7b). (3) A config flow deploys a flow on a site below (`wy/<d>/dataflows/~act/deploy`); the engine there takes it without proofs and bounds the placed flow to `write` on its own `downstream` and `storage`; the placed flow is a constant of the block, and the deployer above holds `read` on its sources and `write` on its targets (checked at deploy, at a trigger and before each deploy command). (2) and (3) need `allow_flow_config` on the site below, as before. No wire change, no fixture change. A broker before 0.2.51 below refuses the deploy (`permission_denied`); it accepts the sets.
 - 0.2.50 (2026-12-22): 04 — a responder that takes its trusted keys from the broker (a process link) holds no list from the moment the broker's token is gone until the answer to its next `hello`; it judges no token meanwhile and answers a request with a `ptok` `busy` with the reason in `err` (it was `permission_denied`, as for a token of an unknown signer). The request is not run and its `jti` is not remembered: the requester sends it again. Requests without a `ptok` are served as before. No fixture change.
 - 0.2.50, wording only (2026-12-23): README and 01–06 are in English (they were in Ukrainian), and so are the `description` fields of `fixtures.json`. No rule, key, code or limit changed; README names the 30 fixtures there are. No fixture byte change.
 - 0.2.49 (2026-12-21, breaking): 06 — table editors and trigger ports after an independent audit (ADR 0077 amendment 2026-12-21). (1) A sample of quality `bad` fires no trigger port (it fired `reset`, `next`, `previous`, `first`, `last`, `sample_and_hold.trigger`, the readers' `trigger` and `run.start` before; only the action block with `allow_bad` takes it). (2) `table_join`: a `right` column whose name `left` has is passed over in every kind of join (`right` and `full` wrote the right cell over the left one); in a row only `right` has it is `null`. (3) `between`: a constant that is not `[low, high]` (two numbers) is a compile error, such a value from a port is the block's `error`; `null` is "no value yet". (4) An editor's `table` is an id, never a path into a custom block (`<t> is inside a custom block`). (5) Stated: node states are written one node at a time and only when changed, a flush never drops the stored table of a busy variable; each bound of a table is checked per operation and a refused operation changes nothing; operations that wait when a run ends are dropped with neither `ok` nor `error`. No migration: a stored definition with such a `between` constant or such a `table` path does not compile until it is deployed again. No fixture change.
 - 0.2.48 (2026-12-21): 01, 06 — `allow_flow_config` also covers `storage` and `dataflows` of the site below (ADR 0075 amendment, owner request): with both switches a broker trusts the `flow_config` keys of that upstream at `config` on its own `wy/<site>/storage` and `wy/<site>/dataflows` too (still not on `upstream` or `pub`, never as deploy proof keys, never as `auth`). Step 7b accepts `wy/<d>/storage/…/~act/<a>` (no `~set`: `publish {path, value}` sets a value) and `wy/<d>/dataflows/<id>/~act/{start,stop,reload,remove}`; `deploy`, `rollback`, `trigger`, the root actions and anything under `<id>/` are refused (a flow never deploys a flow below: proofs are fresh and single-use, `trigger` needs the caller's `auth`). The engine below refuses every other action of a `flow:` caller whose token a limited key signed (`permission_denied`). The own site stays without config. Additive. No fixture changes (`gen.py --check` in sync).
-- 0.2.47 (2026-12-21): 06 — list expansion at deploy (ADR 0076 §1, amendment 2026-12-21): an instance of a custom block takes `each: {items, input?}` and is compiled once per item (copy `<instance>/<n>`, nodes `<instance>/<n>/<inner>`, steps `<instance>/<n>/<id>`); the segment `{item}` in the `path` of an `invoke` or `set` inside a copy becomes the copy's item, and `input` gives the item as that block input's constant; items are key segments (1…128 bytes, unique, at most 1000; each copy charged against step 8); an edge into `<instance>.<input>` feeds every copy, an edge from `<instance>.<port>` is refused (`<instance>/<n>.<port>` is one copy's); `each` inside a copy or inside a repeat's block is refused, a `{item}` left in a command target is refused. The expansion is part of step 1, so every copy's target is a static target with its own proof and its own step 7b check; `command_targets` lists them. Additive (an instance without `each` is as before). No fixture changes (`gen.py` output unchanged).
 
 All changes: [specification changelog](Spec-changelog).
 
@@ -116,4 +116,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/links/official.json) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/40ca040bd4bb971214e64ad6f6c447ffa38f0299/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/40ca040bd4bb971214e64ad6f6c447ffa38f0299/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/40ca040bd4bb971214e64ad6f6c447ffa38f0299/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/40ca040bd4bb971214e64ad6f6c447ffa38f0299/links/official.json) at commit [`40ca040`](https://github.com/gencto/wyrm/commit/40ca040bd4bb971214e64ad6f6c447ffa38f0299). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

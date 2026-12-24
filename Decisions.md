@@ -60,7 +60,7 @@ One file per decision, in the order they were made. The status says whether a de
 | 0055 | [Linux builds link glibc in statically; musl only for ARMv6](ADR-0055-static-glibc-builds) | accepted · 2026-12-03 |
 | 0056 | [The data direction of a link; `sys/upstream` shows every way data leaves the site](ADR-0056-link-data-direction-and-sys-upstream) | accepted · 2026-12-04 |
 | 0057 | [Published views: Studio serves the viewer at `/viewer/<id>`](ADR-0057-published-views-viewer) | accepted · 2026-12-13 |
-| 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | proposed · 2026-12-05 |
+| 0058 | [HTML pages in a view project, written by Claude, fed by the view's paths](ADR-0058-html-pages-from-claude) | accepted · 2026-12-23 |
 | 0059 | [Metering and SCADA links: DNP3, DLMS/COSEM, M-Bus; devices that dial in; register books](ADR-0059-meter-and-scada-links-dial-in-and-register-books) | proposed · 2026-12-05 |
 | 0060 | [Company sign-in: OpenID Connect and LDAP in the gateway](ADR-0060-company-sign-in-oidc-ldap) | proposed · 2026-12-05 |
 | 0061 | [Identity attributes from company sign-in](ADR-0061-identity-attributes) | proposed · 2026-12-08 |
@@ -81,8 +81,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0076 | [Progress steps in a dataflow, shown as a pipeline in Studio](ADR-0076-flow-progress-steps) | accepted · 2026-12-20 |
 | 0077 | [Table editors as trigger blocks, one firing rule, conditions, join and append](ADR-0077-table-editors-trigger-ports-conditions) | proposed · 2026-12-20 |
 | 0078 | [Viewer servers the gateway knows](ADR-0078-viewer-servers-known-to-the-gateway) | proposed · 2026-12-22 |
+| 0079 | [Studio's own MCP server: Claude works on views and on Studio itself](ADR-0079-studio-mcp-server) | accepted · 2026-12-23 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/adr) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/40ca040bd4bb971214e64ad6f6c447ffa38f0299/docs/adr) at commit [`40ca040`](https://github.com/gencto/wyrm/commit/40ca040bd4bb971214e64ad6f6c447ffa38f0299). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

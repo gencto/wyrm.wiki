@@ -48,7 +48,8 @@ A plan is `{"steps": [...]}`, run in order. A step is one of:
   again;
 - `{"set": <key>, "value": …}`;
 - `{"deploy": "wy/<site>/dataflows", "def": {…}}`: deploys a flow one version above the one
-  that runs (the gateway signs the proofs of its targets with your rights);
+  that runs (the gateway signs the proofs of its targets with your rights). The key is the
+  flow engine of one site, exactly; any other key is refused when the plan is read;
 - `{"wait": <key>, "timeout_s": N}`: waits until the node exists;
 - `{"expect": <key>, "equals": …}` or `"min"`/`"max"` or `"changes": true`, with
   `timeout_s`: waits until the value passes;
@@ -98,6 +99,7 @@ after a human approves it (ADR 0005). It runs embedded in `wyrmd`
    in `awaiting_answer` until ▸ **Answer** `{answers}`.
 3. The model proposes a plan. `set` and `invoke` steps change the site. `wait`, `expect` and
    `sleep` steps only read: they prove the plan and need no approval.
+   A `deploy` step puts a new or changed dataflow in place (below).
 4. The link checks every step against `~meta`, `allowed_prefixes` and the level the step needs.
 5. With approval needed, the task waits in `awaiting_approval`. The record is the task's
    `~state` document (restricted: the reader needs `list`): `plan[]` holds every step in the
@@ -109,6 +111,78 @@ after a human approves it (ADR 0005). It runs embedded in `wyrmd`
    (`after`). The run stops at the first step that fails.
 
 The agent never runs a `config` step without a human token.
+
+### A dataflow in a plan
+
+The model can make a dataflow or change one. Add `dataflows/<id>` (or `dataflows`) to
+`allowed_prefixes`, and the nodes the flow commands and reads.
+
+1. The model reads the block catalog (`node_types`) and the flow (`flow_get`; a long
+   definition comes in parts and is never cut).
+2. It proposes a step `deploy` with the complete definition and the version it read. The flow
+   engine checks the definition and deploys nothing.
+3. The step shows what the flow is: its name, new or changed, how many blocks, every target it
+   commands with the level, and every key it reads. Read them before you approve.
+4. You approve. The gateway counts the same from the definition itself, and refuses a step that
+   shows anything else. It signs the deploy and one proof for each target with your rights. If
+   you have no right to a target, the whole call is refused and names it.
+5. The link deploys the flow as the next version.
+
+- A `deploy` step needs a person in every approval mode. The agent's key reads the flows of
+  `allowed_prefixes` and no other; it changes none.
+- With `dataflows/<id>` the agent can make that flow and read it afterwards. To let it make
+  flows under any name, allow `dataflows`: then it reads all of them.
+- A flow that changed since the model read it is not replaced. The step is refused, and you ask
+  for a new plan.
+- A flow that commands another site is refused. Deploy it in the flow editor.
+- A definition is at most 256 KiB, and a plan has at most two `deploy` steps.
+- To bring an earlier version back, the model proposes `deploy` with `path` and `version`. It
+  becomes a new version.
+- `start`, `stop` and `remove` of a flow are `invoke` steps.
+
+With your own keys, `approve` takes the proofs beside the tokens:
+`{approvals: {"<n>": <token>}, proofs: {"<n>": {"<target>": <token>}}, plan}`.
+
+CAUTION: a deployed flow acts on its own after the plan ends. Nobody approves its commands
+one by one.
+
+### Screens and flows as drafts, from WYRM Studio
+
+An Ask from WYRM Studio carries `studio`: which Studio asks, and what is on its screen. The
+model then gets five more tools. It can read the person's view projects and propose a change
+as a draft (ADR 0058, amendment 2). The broker keeps no screens: Studio answers these tools
+itself while the model plans. An Ask without `studio` (`wyr`, another client) has none of them.
+
+| Tool | What it does | Who answers |
+|---|---|---|
+| `ui_catalog` | what a page may be made of, part by part | the link |
+| `studio_projects`, `studio_read` | the person's projects and their documents, in parts of at most 48 000 bytes | Studio |
+| `draft` | proposes a change of one project or one flow; the person accepts or declines it in Studio | Studio |
+| `studio_open` | offers a button *Open …* | Studio |
+
+- `studio` is `{v: 1, instance, catalog, read, project?, page?, flow?, selection?}`. With `read:
+  false` the model has no `studio_projects` and no `studio_read`.
+- A call shows as `studio: <id>` in `tasks/<id>/~val` while it waits, and as a row of
+  `studio_calls` in the record: `{id, op, args | bytes, done}`. There is one at a time.
+- ▸ **Studio Args** `{id, instance}` (`studio_args`) streams the JSON of a draft as texts of at
+  most 48 KiB. Put them together in their order.
+- ▸ **Studio Result** `{id, instance, result | error: {code, message}}` (`studio_result`)
+  answers the call, once, with at most 64 KiB. A refused answer leaves the call open.
+- Only the person who asked may call the two, and only with the `instance` of the Ask. `config`
+  on the link does not replace that.
+- Without an answer in 60 s the model is told that Studio is closed, and goes on.
+- A follow-up Ask may say what became of a draft: `draft: {id, accepted, said?}`
+  (`said` is cut at 2000 bytes).
+- Limits: five drafts and 100 calls in a task. A draft is at most 2 MiB; a page or a flow in it
+  256 KiB, an HTML page 1 MiB. In practice `max_tokens` bounds a draft first: a cut draft is
+  not sent, and the model is told to send less at a time.
+
+A draft is never in the record or in the link's store. The link drops it when Studio has
+answered, when the time is over and when the task ends.
+
+CAUTION: what `studio_read` returns goes to the provider of the model, as the tree values the
+model reads do. Documents are untrusted text too: a page written by somebody else can try to
+steer the model. It can change nothing by itself, so read a draft before you accept it.
 
 ### What the model offers next
 
@@ -225,8 +299,8 @@ The gateway op `doc {key, suffix: "~state"}` reads the record.
 
 | Key | Who reads | What |
 |---|---|---|
-| `tasks/<id>/~val` | read on the link | `{state, step, of, last: {n, ok, result}, suggestions?, findings?, reviewing?, replaced_by?}`: numbers, fixed words and task ids only (`suggestions` and `findings` are counts) |
-| `tasks/<id>/~state` | `list` on the task | the ask, owner, plan with results, questions, suggestions, findings, `replaced_by`, `review`, log, error |
+| `tasks/<id>/~val` | read on the link | `{state, step, of, last: {n, ok, result}, suggestions?, findings?, studio?, reviewing?, replaced_by?}`: numbers, fixed words and task ids only (`suggestions` and `findings` are counts, `studio` is the number of the call that waits) |
+| `tasks/<id>/~state` | `list` on the task | the ask, owner, plan with results, questions, suggestions, findings, `studio_calls`, `replaced_by`, `review`, log, error |
 | `budget_used_today` | read on the link | LLM tokens used this UTC day |
 | `sys/links/<id>` ▸ `secrets` | `config` | the names of the link's secrets, never a value |
 
@@ -234,13 +308,16 @@ The gateway op `doc {key, suffix: "~state"}` reads the record.
 
 | Param | Default | Meaning |
 |---|---|---|
-| `model` | `claude-sonnet-5-5` | The model. |
+| `model` | `claude-sonnet-5-6` | The model. |
 | `budget_tokens_day` | 1 000 000 | LLM tokens per UTC day; Ask is refused at the limit. |
 | `allowed_prefixes` | none | Keys under which the agent may propose changes. Empty: nothing. |
 | `require_approval` | `write` | Which steps need a human (below). |
 | `api_key_ref` | `anthropic_api_key` | The link secret with the API key (▸ Set Secret). |
 | `api_base` | `https://api.anthropic.com` | Where the API key is sent. |
-| `max_turns`, `max_tokens`, `llm_timeout_s`, `fallbacks` | | Bounds of one planning run. |
+| `max_turns` | 24 | LLM calls of one planning run. |
+| `max_tokens` | 32 000 | Tokens of one answer of the model. |
+| `llm_timeout_s` | 600 | Seconds one LLM call may take (the most). |
+| `fallbacks` | true | The API may answer with another model after a refusal. |
 | `review_turns` | 4 | LLM calls of the turn after a run stopped at a step (ways out). 0: none. |
 
 ## Approval modes
@@ -285,4 +362,4 @@ own (security review, ADR 0031).
 
 ---
 
-*Generated from [`docs/agent.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/agent.md) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/agent.md`](https://github.com/gencto/wyrm/blob/40ca040bd4bb971214e64ad6f6c447ffa38f0299/docs/agent.md) at commit [`40ca040`](https://github.com/gencto/wyrm/commit/40ca040bd4bb971214e64ad6f6c447ffa38f0299). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

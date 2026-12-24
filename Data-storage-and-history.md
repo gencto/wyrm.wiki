@@ -275,6 +275,8 @@ type it cannot take) does not stop the link (security review, ADR 0031):
 3. It confirms the batch, so the cursor moves past the skipped rows.
 4. When the very first rows since the link started are all refused, the link
    stops as `failed` instead: the database refuses everything, not one row.
+   Link params that do not do (no `sink`, an unknown field) are `failed` too, with the
+   reason in `error`, until you edit them.
 
 CAUTION: a skipped row is not sent again. Read `rows_refused` and `error`
 after a change of schema or of a point's type.
@@ -307,4 +309,4 @@ it a `read` grant on the points (`requester` in its package, or `sys/links/<id>`
 
 ---
 
-*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/history.md) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/history.md`](https://github.com/gencto/wyrm/blob/40ca040bd4bb971214e64ad6f6c447ffa38f0299/docs/history.md) at commit [`40ca040`](https://github.com/gencto/wyrm/commit/40ca040bd4bb971214e64ad6f6c447ffa38f0299). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

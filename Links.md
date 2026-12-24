@@ -326,6 +326,7 @@ written.
 | Install the same package (same version, same bytes) under another *Name* | A second link of the same package. The files are reused. |
 | Install the same version with other bytes | Refused: `… is installed with other content`. Raise the version. |
 | Install a new version (any *Name* that runs the package, or a new one) | An **update** (section 5a). Every link of the package restarts on the new version; a running link of an app component gets the new code in place instead (hot start, section 9). The old files are kept for a rollback. Links keep their devices and points. A link that does not start is named in the result (`not restarted: <id> (<error>)`); the health check then decides. |
+| `sys/links/<id>` ▸ Stop | The link stops and stays stopped: over a restart of the broker, new params and an update of its package, also when `wyrmd.json5` names it. Start ends that. |
 | `sys/links/<id>` ▸ Remove | The link stops and goes away. A process or external link's id is **retired**: its certificate stays valid until it expires, so the id cannot be used again (ADR 0006). |
 | `sys/packages/<name>` ▸ Remove | Refused while a link runs the package. Otherwise the package files and its WASM component are deleted. |
 
@@ -1249,4 +1250,4 @@ gateway (`docs/studio.md`).
 
 ---
 
-*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5/docs/links.md) at commit [`0e45537`](https://github.com/gencto/wyrm/commit/0e4553765f0c2f2bfb9f94e499b703dc9d6cacd5). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/links.md`](https://github.com/gencto/wyrm/blob/40ca040bd4bb971214e64ad6f6c447ffa38f0299/docs/links.md) at commit [`40ca040`](https://github.com/gencto/wyrm/commit/40ca040bd4bb971214e64ad6f6c447ffa38f0299). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
