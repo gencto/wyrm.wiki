@@ -21,13 +21,13 @@ This wiki holds the documentation of [https://wyrm.gencto.uk/docs/](https://wyrm
 |---|---|---|
 | 01 | [Overview](Overview) | [Overview](Overview) · [Documentation map](Documentation-map) |
 | 02 | [Architecture](Broker-reference) | [Broker reference](Broker-reference) · [Data storage and history](Data-storage-and-history) · [Scheduler](Scheduler) · [Alarms](Alarms) · [DQL — queries over the tree](DQL) |
-| 03 | [Links](Links) | [Links: install, run and package them](Links) · [Modbus](Modbus) · [BACnet link](BACnet-link) · [KNX link](KNX-link) · [CAN link](CAN-link) · [OPC UA link](OPC-UA-link) · [S7 link (`s7`)](S7-link) · [EtherNet/IP link (`enip`)](EtherNet-IP-link) · [DNP3 link](DNP3-link) · [IEC 60870-5-104 link](IEC-60870-5-104-link) · [DLMS/COSEM link](DLMS-COSEM-link) · [M-Bus link](M-Bus-link) · [Wireless M-Bus link](Wireless-M-Bus-link) · [LoRaWAN link](LoRaWAN-link) · [MQTT link](MQTT-link) · [SNMP link](SNMP-link) · [MikroTik link](MikroTik-link) · [HTTP link](HTTP-link) · [Prometheus link](Prometheus-link) · [File store links: S3, Google Drive, WebDAV, local directories](File-store-links) · [Platform links: live values to the platforms](Platform-links) · [Messenger links: bots, recipients, templates](Messenger-links) · [Telegram link](Telegram-link) · [Slack link](Slack-link) · [Email link](Email-link) · [Webhook link](Webhook-link) · [Microsoft Teams link](Microsoft-Teams-link) |
+| 03 | [Links](Links) | [Links: install, run and package them](Links) · [Modbus](Modbus) · [BACnet link](BACnet-link) · [KNX link](KNX-link) · [CAN link](CAN-link) · [OPC UA link](OPC-UA-link) · [S7 link (`s7`)](S7-link) · [EtherNet/IP link (`enip`)](EtherNet-IP-link) · [DNP3 link](DNP3-link) · [IEC 60870-5-104 link](IEC-60870-5-104-link) · [DLMS/COSEM link](DLMS-COSEM-link) · [M-Bus link](M-Bus-link) · [Wireless M-Bus link](Wireless-M-Bus-link) · [LoRaWAN link](LoRaWAN-link) · [MQTT link](MQTT-link) · [SNMP link](SNMP-link) · [MikroTik link](MikroTik-link) · [Cloudflare Tunnel](Cloudflare-Tunnel) · [HTTP link](HTTP-link) · [Prometheus link](Prometheus-link) · [File store links: S3, Google Drive, WebDAV, local directories](File-store-links) · [Platform links: live values to the platforms](Platform-links) · [Messenger links: bots, recipients, templates](Messenger-links) · [Telegram link](Telegram-link) · [Slack link](Slack-link) · [Email link](Email-link) · [Webhook link](Webhook-link) · [Microsoft Teams link](Microsoft-Teams-link) |
 | 04 | [Dataflow](Logic-blocks-in-dataflows) | [Logic blocks in dataflows](Logic-blocks-in-dataflows) |
 | 05 | [Studio and assistants](WYRM-Studio) | [WYRM Studio](WYRM-Studio) · [Claude connector — WYRM in Claude Desktop (ADR 0041)](Claude-connector) · [wyrm-mcp — the WYRM tree as MCP tools (ADR 0005)](wyrm-mcp) · [AI agent link (`links/agent`)](AI-agent-link) |
 | 06 | [Security](Security) | [Security](Security) |
 | 07 | [Operations](Operations) | [Operations: run, restart, back up and restore a broker](Operations) · [Backups (ADR 0048 §3)](Backups) |
 | 08 | [Specification](Specification) | [Specification overview](Specification) · [01 — Key-space](Spec-01-keyspace) · [02 — `~meta`](Spec-02-meta) · [03 — `~val`](Spec-03-val) · [04 — Attachment](Spec-04-attachment) · [05 — Methods](Spec-05-methods) · [06 — `dataflows/<id>/~def`](Spec-06-flow-def) · [Changelog](Spec-changelog) |
-| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 78 decisions |
+| 09 | [Decisions](Decisions) | [All decisions](Decisions) · 79 decisions |
 
 ## Official links
 
@@ -71,6 +71,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 | [Azure IoT Hub](Platform-links) | Platforms | Live values to Azure IoT Hub as a device with a SAS token | builtin, process, wasm |
 | [AWS IoT Core](Platform-links) | Platforms | Live values to AWS IoT Core over HTTPS with Signature V4 | builtin, process, wasm |
 | [Home Assistant](Platform-links) | Platforms | Live values to Home Assistant by MQTT discovery; commands back to writable points if asked | builtin, process, wasm |
+| [Cloudflare Tunnel](Cloudflare-Tunnel) | Platforms | The gateway on a public name without an open port, tunnel state as points | process |
 | [Telegram](Telegram-link) | Messaging | Telegram bots: templates, recipients, paired chat users | process, wasm |
 | [Slack](Slack-link) | Messaging | Slack bots: templates and recipients, send only | process, wasm |
 | [Email](Email-link) | Messaging | Email over SMTP (password, XOAUTH2 for Microsoft 365 and Gmail, or a named relay): templates, To/Cc/Bcc recipients and file attachments, send only | process, wasm |
@@ -83,6 +84,7 @@ Links connect devices and services to the broker. This table comes from [`links/
 
 | ADR | Title | Status |
 |---|---|---|
+| 0080 | [The gateway behind a tunnel](ADR-0080-gateway-behind-a-tunnel) | proposed · 2026-12-25 |
 | 0079 | [Studio's own MCP server: Claude works on views and on Studio itself](ADR-0079-studio-mcp-server) | accepted · 2026-12-23 |
 | 0078 | [Viewer servers the gateway knows](ADR-0078-viewer-servers-known-to-the-gateway) | proposed · 2026-12-22 |
 | 0077 | [Table editors as trigger blocks, one firing rule, conditions, join and append](ADR-0077-table-editors-trigger-ports-conditions) | proposed · 2026-12-20 |
@@ -92,7 +94,6 @@ Links connect devices and services to the broker. This table comes from [`links/
 | 0073 | [What a broker build carries](ADR-0073-what-a-broker-build-carries) | proposed · 2026-12-19 |
 | 0072 | [CANopen in the CAN link](ADR-0072-canopen-in-the-can-link) | proposed · 2026-12-16 |
 | 0071 | [Wireless M-Bus: a receiver link for EN 13757-4 meters](ADR-0071-wireless-m-bus) | proposed · 2026-12-16 |
-| 0070 | [Home Assistant MQTT discovery in the uplink, with opt-in commands](ADR-0070-home-assistant-discovery) | proposed · 2026-12-16 |
 
 All decisions: [architecture decisions](Decisions).
 
@@ -116,4 +117,4 @@ All changes: [specification changelog](Spec-changelog).
 
 ---
 
-*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/2658be33462bcaf92e3d710ddcd66b00d3b723cf/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/2658be33462bcaf92e3d710ddcd66b00d3b723cf/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/2658be33462bcaf92e3d710ddcd66b00d3b723cf/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/2658be33462bcaf92e3d710ddcd66b00d3b723cf/links/official.json) at commit [`2658be3`](https://github.com/gencto/wyrm/commit/2658be33462bcaf92e3d710ddcd66b00d3b723cf). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`README.md`](https://github.com/gencto/wyrm/blob/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a/README.md), [`docs/adr/`](https://github.com/gencto/wyrm/tree/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a/docs/adr), [`spec/CHANGELOG.md`](https://github.com/gencto/wyrm/blob/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a/spec/CHANGELOG.md), [`links/official.json`](https://github.com/gencto/wyrm/blob/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a/links/official.json) at commit [`3f28c6f`](https://github.com/gencto/wyrm/commit/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

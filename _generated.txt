@@ -76,6 +76,7 @@ ADR-0076-flow-progress-steps.md
 ADR-0077-table-editors-trigger-ports-conditions.md
 ADR-0078-viewer-servers-known-to-the-gateway.md
 ADR-0079-studio-mcp-server.md
+ADR-0080-gateway-behind-a-tunnel.md
 AI-agent-link.md
 Alarms.md
 BACnet-link.md
@@ -83,6 +84,7 @@ Backups.md
 Broker-reference.md
 CAN-link.md
 Claude-connector.md
+Cloudflare-Tunnel.md
 DLMS-COSEM-link.md
 DNP3-link.md
 DQL.md

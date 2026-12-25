@@ -43,6 +43,7 @@ Start with the root [README](Overview): what WYRM is, a quick start with one bro
 | [wmbus.md](Wireless-M-Bus-link) | wireless M-Bus meters (EN 13757-4) through a USB receiver |
 | [mqtt.md](MQTT-link) | MQTT brokers: plain and JSON topics, Sparkplug B edge nodes |
 | [snmp.md](SNMP-link) | SNMP v2c and v3 agents |
+| [cloudflare.md](Cloudflare-Tunnel) | the gateway on a public name through Cloudflare Tunnel, without an open port |
 | [mikrotik.md](MikroTik-link) | MikroTik routers over the RouterOS API |
 | [http.md](HTTP-link) | HTTP/REST services that answer JSON |
 | [prometheus.md](Prometheus-link) | Prometheus and OpenMetrics endpoints |
@@ -61,4 +62,4 @@ Protocol links are tested against simulators; their guides show how to run one. 
 
 ---
 
-*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/2658be33462bcaf92e3d710ddcd66b00d3b723cf/docs/README.md) at commit [`2658be3`](https://github.com/gencto/wyrm/commit/2658be33462bcaf92e3d710ddcd66b00d3b723cf). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/README.md`](https://github.com/gencto/wyrm/blob/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a/docs/README.md) at commit [`3f28c6f`](https://github.com/gencto/wyrm/commit/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

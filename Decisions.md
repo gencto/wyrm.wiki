@@ -82,8 +82,9 @@ One file per decision, in the order they were made. The status says whether a de
 | 0077 | [Table editors as trigger blocks, one firing rule, conditions, join and append](ADR-0077-table-editors-trigger-ports-conditions) | proposed · 2026-12-20 |
 | 0078 | [Viewer servers the gateway knows](ADR-0078-viewer-servers-known-to-the-gateway) | proposed · 2026-12-22 |
 | 0079 | [Studio's own MCP server: Claude works on views and on Studio itself](ADR-0079-studio-mcp-server) | accepted · 2026-12-23 |
+| 0080 | [The gateway behind a tunnel](ADR-0080-gateway-behind-a-tunnel) | proposed · 2026-12-25 |
 
 
 ---
 
-*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/2658be33462bcaf92e3d710ddcd66b00d3b723cf/docs/adr) at commit [`2658be3`](https://github.com/gencto/wyrm/commit/2658be33462bcaf92e3d710ddcd66b00d3b723cf). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/adr/`](https://github.com/gencto/wyrm/tree/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a/docs/adr) at commit [`3f28c6f`](https://github.com/gencto/wyrm/commit/3f28c6f488daa13f43a1de4524ec87b4f4e62d4a). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*

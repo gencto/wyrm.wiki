@@ -32,6 +32,7 @@
 - [MQTT link](MQTT-link)
 - [SNMP link](SNMP-link)
 - [MikroTik link](MikroTik-link)
+- [Cloudflare Tunnel](Cloudflare-Tunnel)
 - [HTTP link](HTTP-link)
 - [Prometheus link](Prometheus-link)
 - [File store links: S3, Google Drive, WebDAV, local directories](File-store-links)
