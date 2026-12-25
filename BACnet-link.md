@@ -281,4 +281,4 @@ simulator).
 
 ---
 
-*Generated from [`docs/bacnet.md`](https://github.com/gencto/wyrm/blob/a93ad28defe2cc4543842f8cee8aad9936f00dfe/docs/bacnet.md) at commit [`a93ad28`](https://github.com/gencto/wyrm/commit/a93ad28defe2cc4543842f8cee8aad9936f00dfe). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
+*Generated from [`docs/bacnet.md`](https://github.com/gencto/wyrm/blob/2658be33462bcaf92e3d710ddcd66b00d3b723cf/docs/bacnet.md) at commit [`2658be3`](https://github.com/gencto/wyrm/commit/2658be33462bcaf92e3d710ddcd66b00d3b723cf). Do not edit this page in the wiki: change the source in the repository. The next sync replaces any edit made here.*
